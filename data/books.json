@@ -1,0 +1,53 @@
+{
+  "books": [
+    {
+      "id": "andy-weir-project-hail-mary",
+      "type": "audiobook",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "narrator": "Ray Porter",
+      "total": 970,
+      "status": "read",
+      "started": "2026-10-02",
+      "finished": "2026-10-20",
+      "rating": 5,
+      "review": "Beispiel-Eintrag: So sieht ein Kommentar aus. Wird beim Import entfernt.",
+      "quotes": ["Fist my bump."],
+      "tags": ["scifi", "demo"],
+      "published": "2021",
+      "isbn": "9780593135204",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780593135204-L.jpg?default=false",
+      "added": "2026-10-02",
+      "log": [
+        { "date": "2026-10-02", "note": "Angefangen" },
+        { "date": "2026-10-11", "progress": 480, "note": "Rocky!" },
+        { "date": "2026-10-20", "note": "Fertig" }
+      ]
+    },
+    {
+      "id": "frank-schatzing-der-schwarm",
+      "type": "book",
+      "title": "Der Schwarm",
+      "author": "Frank Schätzing",
+      "total": 992,
+      "progress": 310,
+      "status": "reading",
+      "started": "2026-11-20",
+      "tags": ["thriller", "demo"],
+      "published": "2004",
+      "added": "2026-11-20",
+      "log": [{ "date": "2026-11-20", "note": "Angefangen" }, { "date": "2026-12-01", "progress": 310 }]
+    },
+    {
+      "id": "kazuo-ishiguro-klara-and-the-sun",
+      "type": "book",
+      "title": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "total": 303,
+      "status": "want",
+      "tags": ["demo"],
+      "published": "2021",
+      "added": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bücherregal</title>
+<meta name="description" content="Meine Bücher und Hörbücher: gelesen, gehört, kommentiert.">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1916" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand"><span class="brand-mark" aria-hidden="true">▥</span> <span class="brand-text">Bücherregal</span></a>
+  <nav class="nav">
+    <a href="#/" data-nav="shelf">Regal</a>
+    <a href="#/stats" data-nav="stats">Statistik</a>
+    <a href="#/add" data-nav="add" class="nav-add" hidden>+ Neu</a>
+  </nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="foot">
+  <span id="foot-count"></span>
+  <button type="button" id="login-btn" class="link-btn">Bearbeiten</button>
+</footer>
+<div id="toast" role="status" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
