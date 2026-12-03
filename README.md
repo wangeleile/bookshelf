@@ -37,3 +37,11 @@ Tipp: Im Handy-Browser „Zum Home-Bildschirm hinzufügen“, dann startet die S
 ```
 
 `total` und `progress` sind bei Büchern Seiten, bei Hörbüchern Minuten.
+
+## Import aus Goodreads
+
+```
+python3 tools/import_goodreads.py enriched_books.csv [Meine_Buchliste.csv] [autoren_liste.csv]
+```
+
+Aktualisiert vorhandene Einträge anhand der Goodreads-ID; Verlauf, Fortschritt und eigene Kommentare bleiben erhalten.

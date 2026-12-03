@@ -10,21 +10,24 @@ const CONFIG = {
 
 const STATUS = {
   reading: { label: 'Dabei', long: 'Gerade dabei' },
-  read: { label: 'Fertig', long: 'Gelesen & gehört' },
+  read: { label: 'Fertig', long: 'Fertig' },
   want: { label: 'Will ich', long: 'Wunschliste' },
   abandoned: { label: 'Abgebrochen', long: 'Abgebrochen' },
 };
-const TYPE = { book: 'Buch', audiobook: 'Hörbuch' };
+const MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
 
 const app = document.getElementById('app');
 let books = [];
-let filters = { type: 'all', status: 'all', q: '', sort: 'recent' };
+let authors = {};
+let shelfType = 'all';
 
 // ---------- Helpers ----------
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const today = () => new Date().toISOString().slice(0, 10);
 const fmtDate = (d) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }) : '');
-const year = (b) => (b.finished || b.started || b.added || '').slice(0, 4);
+const yearOf = (b) => (b.finished || '').slice(0, 4);
+const link = (b) => `#/b/${encodeURIComponent(b.id)}`;
+const isAudio = (b) => b.type === 'audiobook';
 
 function slugify(s) {
   return String(s).toLowerCase()
@@ -37,13 +40,13 @@ function uniqueId(base) {
   while (books.some((b) => b.id === id)) id = `${slugify(base)}-${n++}`;
   return id;
 }
-// Minuten <-> "12 h 30 min"
 function fmtMinutes(m) {
   if (m == null || m === '') return '';
   m = Math.round(Number(m));
   const h = Math.floor(m / 60), r = m % 60;
   return h ? `${h} h ${String(r).padStart(2, '0')} min` : `${r} min`;
 }
+const hhmm = (m) => (m == null || m === '' ? '' : `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`);
 function parseDuration(v) {
   v = String(v ?? '').trim().toLowerCase();
   if (!v) return null;
@@ -54,8 +57,9 @@ function parseDuration(v) {
   if (/^\d+$/.test(v)) return Number(v);
   return NaN;
 }
-const unitOf = (b) => (b.type === 'audiobook' ? 'min' : 'S.');
-const fmtAmount = (b, v) => (b.type === 'audiobook' ? fmtMinutes(v) : v != null && v !== '' ? `${v} S.` : '');
+const fmtAmount = (b, v) => (isAudio(b) ? fmtMinutes(v) : v != null && v !== '' ? `${v} Seiten` : '');
+// Hörbuch-Länge grob in Seiten umrechnen (1 h ≈ 36 Seiten), damit Buchrücken vergleichbar breit sind
+const pageEq = (b) => (isAudio(b) ? (Number(b.total) || 0) * 0.6 : Number(b.total) || 0);
 function pct(b) {
   if (b.status === 'read') return 100;
   if (!b.total || b.progress == null) return null;
@@ -66,19 +70,49 @@ function stars(r) {
   if (!r) return '';
   return `<span class="stars" aria-label="${r} von 5 Sternen">${'★'.repeat(r)}<span class="off">${'★'.repeat(5 - r)}</span></span>`;
 }
-function hue(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; }
-function coverHtml(b, { badge = true } = {}) {
-  const p = pct(b);
-  const fallback = `<div class="fallback" style="background:hsl(${hue(b.title)} 35% 38%)"><span>${esc(b.title)}</span><small>${esc(b.author)}</small></div>`;
-  const img = b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy" onerror="this.remove()">` : '';
-  return `<div class="cover ${b.type === 'audiobook' ? 'audio' : ''}">${fallback}${img}
-    ${badge && b.type === 'audiobook' ? '<span class="badge">🎧 Hörbuch</span>' : ''}
-    ${b.status === 'reading' && p != null ? `<div class="progress"><span style="width:${p}%"></span></div>` : ''}</div>`;
-}
+function hash(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+const PALETTE = ['#8c2f23', '#2e4d6b', '#3f6b4a', '#b5892f', '#6b3b5c', '#1f5f5f', '#a4522b', '#4d4d6b', '#7a6a3a', '#9c3d54', '#33556e', '#c2a45a', '#5b7a3f', '#2a2a2a', '#d9cfb8', '#7d2e2e'];
+function spineColor(b) { return b.color || colorCache[b.cover] || PALETTE[hash(b.id) % PALETTE.length]; }
 function toast(msg, ms = 2600) {
   const t = document.getElementById('toast');
   t.textContent = msg; t.hidden = false;
   clearTimeout(toast._t); toast._t = setTimeout(() => (t.hidden = true), ms);
+}
+
+// Farbe aus dem Cover ermitteln (klappt nur, wenn der Bildserver CORS erlaubt)
+let colorCache = {};
+try { colorCache = JSON.parse(localStorage.getItem('spine_colors') || '{}'); } catch {}
+const pending = new Set();
+function coverColor(url) {
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      try {
+        const c = document.createElement('canvas'); c.width = 12; c.height = 18;
+        const x = c.getContext('2d'); x.drawImage(img, 0, 0, 12, 18);
+        const d = x.getImageData(0, 0, 12, 18).data;
+        let r = 0, g = 0, bl = 0, n = 0;
+        for (let i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; bl += d[i + 2]; n++; }
+        const k = 0.85; // etwas dunkler, wirkt wie Leinen
+        resolve('#' + [r, g, bl].map((v) => Math.round((v / n) * k).toString(16).padStart(2, '0')).join(''));
+      } catch { resolve(null); }
+    };
+    img.onerror = () => resolve(null);
+    img.src = url;
+  });
+}
+function colorizeSpines() {
+  document.querySelectorAll('[data-cover]').forEach(async (el) => {
+    const url = el.dataset.cover;
+    if (colorCache[url] || pending.has(url)) return;
+    pending.add(url);
+    const c = await coverColor(url);
+    if (!c) return;
+    colorCache[url] = c;
+    try { localStorage.setItem('spine_colors', JSON.stringify(colorCache)); } catch {}
+    document.querySelectorAll(`[data-cover="${CSS.escape(url)}"]`).forEach((s) => s.style.setProperty('--spine', c));
+  });
 }
 
 // ---------- Daten & GitHub ----------
@@ -121,6 +155,7 @@ async function save(mutate, message) {
 }
 
 async function load() {
+  fetch(`data/authors.json?t=${Date.now()}`).then((r) => (r.ok ? r.json() : {})).then((a) => (authors = a)).catch(() => {});
   if (canEdit()) {
     try { books = (await fetchRemote()).books; return; } catch (e) { console.warn(e); }
   }
@@ -128,118 +163,176 @@ async function load() {
   books = r.ok ? (await r.json()).books || [] : [];
 }
 
-// ---------- Ansichten ----------
-function filtered() {
-  const q = filters.q.trim().toLowerCase();
-  return books.filter((b) => {
-    if (filters.type !== 'all' && b.type !== filters.type) return false;
-    if (filters.status !== 'all' && b.status !== filters.status) return false;
-    if (!q) return true;
-    if (q.startsWith('tag:')) return (b.tags || []).some((t) => t.toLowerCase() === q.slice(4));
-    return [b.title, b.author, b.narrator, b.series, ...(b.tags || [])].join(' ').toLowerCase().includes(q);
-  });
+// ---------- Bausteine ----------
+const STAR_SVG = '<svg class="spine-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ED8A19" d="M12 1.5l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.6l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg>';
+const AUDIO_SVG = (c = 'rgba(255,255,255,.85)') => `<svg class="spine-audio" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="${c}" stroke-width="3" d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="2.5" y="14" width="5" height="8" rx="1.5" fill="${c}"/><rect x="16.5" y="14" width="5" height="8" rx="1.5" fill="${c}"/></svg>`;
+
+function spineHtml(b) {
+  const h = hash(b.id);
+  const width = Math.round(Math.max(8, Math.min(26, (pageEq(b) || 300) / 26)));
+  const height = 72 + (h % 34); // 72–105 px
+  const tex = (h >> 5) % 4;
+  const bands = (h >> 9) % 4; // 0: keine, 1: oben, 2: oben+unten, 3: gold
+  const fav = Number(b.rating) === 5;
+  const style = `--spine:${spineColor(b)};background-color:var(--spine);width:${width}px;height:${height}px`;
+  return `<a class="spine-wrapper" href="${link(b)}" title="${esc(b.title)}${b.author ? ' – ' + esc(b.author) : ''}${isAudio(b) ? ' (Hörbuch)' : ''}" aria-label="${esc(b.title)}">
+    <div class="spine tex-${tex}" style="${style}" ${b.cover && !b.color ? `data-cover="${esc(b.cover)}"` : ''}>
+      ${fav ? STAR_SVG : ''}
+      ${bands === 1 || bands === 2 ? '<div class="band"></div>' : bands === 3 ? '<div class="band gold"></div>' : ''}
+      ${bands === 2 ? '<div class="band low"></div>' : ''}
+      ${isAudio(b) ? AUDIO_SVG() : ''}
+    </div>
+    <div class="spine-pop ${b.cover ? 'has-img' : ''}">${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : ''}</div>
+  </a>`;
 }
-function sortList(list) {
-  const by = {
-    recent: (a, b) => (b.finished || b.started || b.added || '').localeCompare(a.finished || a.started || a.added || ''),
-    title: (a, b) => a.title.localeCompare(b.title, 'de'),
-    author: (a, b) => (a.author || '').localeCompare(b.author || '', 'de') || a.title.localeCompare(b.title, 'de'),
-    rating: (a, b) => (b.rating || 0) - (a.rating || 0),
-  }[filters.sort];
-  return [...list].sort(by);
+function shelfHtml(list) {
+  return `<div class="shelf-unit"><div class="shelf-top"></div><div class="shelf-body"><div class="shelf-side"></div>
+    <div class="shelf">${list.map(spineHtml).join('')}</div><div class="shelf-side"></div></div><div class="shelf-bottom"></div></div>`;
+}
+function coverHtml(b) {
+  const c = spineColor(b);
+  return `<div class="cover ${isAudio(b) ? 'audio' : ''}" style="--spine:${c}" ${b.cover && !b.color ? `data-cover="${esc(b.cover)}"` : ''}>
+    <div class="c-spine" style="background-color:var(--spine)"></div>
+    <div class="c-img"><div class="c-fallback"><span>${esc(b.title)}</span><small>${esc(b.author)}</small></div>
+    ${b.cover ? `<img src="${esc(b.cover)}" alt="Cover: ${esc(b.title)}" loading="lazy" onerror="this.remove()">` : ''}</div></div>`;
+}
+function excerpt(text, n = 170) {
+  if (!text) return '';
+  const t = text.replace(/\s+/g, ' ').trim();
+  return t.length > n ? t.slice(0, n).replace(/\s\S*$/, '') + ' …' : t;
 }
 function cardHtml(b) {
-  const meta = b.status === 'reading' && pct(b) != null ? `${pct(b)} %` : esc(b.author);
-  return `<a class="card" href="#/b/${encodeURIComponent(b.id)}">${coverHtml(b)}
-    <div class="card-title">${esc(b.title)}</div>
-    <div class="card-meta">${b.rating ? stars(b.rating) : meta}</div></a>`;
+  const by = [b.author ? `von ${esc(b.author)}` : '', b.narrator ? `gelesen von ${esc(b.narrator)}` : '', b.published ? `erschienen ${esc(b.published)}` : '', b.finished ? `fertig ${fmtDate(b.finished)}` : b.started ? `seit ${fmtDate(b.started)}` : ''].filter(Boolean).join(' · ');
+  return `<div class="book-card">
+    <a href="${link(b)}">${coverHtml(b)}</a>
+    <div>
+      <div class="typ">${isAudio(b) ? 'Hörbuch' : 'Buch'}</div>
+      <a class="title" href="${link(b)}">${esc(b.title)}</a>
+      <div class="byline">${by}</div>
+      ${stars(b.rating)}
+      ${b.review ? `<p class="excerpt">${esc(excerpt(b.review))}</p>` : ''}
+    </div>
+  </div>`;
 }
-const gridHtml = (list) => `<div class="grid">${list.map(cardHtml).join('')}</div>`;
-const sectionHtml = (title, list) => list.length ? `<div class="section-title"><h2>${esc(title)}</h2><span class="count">${list.length}</span></div>${gridHtml(list)}` : '';
+function yearsNav(cur) {
+  const ys = [...new Set(books.filter((b) => b.status === 'read').map(yearOf).filter(Boolean))].sort().reverse();
+  const items = ys.map((y) => (y === cur ? `<span class="cur">${y}</span>` : `<a href="#/log/${y}">${y}</a>`));
+  items.push(cur === 'alle' ? '<span class="cur">alle</span>' : '<a href="#/log/alle">alle</a>');
+  items.push('<a href="#/stats">Statistik</a>');
+  return `<nav class="years-nav">${items.join('<span class="dot">·</span>')}</nav>`;
+}
+function readingAlert() {
+  const reading = books.filter((b) => b.status === 'reading');
+  const noReview = books.filter((b) => b.status === 'read' && !b.review);
+  const parts = [];
+  if (reading.length) parts.push(`Gerade dabei: ${reading.map((b) => `<a href="${link(b)}">${esc(b.title)}</a>${pct(b) != null ? ` (${pct(b)} %)` : ''}`).join(', ')}.`);
+  if (noReview.length && canEdit()) parts.push(`${noReview.length} ${noReview.length === 1 ? 'Titel wartet' : 'Titel warten'} auf einen Kommentar.`);
+  return parts.length ? `<div class="alert">${parts.join(' ')}</div>` : '';
+}
+const byAuthor = (a, b) => (a.author || '').localeCompare(b.author || '', 'de') || a.title.localeCompare(b.title, 'de');
 
-function renderShelf() {
-  const chip = (group, val, label) => `<button type="button" class="chip" data-${group}="${val}" aria-pressed="${filters[group] === val}">${label}</button>`;
-  const list = sortList(filtered());
-  let body;
-  if (!books.length) {
-    body = `<div class="empty"><h2>Noch leer</h2><p>Hier erscheinen deine Bücher und Hörbücher.</p>${canEdit() ? '<a class="btn primary" href="#/add">Erstes Buch eintragen</a>' : ''}</div>`;
-  } else if (!list.length) {
-    body = `<div class="empty">Nichts gefunden.</div>`;
-  } else if (filters.status === 'all' && !filters.q && filters.sort === 'recent') {
-    const reading = list.filter((b) => b.status === 'reading');
-    const read = list.filter((b) => b.status === 'read');
-    const years = [...new Set(read.map(year))].sort().reverse();
-    body = sectionHtml(STATUS.reading.long, reading)
-      + years.map((y) => sectionHtml(y ? `Fertig ${y}` : 'Fertig, ohne Datum', read.filter((b) => year(b) === y))).join('')
-      + sectionHtml(STATUS.want.long, list.filter((b) => b.status === 'want'))
-      + sectionHtml(STATUS.abandoned.long, list.filter((b) => b.status === 'abandoned'));
-  } else {
-    body = `<div class="section-title"><span class="count">${list.length} Treffer</span></div>${gridHtml(list)}`;
-  }
+// ---------- Ansichten ----------
+function renderHome() {
+  const shown = books.filter((b) => b.status !== 'want' && (shelfType === 'all' || b.type === shelfType)).sort(byAuthor);
+  const btn = (v, l) => `<button type="button" data-type="${v}" aria-pressed="${shelfType === v}">${l}</button>`;
   app.innerHTML = `
-    <div class="controls">
-      <input class="search" type="search" placeholder="Titel, Autor:in, Sprecher:in, Tag …" value="${esc(filters.q)}" aria-label="Suchen">
-      <select class="select" aria-label="Sortierung">
-        ${[['recent', 'Neueste'], ['title', 'Titel'], ['author', 'Autor:in'], ['rating', 'Bewertung']].map(([v, l]) => `<option value="${v}" ${filters.sort === v ? 'selected' : ''}>${l}</option>`).join('')}
-      </select>
-    </div>
-    <div class="controls">
-      <div class="chips">${chip('type', 'all', 'Alle')}${chip('type', 'book', '📖 Bücher')}${chip('type', 'audiobook', '🎧 Hörbücher')}</div>
-      <div class="chips">${chip('status', 'all', 'Jeder Status')}${Object.entries(STATUS).map(([k, v]) => chip('status', k, v.label)).join('')}</div>
-    </div>
-    ${body}`;
-  const search = app.querySelector('.search');
-  search.addEventListener('input', () => { filters.q = search.value; const pos = search.selectionStart; renderShelf(); const s = app.querySelector('.search'); s.focus(); s.setSelectionRange(pos, pos); });
-  app.querySelector('.select').addEventListener('change', (e) => { filters.sort = e.target.value; renderShelf(); });
-  app.querySelectorAll('[data-type]').forEach((el) => el.addEventListener('click', () => { filters.type = el.dataset.type; renderShelf(); }));
-  app.querySelectorAll('[data-status]').forEach((el) => el.addEventListener('click', () => { filters.status = el.dataset.status; renderShelf(); }));
+    ${readingAlert()}
+    <h1>Willkommen im Bücherregal!</h1>
+    <div class="filters">${btn('all', 'alles')}${btn('book', 'Bücher')}${btn('audiobook', 'Hörbücher')}</div>
+    ${books.length ? shelfHtml(shown) : `<div class="empty">Das Regal ist noch leer.${canEdit() ? ' <a href="#/add">Ersten Titel eintragen</a>' : ''}</div>`}
+    <div class="shelf-legend"><span>${STAR_SVG.replace('class="spine-star"', '')}Lieblingsbuch</span><span>${AUDIO_SVG('#777').replace('class="spine-audio"', '')}Hörbuch</span><span>Breite = Länge</span></div>`;
+  app.querySelectorAll('[data-type]').forEach((el) => el.addEventListener('click', () => { shelfType = el.dataset.type; renderHome(); }));
+}
+
+function renderLog(year) {
+  const ys = [...new Set(books.filter((b) => b.status === 'read').map(yearOf).filter(Boolean))].sort().reverse();
+  if (!year) year = ys[0] || String(new Date().getFullYear());
+  const all = year === 'alle';
+  const list = books.filter((b) => b.status === 'read' && (all || yearOf(b) === year)).sort((a, b) => (b.finished || '').localeCompare(a.finished || ''));
+  const nB = list.filter((b) => !isAudio(b)).length, nA = list.length - nB;
+  const thisYear = String(new Date().getFullYear()) === year;
+  const head = all ? `Alle ${list.length} Titel, die ich fertig habe`
+    : `Die ${list.length} Titel, die ich ${thisYear ? 'bisher ' : ''}${year} gelesen und gehört habe`;
+  app.innerHTML = `
+    ${yearsNav(year)}
+    <div class="log-head"><h1>${esc(head)}</h1>${all ? '' : `<a href="#/log/${year}/stats">Jahresrückblick</a>`}</div>
+    <p class="muted" style="margin:0">${nB} ${nB === 1 ? 'Buch' : 'Bücher'} · ${nA} ${nA === 1 ? 'Hörbuch' : 'Hörbücher'}</p>
+    ${list.length ? shelfHtml([...list].reverse()) + `<div class="cards">${list.map(cardHtml).join('')}</div>` : '<div class="empty">In diesem Jahr ist noch nichts fertig.</div>'}`;
+}
+
+function renderQueue() {
+  const reading = books.filter((b) => b.status === 'reading').sort((a, b) => (b.started || '').localeCompare(a.started || ''));
+  const want = books.filter((b) => b.status === 'want').sort((a, b) => (b.added || '').localeCompare(a.added || ''));
+  const dropped = books.filter((b) => b.status === 'abandoned').sort(byAuthor);
+  app.innerHTML = `
+    ${reading.length ? `<h1>Gerade dabei</h1><div class="cards">${reading.map(cardHtml).join('')}</div>` : ''}
+    <h1>Wunschliste</h1>
+    ${want.length ? shelfHtml(want) + `<div class="cards">${want.map(cardHtml).join('')}</div>` : '<div class="empty">Die Wunschliste ist leer.</div>'}
+    ${dropped.length ? `<h2>Abgebrochen</h2><div class="cards">${dropped.map(cardHtml).join('')}</div>` : ''}`;
 }
 
 function renderDetail(id) {
   const b = books.find((x) => x.id === id);
   if (!b) { app.innerHTML = '<div class="empty">Eintrag nicht gefunden. <a href="#/">Zum Regal</a></div>'; return; }
   const p = pct(b);
-  const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
+  const row = (k, v) => (v ? `<tr><th>${k}:</th><td>${v}</td></tr>` : '');
   const log = [...(b.log || [])].sort((x, y) => (y.date || '').localeCompare(x.date || ''));
+  const yearLink = (d) => (d ? `<a href="#/log/${d.slice(0, 4)}">${d.slice(0, 4)}</a>${d.slice(4)}` : '');
+  const paragraphs = (b.review || '').split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
+  const sections = [['metadaten', 'Metadaten'], paragraphs.length && ['kommentar', 'Kommentar'], b.quotes?.length && ['zitate', 'Zitate'], log.length && ['verlauf', 'Verlauf']].filter(Boolean);
   app.innerHTML = `
-    <a class="back" href="#/">← Regal</a>
-    <article class="detail">
-      <div>${coverHtml(b, { badge: false })}</div>
+    <div style="--book-color:${spineColor(b)}">
+    <div class="book-meta-wrapper" id="metadaten">
       <div>
-        <span class="pill ${b.type}">${b.type === 'audiobook' ? '🎧 Hörbuch' : '📖 Buch'}</span>
-        <h1 style="margin-top:8px">${esc(b.title)}</h1>
-        <p class="byline">von ${esc(b.author || 'unbekannt')}${b.narrator ? ` · gelesen von ${esc(b.narrator)}` : ''}</p>
-        ${b.rating ? `<div style="font-size:1.2rem">${stars(b.rating)}</div>` : ''}
-        ${b.status === 'reading' && p != null ? `<div class="bar"><span style="width:${p}%"></span></div><div class="muted" style="font-size:.85rem">${fmtAmount(b, b.progress)} von ${fmtAmount(b, b.total)} · ${p} %</div>` : ''}
-        <dl class="meta">
-          ${row('Status', STATUS[b.status]?.long)}
+        <h1>${esc(b.title)}</h1>
+        <table class="meta">
+          ${row('Typ', isAudio(b) ? 'Hörbuch' : 'Buch')}
+          ${row('Autor:in', b.author ? `<a href="#/a/${encodeURIComponent(b.author)}">${esc(b.author)}</a>${b.published ? ` (${esc(b.published)})` : ''}` : '')}
+          ${row('Gelesen von', esc(b.narrator))}
           ${row('Serie', esc(b.series))}
-          ${row(b.type === 'audiobook' ? 'Länge' : 'Seiten', esc(fmtAmount(b, b.total)))}
-          ${row('Erschienen', esc(b.published))}
-          ${row('Angefangen', fmtDate(b.started))}
-          ${row('Fertig', fmtDate(b.finished))}
-          ${row('Hinzugefügt', fmtDate(b.added))}
+          ${row('Status', STATUS[b.status]?.long)}
+          ${row('Hinzugefügt', yearLink(b.added))}
+          ${row('Angefangen', yearLink(b.started))}
+          ${row('Fertig', yearLink(b.finished))}
+          ${row(isAudio(b) ? 'Länge' : 'Seiten', esc(fmtAmount(b, b.total)))}
+          ${b.status === 'reading' && p != null ? row('Fortschritt', `${esc(fmtAmount(b, b.progress))} · ${p} %<div class="bar"><span style="width:${p}%"></span></div>`) : ''}
+          ${row('Tags', (b.tags || []).map((t) => `<a href="#/t/${encodeURIComponent(t)}">${esc(t)}</a>`).join(', '))}
+          ${row('Verlag', esc(b.publisher))}
           ${row('ISBN', esc(b.isbn))}
-          ${row('Tags', b.tags?.length ? `<span class="tags">${b.tags.map((t) => `<a class="tag" href="#/?q=tag:${encodeURIComponent(t)}">${esc(t)}</a>`).join('')}</span>` : '')}
-        </dl>
-        ${canEdit() ? quickTrackHtml(b) : ''}
-        ${b.review ? `<h2>Kommentar</h2><div class="review">${esc(b.review)}</div>` : ''}
-        ${b.quotes?.length ? `<h2 style="margin-top:22px">Zitate</h2>${b.quotes.map((q) => `<blockquote class="quote">${esc(q)}</blockquote>`).join('')}` : ''}
-        ${log.length ? `<h2 style="margin-top:22px">Verlauf</h2><ul class="log">${log.map((l) => `<li><time>${fmtDate(l.date)}</time><span>${l.progress != null ? `<b>${esc(fmtAmount(b, l.progress))}</b> ` : ''}${esc(l.note || '')}</span></li>`).join('')}</ul>` : ''}
-        ${canEdit() ? `<div class="actions"><a class="btn" href="#/edit/${encodeURIComponent(b.id)}">Bearbeiten</a></div>` : ''}
+          ${row('Links', [b.goodreads ? `<a href="https://www.goodreads.com/book/show/${encodeURIComponent(b.goodreads)}" target="_blank" rel="noopener">Goodreads</a>` : '', b.isbn ? `<a href="https://openlibrary.org/isbn/${encodeURIComponent(b.isbn)}" target="_blank" rel="noopener">Open Library</a>` : ''].filter(Boolean).join(' · '))}
+          ${row('Bewertung', stars(b.rating))}
+        </table>
       </div>
-    </article>`;
+      ${coverHtml(b)}
+    </div>
+    ${canEdit() ? quickTrackHtml(b) : ''}
+    ${sections.length > 1 ? `<div class="toc"><h3 style="margin-top:0">Inhalt</h3><ul>${sections.map(([a, l]) => `<li><a href="javascript:void(0)" data-jump="${a}">${l}</a></li>`).join('')}</ul></div>` : ''}
+    ${b.description ? `<details class="blurb"><summary>Klappentext</summary><p>${esc(b.description)}</p></details>` : ''}
+    ${paragraphs.length ? `<h2 id="kommentar">Kommentar</h2><article class="review">${paragraphs.map((x) => `<p>${esc(x)}</p>`).join('')}</article>` : ''}
+    ${b.quotes?.length ? `<h2 id="zitate">Zitate</h2>${b.quotes.map((q) => `<blockquote class="quote">${esc(q)}</blockquote>`).join('')}` : ''}
+    ${log.length ? `<h2 id="verlauf">Verlauf</h2><ul class="log-list">${log.map((l) => `<li><time>${fmtDate(l.date)}</time><span>${l.progress != null ? `<b>${esc(fmtAmount(b, l.progress))}</b> ` : ''}${esc(l.note || '')}</span></li>`).join('')}</ul>` : ''}
+    ${canEdit() ? `<div class="actions"><a class="btn" href="#/edit/${encodeURIComponent(b.id)}">Bearbeiten</a></div>` : ''}
+    </div>`;
+  app.querySelectorAll('[data-jump]').forEach((a) => a.addEventListener('click', () => document.getElementById(a.dataset.jump)?.scrollIntoView({ behavior: 'smooth' })));
   if (canEdit()) bindQuickTrack(b);
+}
+
+function renderFiltered(kind, value) {
+  const list = books.filter((b) => (kind === 'a' ? b.author === value : (b.tags || []).includes(value))).sort((a, b) => (b.finished || b.added || '').localeCompare(a.finished || a.added || ''));
+  const au = kind === 'a' ? authors[value] : null;
+  const gr = au?.goodreads ? ` · <a href="https://www.goodreads.com/author/show/${encodeURIComponent(au.goodreads)}" target="_blank" rel="noopener">Goodreads</a>` : '';
+  app.innerHTML = `<h1>${kind === 'a' ? esc(value) : `Tag: ${esc(value)}`}</h1><p class="muted" style="margin:0">${list.length} Titel${gr}</p>
+    ${shelfHtml(list)}<div class="cards">${list.map(cardHtml).join('')}</div>`;
 }
 
 // Schnelles Tracken direkt auf der Detailseite
 function quickTrackHtml(b) {
-  const isAudio = b.type === 'audiobook';
-  return `<form class="panel form" id="track" style="margin:16px 0">
-    <h2 style="margin:0">Fortschritt eintragen</h2>
+  const audio = isAudio(b);
+  return `<form class="panel form" id="track">
+    <h3 style="margin:0">Fortschritt eintragen</h3>
     <div class="row">
-      <label class="field"><span>${isAudio ? 'Gehört bis (z. B. 5:30)' : 'Seite'}</span>
-        <input name="progress" inputmode="${isAudio ? 'text' : 'numeric'}" placeholder="${isAudio ? 'h:mm' : 'Seite'}" value="${b.progress != null ? esc(isAudio ? `${Math.floor(b.progress / 60)}:${String(b.progress % 60).padStart(2, '0')}` : b.progress) : ''}"></label>
+      <label class="field"><span>${audio ? 'Gehört bis (h:mm)' : 'Seite'}</span>
+        <input name="progress" inputmode="${audio ? 'text' : 'numeric'}" placeholder="${audio ? '5:30' : 'Seite'}" value="${b.progress != null ? esc(audio ? hhmm(b.progress) : b.progress) : ''}"></label>
       <label class="field"><span>Datum</span><input name="date" type="date" value="${today()}"></label>
     </div>
     <label class="field"><span>Notiz (optional)</span><input name="note" placeholder="Gedanke, Stelle, Eindruck …"></label>
@@ -252,7 +345,7 @@ function quickTrackHtml(b) {
 }
 function bindQuickTrack(b) {
   const form = document.getElementById('track');
-  const isAudio = b.type === 'audiobook';
+  const audio = isAudio(b);
   const run = async (fn, msg, okText) => {
     form.querySelectorAll('button').forEach((x) => (x.disabled = true));
     try { await save((list) => { const x = list.find((y) => y.id === b.id); if (x) fn(x); return list; }, msg); toast(okText); route(); }
@@ -262,7 +355,7 @@ function bindQuickTrack(b) {
     e.preventDefault();
     const fd = new FormData(form);
     const raw = fd.get('progress');
-    const val = raw === '' ? null : isAudio ? parseDuration(raw) : Number(raw);
+    const val = raw === '' ? null : audio ? parseDuration(raw) : Number(raw);
     if (Number.isNaN(val)) { toast('Fortschritt nicht erkannt. Beispiel: 5:30'); return; }
     const date = fd.get('date') || today();
     const note = fd.get('note').trim();
@@ -290,23 +383,22 @@ function renderForm(id) {
   const existing = id ? books.find((b) => b.id === id) : null;
   if (id && !existing) { app.innerHTML = '<div class="empty">Eintrag nicht gefunden.</div>'; return; }
   const b = existing || { type: 'book', status: 'reading', rating: 0, tags: [], quotes: [] };
-  const isAudio = b.type === 'audiobook';
+  const audio = isAudio(b);
   const radio = (name, val, label, cur) => `<label><input type="radio" name="${name}" value="${val}" ${cur === val ? 'checked' : ''}>${label}</label>`;
   app.innerHTML = `
-    <a class="back" href="${existing ? `#/b/${encodeURIComponent(b.id)}` : '#/'}">← Zurück</a>
     <h1>${existing ? 'Bearbeiten' : 'Neu eintragen'}</h1>
-    ${existing ? '' : `<div class="panel form" style="margin-bottom:18px">
-      <label class="field"><span>Suchen (Titel, Autor:in oder ISBN), füllt Cover & Daten aus</span>
+    ${existing ? '' : `<div class="panel form">
+      <label class="field"><span>Suchen (Titel, Autor:in oder ISBN), füllt Cover und Daten aus</span>
         <input id="lookup" type="search" placeholder="z. B. Der Schwarm Schätzing" enterkeyhint="search"></label>
       <div class="results" id="results"></div>
     </div>`}
     <form class="form" id="edit">
-      <div class="seg">${radio('type', 'book', '📖 Buch', b.type)}${radio('type', 'audiobook', '🎧 Hörbuch', b.type)}</div>
+      <div class="seg">${radio('type', 'book', 'Buch', b.type)}${radio('type', 'audiobook', 'Hörbuch', b.type)}</div>
       <label class="field"><span>Titel *</span><input name="title" required value="${esc(b.title)}"></label>
       <label class="field"><span>Autor:in</span><input name="author" value="${esc(b.author)}"></label>
-      <label class="field" data-audio ${isAudio ? '' : 'hidden'}><span>Gelesen von (Sprecher:in)</span><input name="narrator" value="${esc(b.narrator)}"></label>
+      <label class="field" data-audio ${audio ? '' : 'hidden'}><span>Gelesen von (Sprecher:in)</span><input name="narrator" value="${esc(b.narrator)}"></label>
       <div class="row">
-        <label class="field"><span data-total-label>${isAudio ? 'Länge (h:mm)' : 'Seiten'}</span><input name="total" value="${esc(isAudio ? (b.total ? `${Math.floor(b.total / 60)}:${String(b.total % 60).padStart(2, '0')}` : '') : b.total ?? '')}"></label>
+        <label class="field"><span data-total-label>${audio ? 'Länge (h:mm)' : 'Seiten'}</span><input name="total" value="${esc(audio ? hhmm(b.total) : b.total ?? '')}"></label>
         <label class="field"><span>Serie</span><input name="series" value="${esc(b.series)}"></label>
       </div>
       <div class="field"><span>Status</span><div class="seg status">${Object.entries(STATUS).map(([k, v]) => radio('status', k, v.label, b.status)).join('')}</div></div>
@@ -314,8 +406,8 @@ function renderForm(id) {
         <label class="field"><span>Angefangen</span><input type="date" name="started" value="${esc(b.started)}"></label>
         <label class="field"><span>Fertig</span><input type="date" name="finished" value="${esc(b.finished)}"></label>
       </div>
-      <div class="field"><span>Bewertung</span><div class="rating-input" id="rating">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-r="${n}" aria-label="${n} Sterne">★</button>`).join('')}</div></div>
-      <label class="field"><span>Kommentar</span><textarea name="review" placeholder="Was hat dir gefallen, was nicht?">${esc(b.review)}</textarea></label>
+      <div class="field"><span>Bewertung (5 Sterne = Stern am Buchrücken)</span><div class="rating-input" id="rating">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-r="${n}" aria-label="${n} Sterne">★</button>`).join('')}</div></div>
+      <label class="field"><span>Kommentar (Absätze durch Leerzeile)</span><textarea name="review" placeholder="Was hat dir gefallen, was nicht?">${esc(b.review)}</textarea></label>
       <label class="field"><span>Zitate (durch Leerzeile getrennt)</span><textarea name="quotes">${esc((b.quotes || []).join('\n\n'))}</textarea></label>
       <label class="field"><span>Tags (durch Komma getrennt)</span><input name="tags" value="${esc((b.tags || []).join(', '))}" placeholder="scifi, krimi, sachbuch"></label>
       <div class="row">
@@ -323,9 +415,14 @@ function renderForm(id) {
         <label class="field"><span>ISBN</span><input name="isbn" value="${esc(b.isbn)}" inputmode="numeric"></label>
       </div>
       <label class="field"><span>Cover-URL</span><input name="cover" type="url" value="${esc(b.cover)}"></label>
+      <div class="row">
+        <label class="field"><span>Farbe des Buchrückens</span><input name="color" type="color" value="${esc(spineColor(b).length === 7 ? spineColor(b) : '#8c2f23')}"></label>
+        <label class="field"><span>&nbsp;</span><label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" name="autocolor" ${b.color ? '' : 'checked'} style="width:auto;min-height:0"> automatisch aus Cover</label></label>
+      </div>
       <div class="actions">
         <button class="btn primary" type="submit">Speichern</button>
         ${existing ? '<button class="btn danger" type="button" id="del">Löschen</button>' : ''}
+        <a class="btn" href="${existing ? link(b) : '#/'}">Abbrechen</a>
       </div>
     </form>`;
 
@@ -335,10 +432,11 @@ function renderForm(id) {
   paintRating();
   form.querySelectorAll('[data-r]').forEach((x) => x.addEventListener('click', () => { const n = Number(x.dataset.r); rating = rating === n ? 0 : n; paintRating(); }));
   form.querySelectorAll('input[name="type"]').forEach((r) => r.addEventListener('change', () => {
-    const audio = form.type.value === 'audiobook';
-    form.querySelector('[data-audio]').hidden = !audio;
-    form.querySelector('[data-total-label]').textContent = audio ? 'Länge (h:mm)' : 'Seiten';
+    const a = form.type.value === 'audiobook';
+    form.querySelector('[data-audio]').hidden = !a;
+    form.querySelector('[data-total-label]').textContent = a ? 'Länge (h:mm)' : 'Seiten';
   }));
+  form.color.addEventListener('input', () => (form.autocolor.checked = false));
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -355,9 +453,11 @@ function renderForm(id) {
       quotes: fd.get('quotes').split(/\n\s*\n/).map((q) => q.trim()).filter(Boolean),
       tags: fd.get('tags').split(',').map((t) => t.trim().toLowerCase()).filter(Boolean),
       published: fd.get('published').trim(), isbn: fd.get('isbn').trim(), cover: fd.get('cover').trim(),
+      color: fd.get('autocolor') ? '' : fd.get('color'),
     };
     if (data.status === 'read' && !data.finished) data.finished = today();
     if (data.status === 'reading' && !data.started) data.started = today();
+    if (!data.color && data.cover) data.color = (await coverColor(data.cover)) || '';
     for (const k of Object.keys(data)) if (data[k] === '' || data[k] == null || (Array.isArray(data[k]) && !data[k].length) || (k === 'rating' && !data[k])) delete data[k];
     const newId = existing ? existing.id : uniqueId(`${data.author || ''} ${data.title}`);
     form.querySelector('[type=submit]').disabled = true;
@@ -397,7 +497,7 @@ function renderForm(id) {
         results.innerHTML = '<div class="muted">Suche …</div>';
         try {
           const isIsbn = /^[\d-]{10,17}x?$/i.test(q);
-          const url = `https://openlibrary.org/search.json?${isIsbn ? 'isbn' : 'q'}=${encodeURIComponent(q.replace(/-/g, isIsbn ? '' : '-'))}&limit=8&fields=title,author_name,first_publish_year,cover_i,isbn,number_of_pages_median,subject`;
+          const url = `https://openlibrary.org/search.json?${isIsbn ? 'isbn' : 'q'}=${encodeURIComponent(isIsbn ? q.replace(/-/g, '') : q)}&limit=8&fields=title,author_name,first_publish_year,cover_i,isbn,number_of_pages_median`;
           const docs = (await (await fetch(url)).json()).docs || [];
           if (!docs.length) { results.innerHTML = '<div class="muted">Nichts gefunden. Du kannst die Felder auch von Hand ausfüllen.</div>'; return; }
           results.innerHTML = docs.map((d, i) => `<button type="button" class="result" data-i="${i}">
@@ -422,43 +522,86 @@ function renderForm(id) {
   }
 }
 
+// ---------- Statistik ----------
+let statsType = 'all';
 function renderStats() {
-  const done = books.filter((b) => b.status === 'read');
-  const audio = done.filter((b) => b.type === 'audiobook');
-  const pages = done.filter((b) => b.type === 'book').reduce((s, b) => s + (Number(b.total) || 0), 0);
-  const minutes = audio.reduce((s, b) => s + (Number(b.total) || 0), 0);
-  const rated = done.filter((b) => b.rating);
-  const avg = rated.length ? (rated.reduce((s, b) => s + b.rating, 0) / rated.length).toFixed(1).replace('.', ',') : '–';
-  const years = {};
-  for (const b of done) { const y = year(b) || '?'; years[y] ||= { book: 0, audiobook: 0 }; years[y][b.type]++; }
-  const ys = Object.keys(years).sort().reverse();
-  const max = Math.max(1, ...ys.map((y) => years[y].book + years[y].audiobook));
-  const authors = Object.entries(done.reduce((m, b) => { if (b.author) m[b.author] = (m[b.author] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1]).slice(0, 8);
-  const kpi = (v, l) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`;
+  const done = books.filter((b) => b.status === 'read' && b.finished && (statsType === 'all' || b.type === statsType));
+  const ys = [...new Set(done.map(yearOf))].sort().reverse();
+  const grid = {};
+  for (const b of done) { const y = yearOf(b), m = Number(b.finished.slice(5, 7)) - 1; (grid[y] ||= Array(12).fill(0))[m]++; }
+  const maxCell = Math.max(1, ...Object.values(grid).flat());
+  const maxYear = Math.max(1, ...ys.map((y) => grid[y].reduce((s, v) => s + v, 0)));
+  const shade = (v) => (v ? `rgba(155, 42, 34, ${0.15 + 0.85 * (v / maxCell)})` : '#f3eded');
+  const btn = (v, l) => `<button type="button" data-st="${v}" aria-pressed="${statsType === v}">${l}</button>`;
+  const all = books.filter((b) => b.status === 'read');
+  const hours = Math.round(all.filter(isAudio).reduce((s, b) => s + (Number(b.total) || 0), 0) / 60);
+  const pages = all.filter((b) => !isAudio(b)).reduce((s, b) => s + (Number(b.total) || 0), 0);
   app.innerHTML = `
     <h1>Statistik</h1>
-    <div class="kpis">
-      ${kpi(done.length, 'fertig insgesamt')}
-      ${kpi(done.length - audio.length, 'Bücher gelesen')}
-      ${kpi(audio.length, 'Hörbücher gehört')}
-      ${kpi(Math.round(minutes / 60).toLocaleString('de-DE'), 'Stunden gehört')}
-      ${kpi(pages.toLocaleString('de-DE'), 'Seiten gelesen')}
-      ${kpi(avg, 'Ø Bewertung')}
+    <div class="big-numbers">
+      <div><b>${all.length}</b><span>Titel fertig</span></div>
+      <div><b>${pages.toLocaleString('de-DE')}</b><span>Seiten gelesen</span></div>
+      <div><b>${hours.toLocaleString('de-DE')}</b><span>Stunden gehört</span></div>
     </div>
-    <h2>Pro Jahr</h2>
-    <div class="legend"><span><i style="background:var(--book)"></i>Bücher</span><span><i style="background:var(--audio)"></i>Hörbücher</span></div>
-    <div class="years">${ys.length ? ys.map((y) => { const t = years[y]; const n = t.book + t.audiobook; return `<div class="year-row"><span>${esc(y)}</span><div class="year-bar" style="width:${(n / max) * 100}%"><span class="b" style="flex:${t.book}"></span><span class="a" style="flex:${t.audiobook}"></span></div><span class="muted">${t.book} + ${t.audiobook}</span></div>`; }).join('') : '<p class="muted">Noch nichts abgeschlossen.</p>'}</div>
-    ${authors.length ? `<h2 style="margin-top:26px">Meiste Titel von</h2><ol>${authors.map(([a, n]) => `<li><a href="#/?q=${encodeURIComponent(a)}">${esc(a)}</a> <span class="muted">(${n})</span></li>`).join('')}</ol>` : ''}`;
+    <div class="filters">${btn('all', 'alles')}${btn('book', 'Bücher')}${btn('audiobook', 'Hörbücher')}</div>
+    <div class="heat-wrap"><div class="heat">
+      <span></span>${MONTHS.map((m) => `<span class="mh">${m[0]}</span>`).join('')}<span></span>
+      ${ys.map((y) => { const row = grid[y]; const tot = row.reduce((s, v) => s + v, 0); return `<span class="y"><a href="#/log/${y}/stats">${y}</a></span>${row.map((v, i) => `<span class="cell" style="background:${shade(v)}" title="${MONTHS[i]} ${y}: ${v}"></span>`).join('')}<span class="tot"><span style="width:${(tot / maxYear) * 100}%"></span>${tot}</span>`; }).join('')}
+    </div></div>
+    ${ys.length ? '' : '<div class="empty">Noch keine fertigen Titel mit Datum.</div>'}
+    <p class="center muted" style="font-size:1rem">Ein Kästchen pro Monat, je dunkler, desto mehr. Jahreszahl antippen für den Jahresrückblick.</p>`;
+  app.querySelectorAll('[data-st]').forEach((el) => el.addEventListener('click', () => { statsType = el.dataset.st; renderStats(); }));
 }
 
+function renderYearStats(year) {
+  const list = books.filter((b) => b.status === 'read' && yearOf(b) === year).sort((a, b) => (a.finished || '').localeCompare(b.finished || ''));
+  const ys = [...new Set(books.filter((b) => b.status === 'read').map(yearOf).filter(Boolean))].sort();
+  const i = ys.indexOf(year);
+  const prev = ys[i - 1], next = ys[i + 1];
+  const nav = `<div class="year-links"><span>${prev ? `<a href="#/log/${prev}/stats">${prev}</a>` : ''}</span><a href="#/log/${year}">Zum Log ${year}</a><span>${next ? `<a href="#/log/${next}/stats">${next}</a>` : ''}</span></div>`;
+  if (!list.length) { app.innerHTML = `${nav}<div class="year-title"><h1>${esc(year)}</h1></div><div class="empty">Keine fertigen Titel.</div>`; return; }
+  const rated = list.filter((b) => b.rating);
+  const avg = rated.length ? (rated.reduce((s, b) => s + b.rating, 0) / rated.length).toFixed(1).replace('.', ',') : '–';
+  const bks = list.filter((b) => !isAudio(b) && b.total), auds = list.filter((b) => isAudio(b) && b.total);
+  const pages = bks.reduce((s, b) => s + b.total, 0), mins = auds.reduce((s, b) => s + b.total, 0);
+  const months = Array(12).fill(0); list.forEach((b) => months[Number(b.finished.slice(5, 7)) - 1]++);
+  const busiest = months.indexOf(Math.max(...months));
+  const mini = (b) => `<a href="${link(b)}">${coverHtml(b)}</a>`;
+  const pair = (lt, lv, ls, a, c, rt, rv, rs) => (a && c ? `<div class="pair"><div class="l">${lt}<b>${lv}</b><small>${ls}</small></div>${mini(a)}${mini(c)}<div>${rt}<b>${rv}</b><small>${rs}</small></div></div>` : '');
+  const byLen = (arr) => [...arr].sort((a, b) => a.total - b.total);
+  const reviewed = list.filter((b) => b.review);
+  const words = (b) => b.review.trim().split(/\s+/).length;
+  const byWords = [...reviewed].sort((a, b) => words(a) - words(b));
+  const d = (x) => new Date(x + 'T12:00:00').toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit' });
+  app.innerHTML = `
+    ${nav}
+    <div class="year-title"><h1>${esc(year)}</h1></div>
+    <div class="big-numbers">
+      <div><b>${list.length}</b><span>Titel</span></div>
+      <div><b>${avg}</b><span>Ø Bewertung</span></div>
+      <div><b>${pages.toLocaleString('de-DE')}</b><span>Seiten</span></div>
+    </div>
+    <div class="big-numbers" style="margin-top:0">
+      <div><b>${list.length - list.filter(isAudio).length}</b><span>Bücher</span></div>
+      <div><b>${list.filter(isAudio).length}</b><span>Hörbücher</span></div>
+      <div><b>${Math.round(mins / 60)}</b><span>Stunden gehört</span></div>
+    </div>
+    ${bks.length > 1 ? pair('Kürzestes Buch', byLen(bks)[0].total, 'Seiten', byLen(bks)[0], byLen(bks).at(-1), 'Längstes Buch', byLen(bks).at(-1).total, 'Seiten') : ''}
+    ${auds.length > 1 ? pair('Kürzestes Hörbuch', hhmm(byLen(auds)[0].total), 'Stunden', byLen(auds)[0], byLen(auds).at(-1), 'Längstes Hörbuch', hhmm(byLen(auds).at(-1).total), 'Stunden') : ''}
+    ${list.length > 1 ? pair('Erster Titel', d(list[0].finished), '', list[0], list.at(-1), 'Letzter Titel', d(list.at(-1).finished), '') : ''}
+    <p class="center">Aktivster Monat: <b>${MONTHS[busiest]}</b> (${months[busiest]})</p>
+    ${byWords.length > 1 ? pair('Kürzester Kommentar', words(byWords[0]), 'Wörter', byWords[0], byWords.at(-1), 'Längster Kommentar', words(byWords.at(-1)), 'Wörter') : ''}
+    ${shelfHtml(list)}`;
+}
+
+// ---------- Anmelden ----------
 function renderLogin() {
   app.innerHTML = `
-    <a class="back" href="#/">← Regal</a>
     <h1>Bearbeiten freischalten</h1>
     ${canEdit() ? `<p>Dieses Gerät ist freigeschaltet.</p><button class="btn" id="logout">Abmelden</button>` : `
     <form class="form panel" id="login">
       <p style="margin:0">Zum Bearbeiten braucht dieses Gerät einmalig einen GitHub-Token. Er bleibt nur in diesem Browser gespeichert.</p>
-      <ol style="margin:0;padding-left:20px">
+      <ol style="margin:0;padding-left:22px">
         <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Fine-grained Token erstellen</a></li>
         <li>Repository access: <b>Only select repositories</b> → <b>${esc(CONFIG.repo)}</b></li>
         <li>Permissions → Repository → <b>Contents: Read and write</b></li>
@@ -483,27 +626,30 @@ function renderLogin() {
 function updateChrome() {
   document.querySelector('.nav-add').hidden = !canEdit();
   document.getElementById('login-btn').textContent = canEdit() ? 'Abmelden' : 'Bearbeiten';
-  const done = books.filter((b) => b.status === 'read').length;
-  document.getElementById('foot-count').textContent = `${books.length} Titel · ${done} fertig`;
+  const done = books.filter((b) => b.status === 'read');
+  const nA = done.filter(isAudio).length;
+  document.getElementById('foot-count').textContent = `${books.length} Titel · ${done.length - nA} gelesen · ${nA} gehört`;
 }
 function route() {
-  const h = decodeURIComponent(location.hash.slice(1) || '/');
-  const [path, query] = h.split('?');
-  const parts = path.split('/').filter(Boolean);
-  document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('active', (a.dataset.nav === 'shelf' && !parts.length) || a.dataset.nav === parts[0]));
+  const h = location.hash.slice(1) || '/';
+  const parts = h.split('/').filter(Boolean).map(decodeURIComponent);
+  document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('active', a.dataset.nav === parts[0]));
   updateChrome();
-  if (!parts.length) {
-    const q = new URLSearchParams(query || '').get('q');
-    if (q != null) { filters.q = q; history.replaceState(null, '', '#/'); }
-    renderShelf();
-  } else if (parts[0] === 'b') renderDetail(parts.slice(1).join('/'));
-  else if (parts[0] === 'add') renderForm(null);
-  else if (parts[0] === 'edit') renderForm(parts.slice(1).join('/'));
-  else if (parts[0] === 'stats') renderStats();
-  else if (parts[0] === 'login') renderLogin();
-  else renderShelf();
-  if (!parts.length || parts[0] !== route._last) window.scrollTo(0, 0);
-  route._last = parts[0];
+  const [p0, p1, p2] = parts;
+  if (!p0) renderHome();
+  else if (p0 === 'b') renderDetail(parts.slice(1).join('/'));
+  else if (p0 === 'log' && p2 === 'stats') renderYearStats(p1);
+  else if (p0 === 'log') renderLog(p1);
+  else if (p0 === 'queue') renderQueue();
+  else if (p0 === 'a' || p0 === 't') renderFiltered(p0, p1);
+  else if (p0 === 'add') renderForm(null);
+  else if (p0 === 'edit') renderForm(parts.slice(1).join('/'));
+  else if (p0 === 'stats') renderStats();
+  else if (p0 === 'login') renderLogin();
+  else renderHome();
+  colorizeSpines();
+  if (h !== route._last) window.scrollTo(0, 0);
+  route._last = h;
 }
 document.getElementById('login-btn').addEventListener('click', () => (location.hash = '#/login'));
 window.addEventListener('hashchange', route);
