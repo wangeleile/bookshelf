@@ -7671,7 +7671,7 @@
     },
     {
       "type": "book",
-      "title": "Perfume: The Story of a Murderer",
+      "title": "Das Parfum",
       "author": "Patrick Süskind",
       "status": "read",
       "goodreads": "343",
@@ -7680,15 +7680,15 @@
       "rating": 3,
       "added": "2020-09-18",
       "published": "1985",
-      "isbn": "9780140120837",
-      "cover": "https://books.google.com/books/content?id=6iRhEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-      "publisher": "Random House",
+      "isbn": "3257228007",
+      "cover": "https://covers.openlibrary.org/b/isbn/3257228007-L.jpg?default=false",
+      "publisher": "Diogenes",
       "description": "Im Frankreich des 18. Jahrhunderts lebte ein Mann, der zu den genialsten und abscheulichsten Gestalten dieser an genialen und abscheulichen Gestalten nicht armen Epoche gehörte. Er hieß Jean-Baptiste Grenouille, und wenn sein Name heute vergessen ist, dann nicht, weil er den berühmteren Finsterlingen an Hochmut, Menschenverachtung oder Unmoral nachgestanden hätte, sondern weil sich sein Genie und sein einziger Ehrgeiz auf ein Gebiet beschränkten, das in der Geschichte keine Spuren hinterlässt: auf das flüchtige Reich der Gerüche.",
       "id": "patrick-sueskind-perfume-the-story-of-a-murderer",
-      "color": "#423f3d",
       "avgRating": 4.03,
-      "finished": "2020-10-02",
-      "dateEstimated": true
+      "finished": "1991-07-01",
+      "dateEstimated": true,
+      "language": "Deutsch"
     },
     {
       "type": "book",
@@ -11052,7 +11052,7 @@
     },
     {
       "type": "book",
-      "title": "The Name of the Rose",
+      "title": "Der Name der Rose",
       "author": "Umberto Eco",
       "status": "read",
       "goodreads": "119073",
@@ -11061,15 +11061,15 @@
       "rating": 4,
       "added": "2020-09-18",
       "published": "1980",
-      "isbn": "9780156001311",
-      "cover": "https://books.google.com/books/content?id=ChlOAwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-      "publisher": "Houghton Mifflin Harcourt",
+      "isbn": "3423105518",
+      "cover": "https://covers.openlibrary.org/b/isbn/3423105518-L.jpg?default=false",
+      "publisher": "dtv",
       "description": "Im Jahr 1327 soll Bruder William von Baskerville in einer reichen italienischen Abtei Ketzereivorwürfen gegen Franziskanermönche nachgehen, doch seine Mission wird von sieben rätselhaften Morden überschattet.",
       "id": "umberto-eco-the-name-of-the-rose",
-      "color": "#3b2d2c",
       "avgRating": 4.13,
-      "finished": "2020-10-02",
-      "dateEstimated": true
+      "finished": "1989-07-01",
+      "dateEstimated": true,
+      "language": "Deutsch"
     },
     {
       "type": "book",
