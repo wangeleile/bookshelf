@@ -2945,6 +2945,21 @@
       "avgRating": 3.91
     },
     {
+      "id": "hans-bemmann-stein-und-floete",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Stein und Flöte",
+      "author": "Hans Bemmann",
+      "started": "1988-06-01",
+      "finished": "1990-06-01",
+      "published": "1983",
+      "description": "Lauscher erhält von seinem Großvater einen magischen Stein und später eine silberne Flöte, deren Spiel Menschen und Tiere seinem Willen unterwirft. Auf seiner lebenslangen Wanderschaft muss er lernen, mit diesen Gaben verantwortungsvoll umzugehen. Ein großer deutscher Fantasy-Roman über Liebe, Macht und das Erwachsenwerden.",
+      "added": "1990-06-01"
+    },
+    {
       "type": "book",
       "title": "Factfulness: Ten Reasons We're Wrong About the World – and Why Things Are Better Than You Think",
       "author": "Hans Rosling",
@@ -8138,6 +8153,20 @@
       "avgRating": 4.11
     },
     {
+      "id": "reginald-bretnor-die-akte-schimmelhorn",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Die Akte Schimmelhorn",
+      "author": "Reginald Bretnor",
+      "finished": "1989-07-01",
+      "published": "1979",
+      "description": "Die skurrilen Abenteuer des alten Erfinders Papa Schimmelhorn, eines genialen Tüftlers mit Schweizer Akzent und einem Faible für Frauen, dessen verrückte Erfindungen Zeit und Raum durcheinanderbringen.",
+      "added": "1989-07-01"
+    },
+    {
       "type": "book",
       "title": "Der kleine Nick: achtzehn prima Geschichten",
       "author": "René Goscinny",
@@ -9896,6 +9925,34 @@
       "avgRating": 4.26
     },
     {
+      "id": "stephen-king-carrie",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Carrie",
+      "author": "Stephen King",
+      "finished": "1988-02-01",
+      "published": "1974",
+      "description": "Carrie White ist sechzehn, schüchtern und die Außenseiterin ihrer Schule, gequält von ihren Mitschülern und einer fanatisch religiösen Mutter. Doch Carrie hat eine Gabe: Sie kann Dinge allein mit ihrem Willen bewegen. Als ein grausamer Streich beim Abschlussball sie vor allen bloßstellt, entlädt sich ihre Kraft mit verheerenden Folgen.",
+      "added": "1988-02-01"
+    },
+    {
+      "id": "stephen-king-christine",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Christine",
+      "author": "Stephen King",
+      "finished": "1988-05-01",
+      "published": "1983",
+      "description": "Der unscheinbare Arnie Cunningham kauft einen verrosteten Plymouth Fury von 1958 und restauriert ihn mit Hingabe. Christine verwandelt ihn: Arnie wird selbstbewusst, kalt und fremd. Und wer sich zwischen ihn und sein Auto stellt, stirbt. Christine ist mehr als eine Maschine, sie hat einen eigenen, eifersüchtigen und mörderischen Willen.",
+      "added": "1988-05-01"
+    },
+    {
       "type": "book",
       "title": "Cujo",
       "author": "Stephen King",
@@ -9912,7 +9969,7 @@
       "color": "#70564d",
       "description": "Librarian''''''''''''''''s Note: The ISBN 9783404130351 for this book was also used by Cujo Cujo, ein zwei Zentner schwerer Bernhardiner, ist der Liebling von ganz Castle Rock, einer verträumten Kleinstadt im amerikanischen Bundesstaat Maine. Eines Tages jagt Cujo ein Wildkaninchen, das sich in einem versteckten Erdloch in Sicherheit bringt. In blindem Jagdeifer will der Hund seine Beute verfolgen und scheucht dabei ein namenloses Übel auf, das die Idylle von Castle Rock nach und nach in eine Hölle verwandelt, die von einem vierbeinigen, mordgierigen Ungeheuer beherrscht wird.",
       "avgRating": 3.77,
-      "finished": "2017-01-23",
+      "finished": "1988-08-01",
       "dateEstimated": true
     },
     {
@@ -9968,7 +10025,7 @@
       "color": "#d70f1d",
       "description": "1957 hatte alles begonnen. Der kleine Georgie war das erste Opfer. Und dann brach es über die Stadt Derry herein.Über 25 Jahre später: Mike Hanlon ruft sechs Freunde zusammen und erinnert sie an den Schwur, den sie geleistet haben. Sollte es, das namenlose Böse, noch einmal auftauchen, wollen sie sich wieder in Derry treffen. Damals sind die Freunde in Abwasserschächte gestiegen, als Kinder haben sie es gejagt und zu töten versucht. Aber es wurde nur verletzt. Einer der Freunde kann zum Treffen nicht mehr kommen. Er liegt blutverschmiert in seiner Badewanne. Offensichtlich Selbstmord ...",
       "avgRating": 4.25,
-      "finished": "2017-01-23",
+      "finished": "1988-11-01",
       "dateEstimated": true
     },
     {
