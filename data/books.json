@@ -3733,7 +3733,7 @@
       "series": "The Lost Fleet #3",
       "total": 299,
       "rating": 3,
-      "finished": "2017-01-08",
+      "finished": "2016-11-01",
       "added": "2017-01-08",
       "published": "2007",
       "isbn": "9780441015672",
@@ -3742,7 +3742,8 @@
       "description": "Captain John „Black Jack“ Geary springt von System zu System, um den Syndiks stets einen Schritt voraus zu sein. Dabei stößt er auf Bruchstücke von Geheimdienstinformationen, die auf einen weiteren Akteur in diesem Krieg hinweisen, einen, der die Mittel hat, die Menschheit auszulöschen.",
       "id": "jack-campbell-courageous",
       "color": "#677666",
-      "avgRating": 3.99
+      "avgRating": 3.99,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -3754,7 +3755,7 @@
       "series": "The Lost Fleet #1",
       "total": 293,
       "rating": 2,
-      "finished": "2017-01-08",
+      "finished": "2016-03-01",
       "added": "2016-10-15",
       "published": "2006",
       "isbn": "9780441014187",
@@ -3763,7 +3764,8 @@
       "description": "Captain John „Black Jack“ Gearys legendäre Taten kennt jedes Schulkind. Für sein heldenhaftes „letztes Gefecht“ in den Anfangstagen des Krieges verehrt, galt er als tot. Doch ein Jahrhundert später kehrt Geary wie durch ein Wunder aus dem Kälteschlaf zurück und übernimmt widerwillig das Kommando über die Flotte der Allianz, der die Vernichtung durch die Syndiks droht. Der Heldenkult um ihn stößt ihn ab, doch Geary tut seine Pflicht. Er weiß: Den gestohlenen Hypernetz-Schlüssel der Syndiks sicher nach Hause zu bringen, ist die einzige Chance der Allianz, den Krieg zu gewinnen. Dafür muss er der unmöglich heldenhaften Legende von „Black Jack“ gerecht werden …",
       "id": "jack-campbell-dauntless",
       "color": "#474543",
-      "avgRating": 3.96
+      "avgRating": 3.96,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -3772,10 +3774,10 @@
       "status": "read",
       "goodreads": "9676849",
       "source": "goodreads",
-      "series": "The Lost Fleet #1",
+      "series": "The Lost Fleet: Beyond the Frontier #1",
       "total": 356,
       "rating": 2,
-      "finished": "2017-01-08",
+      "finished": "2018-05-01",
       "added": "2017-01-08",
       "published": "2011",
       "isbn": "9780441020379",
@@ -3784,7 +3786,8 @@
       "description": "Die Allianz weckte Captain John „Black Jack“ Geary aus dem Kälteschlaf, damit er im jahrhundertelangen Krieg gegen die Syndikatwelten das Kommando über die Flotte übernimmt. Sein Sieg hat Admiral Geary die Verehrung des Volkes eingebracht und die Feindschaft von Politikern, für die ein lebender Held äußerst unbequem ist. Der Krieg mag vorbei sein, doch Geary und seine neu getaufte Erste Flotte werden wieder ausgeschickt: Sie sollen die Außerirdischen jenseits des Syndik-Raums erkunden und einschätzen, wie gefährlich sie für die Allianz sind. Die Syndikatwelten sind nicht mehr geeint, könnten einzeln aber gefährlicher sein als je zuvor. Und Geary weiß, dass Teile der Militärführung und der Regierung an seiner Loyalität zweifeln und einen Putsch fürchten. Wird die Flotte absichtlich auf eine Selbstmordmission geschickt?",
       "id": "jack-campbell-dreadnaught",
       "color": "#855c4a",
-      "avgRating": 4.05
+      "avgRating": 4.05,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -3796,7 +3799,7 @@
       "series": "The Lost Fleet #2",
       "total": 295,
       "rating": 3,
-      "finished": "2017-01-08",
+      "finished": "2016-07-01",
       "added": "2017-01-08",
       "published": "2007",
       "isbn": "9780441014767",
@@ -3805,7 +3808,8 @@
       "description": "Captain John „Black Jack“ Geary wagt ein verzweifeltes Spiel, um die Flotte der Allianz durch feindlich besetzten Raum nach Hause zu führen. Er ist überzeugt, dass die Syndiks einen Hinterhalt planen, um die Flotte endgültig zu vernichten. Die beste, ja einzige Chance ist, das Unerwartete zu tun: Geary geht in die Offensive und befiehlt den Sprung ins Sancere-System. Dort bieten viele mögliche Routen bessere Chancen, den Verfolgern zu entkommen, und ein Angriff auf die Werften von Sancere könnte die Kriegsanstrengungen der Syndiks empfindlich treffen. Doch die kampfmüden Offiziere und Mannschaften sehen keinen Sinn darin, noch tiefer in Feindesland vorzustoßen. Es kommt zur Meuterei, und Gearys Chancen stehen schlechter denn je …",
       "id": "jack-campbell-fearless",
       "color": "#464242",
-      "avgRating": 3.99
+      "avgRating": 3.99,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -3814,7 +3818,7 @@
       "status": "read",
       "goodreads": "12398719",
       "source": "goodreads",
-      "series": "The Lost Fleet #2",
+      "series": "The Lost Fleet: Beyond the Frontier #2",
       "total": 389,
       "rating": 2,
       "added": "2017-01-08",
@@ -3826,7 +3830,7 @@
       "id": "jack-campbell-invincible",
       "color": "#5b463f",
       "avgRating": 4.12,
-      "finished": "2017-01-22",
+      "finished": "2019-03-01",
       "dateEstimated": true
     },
     {
@@ -3858,7 +3862,7 @@
       "series": "The Lost Fleet #4",
       "total": 284,
       "rating": 2,
-      "finished": "2017-01-08",
+      "finished": "2017-04-01",
       "added": "2017-01-08",
       "published": "2008",
       "isbn": "9780441016198",
@@ -3866,7 +3870,8 @@
       "publisher": "Penguin",
       "description": "Tief im Raum der Syndikatwelten setzt die Flotte der Allianz unter Captain John „Black Jack“ Geary ihre gefährliche Heimreise fort. Seine Siege haben ihm den Respekt, aber auch den Neid seiner Offiziere eingebracht. Geary hat schon viele riskante Entscheidungen getroffen, doch der Befehl, ins Lakota-System zurückzukehren, wo die Syndiks die Flotte fast vernichtet hätten, lässt seine Offiziere an seinem Verstand zweifeln. Es ist ein verzweifeltes Spiel, das der Flotte gerade genug Zeit verschaffen könnte, sich auf die unvermeidliche Rückkehr der Syndiks vorzubereiten. Und während er um das Überleben der Flotte kämpft, regt sich Widerstand in den eigenen Reihen …",
       "id": "jack-campbell-valiant",
-      "color": "#56585d"
+      "color": "#56585d",
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -3878,7 +3883,7 @@
       "series": "The Lost Fleet #6",
       "total": 352,
       "rating": 3,
-      "finished": "2017-01-08",
+      "finished": "2017-10-01",
       "added": "2017-01-08",
       "published": "2010",
       "isbn": "9780441018697",
@@ -3887,7 +3892,8 @@
       "description": "Der Krieg zwischen der Allianz und den Syndikatwelten tobt weiter. Captain „Black Jack“ Geary wird zum Admiral befördert, obwohl der Regierungsrat einen Militärputsch fürchtet. Sein neuer Rang erlaubt ihm, mit den Syndiks zu verhandeln, die gewaltige Verluste erlitten haben und vielleicht endlich bereit sind, den Krieg zu beenden. Doch jenseits des Syndik-Raums lauert eine noch größere außerirdische Bedrohung.",
       "id": "jack-campbell-victorious",
       "color": "#89a0ac",
-      "avgRating": 4.1
+      "avgRating": 4.1,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -4205,7 +4211,7 @@
       "color": "#3a1f1b",
       "description": "Seit Jahrhunderten verlassen sich die Menschen in Alera auf die Kraft der Elementare, um sich vor Eindringlingen zu schützen. Doch die größte Gefahr könnte näher sein, als sie ahnen. Tavi ist dem Calderon-Tal und dem rätselhaften Angriff der Marat entkommen. Sicher ist er aber nicht: Den Schein eines Studenten zu wahren, während er heimlich zum Spion des Ersten Fürsten ausgebildet wird, ist ein gefährliches Spiel, zumal er noch immer keine Elementare beherrscht. Dann kommt der Angriff an zwei Fronten. Ein Anschlag bedroht das Leben des Ersten Fürsten und droht das Land in einen Bürgerkrieg zu stürzen. Im Calderon-Tal wird die Gefahr durch die Marat von einer uralten Bedrohung in den Schatten gestellt. Tavi muss lernen, die Elementare zu nutzen, wenn er gegen die größte Gefahr bestehen will, die Alera je gekannt hat …",
       "avgRating": 4.26,
-      "finished": "2017-01-22",
+      "finished": "2017-09-01",
       "dateEstimated": true
     },
     {
@@ -4226,7 +4232,7 @@
       "color": "#070b04",
       "description": "Für Harry Dresden, Chicagos einzigen professionellen Magier, gab es schon schlimmere Aufträge, als verdeckt am Set eines Erwachsenenfilms zu ermitteln. Etwa brennendem Affenkot auszuweichen. Doch an seinem neuen Fall ist etwas beunruhigender als sonst. Der Produzent glaubt, Ziel eines finsteren Entropiefluchs zu sein, aber es sind die Frauen um ihn herum, die auf immer spektakulärere Weise sterben. Harry hat sich nur als Gefallen für Thomas auf den Fall eingelassen, einen koketten, selbstverliebten Vampir von zweifelhafter Integrität. Thomas hat ein persönliches Interesse, das Harry nicht durchschaut, bis ihn seine Ermittlungen direkt zu Thomas’ triebhafter Vampirfamilie führen. Und deren Stammbaum verbirgt ein schockierendes Geheimnis …",
       "avgRating": 4.3,
-      "finished": "2017-01-22",
+      "finished": "2004-11-15",
       "dateEstimated": true
     },
     {
@@ -4248,7 +4254,7 @@
       "id": "jim-butcher-captain-s-fury",
       "color": "#274543",
       "avgRating": 4.37,
-      "finished": "2017-01-22",
+      "finished": "2018-09-01",
       "dateEstimated": true
     },
     {
@@ -4270,7 +4276,7 @@
       "id": "jim-butcher-changes",
       "color": "#53381f",
       "avgRating": 4.5,
-      "finished": "2017-01-22",
+      "finished": "2010-05-01",
       "dateEstimated": true
     },
     {
@@ -4291,7 +4297,7 @@
       "color": "#859daa",
       "description": "Als der ehrgeizige und skrupellose Hohe Fürst von Kalare ein gefährliches Bündnis mit den Canim schließt, den tierhaften Feinden Aleras, und Verrat die Führung des aleranischen Heeres zerschlägt, findet sich der junge, unerfahrene Tavi von Calderon an der Spitze einer schlecht ausgerüsteten Legion wieder, der einzigen Streitmacht zwischen der Horde der Canim und Aleras Zukunft.",
       "avgRating": 4.36,
-      "finished": "2017-01-22",
+      "finished": "2018-03-01",
       "dateEstimated": true
     },
     {
@@ -4312,7 +4318,7 @@
       "color": "#060a07",
       "description": "Harry Dresden, Chicagos erster und einziger Magier mit Detektivlizenz, ist nicht allein: Die Polizei von Chicago hat eine Sonderabteilung für die seltsameren Fälle, geleitet von seiner guten Freundin Karrin Murphy. Ihretwegen schleicht sich Harry auf den Graceland-Friedhof, um die Vampirin Mavra zu treffen. Mavra hat Beweise, die Karrins Karriere zerstören würden, und ihre Forderung ist einfach: Sie will das Wort des Kemmler und die Macht, die damit einhergeht. Bald liefert sich Harry einen Wettlauf gegen die Zeit und sechs Nekromanten, um das Wort zu finden und ein Halloween zu verhindern, an dem buchstäblich die Toten erwachen. Magie kann einen das Leben kosten.",
       "avgRating": 4.41,
-      "finished": "2017-01-22",
+      "finished": "2005-06-01",
       "dateEstimated": true
     },
     {
@@ -4333,7 +4339,7 @@
       "color": "#0d1213",
       "description": "Harry Dresden, Chicagos einziger praktizierender professioneller Magier, sollte froh sein, dass das Geschäft endlich einmal gut läuft. Doch jetzt bekommt er mehr, als ihm lieb ist: ein Duell mit dem Champion des Roten Hofs der Vampire, der Harry töten muss, um den Krieg zwischen Vampiren und Magiern zu beenden. Auftragskiller, die Harry als Zielscheibe benutzen. Das verschwundene Grabtuch von Turin. Eine Leiche ohne Hände und Kopf, die die Polizei identifizieren lassen will. Und die Rückkehr seiner Exfreundin Susan, die noch immer mit ihrer halbvampirischen Natur ringt und einen neuen Mann an ihrer Seite zu haben scheint. An manchen Tagen lohnt es sich einfach nicht aufzustehen.",
       "avgRating": 4.29,
-      "finished": "2017-01-22",
+      "finished": "2004-09-01",
       "dateEstimated": true
     },
     {
@@ -4400,7 +4406,7 @@
       "id": "jim-butcher-first-lord-s-fury",
       "color": "#612a1c",
       "avgRating": 4.39,
-      "finished": "2017-01-22",
+      "finished": "2019-09-01",
       "dateEstimated": true
     },
     {
@@ -4425,7 +4431,7 @@
       "id": "jim-butcher-fool-moon",
       "color": "#503030",
       "avgRating": 3.99,
-      "finished": "2017-01-22",
+      "finished": "2004-03-15",
       "dateEstimated": true
     },
     {
@@ -4447,7 +4453,7 @@
       "id": "jim-butcher-furies-of-calderon",
       "color": "#6f4731",
       "avgRating": 4.13,
-      "finished": "2017-01-22",
+      "finished": "2017-03-01",
       "dateEstimated": true
     },
     {
@@ -4468,7 +4474,7 @@
       "color": "#d6c8c4",
       "description": "Zuletzt ging es dem Magier-Detektiv Harry Dresden nicht gut. Genauer gesagt: Er wurde von einem unbekannten Attentäter ermordet. Doch tot zu sein hält ihn nicht auf, wenn seine Freunde in Gefahr sind. Nur hat er jetzt keinen Körper und keine Magie mehr. Und in Chicagos Schatten treiben sich etliche dunkle Geister herum, die mit Harry noch eine Rechnung offen haben. Um seine Freunde und seine eigene Seele zu retten, muss Harry den ultimativen Trick vollbringen, ganz ohne Magie …",
       "avgRating": 4.25,
-      "finished": "2017-01-22",
+      "finished": "2011-08-01",
       "dateEstimated": true
     },
     {
@@ -4504,7 +4510,7 @@
       "color": "#352f21",
       "description": "Harry Dresden, Magier. Verlorenes wird gefunden. Paranormale Ermittlungen. Beratung. Faire Preise. Keine Liebestränke, endlosen Geldbörsen oder sonstige Unterhaltung. Harry hatte schon mit furchterregenden Gegnern zu tun: Riesenskorpione, Vampire, psychotische Werwölfe. Das gehört dazu, wenn man der einzige professionelle Magier im Telefonbuch von Chicago ist. Doch so etwas hat er noch nie erlebt: Die Geisterwelt ist außer Rand und Band. Überall in Chicago machen Geister Ärger, und zwar nicht mit Türenschlagen und Buhrufen. Diese Geister sind gequält, gewalttätig und tödlich. Jemand oder etwas stachelt sie absichtlich auf. Aber warum? Und warum haben so viele Opfer Verbindungen zu Harry …?",
       "avgRating": 4.14,
-      "finished": "2017-01-22",
+      "finished": "2004-05-01",
       "dateEstimated": true
     },
     {
@@ -4526,7 +4532,7 @@
       "id": "jim-butcher-princeps-fury",
       "color": "#323737",
       "avgRating": 4.37,
-      "finished": "2017-01-22",
+      "finished": "2019-03-01",
       "dateEstimated": true
     },
     {
@@ -4548,7 +4554,7 @@
       "id": "jim-butcher-proven-guilty",
       "color": "#2f462f",
       "avgRating": 4.39,
-      "finished": "2017-01-22",
+      "finished": "2006-06-01",
       "dateEstimated": true
     },
     {
@@ -4589,7 +4595,7 @@
       "color": "#301b13",
       "description": "Harry Dresden, Chicagos einziger professioneller Magier, steht ein sehr schlechter Tag bevor. Als Winterritter der Königin von Luft und Dunkelheit weiß er nie, was die intrigante Mab von ihm verlangt, meist etwas Furchtbares. Nun hat Mab Harrys Fähigkeiten eingetauscht, um eine Schuld zu begleichen. Er muss einer Gruppe übernatürlicher Schurken unter Führung seines verhasstesten Feindes Nicodemus Archleone helfen, in den bestgesicherten Tresor der Stadt einzubrechen, um von dort in den bestgesicherten Tresor des Niemalslands zu gelangen. Ziel ist der Heilige Gral aus der Schatzkammer von Hades persönlich, dem Herrn der Unterwelt. Schlimmer noch: Dresden ahnt, dass noch ein ganz anderes Spiel im Gange ist …",
       "avgRating": 4.56,
-      "finished": "2017-01-22",
+      "finished": "2014-06-15",
       "dateEstimated": true
     },
     {
@@ -4611,7 +4617,7 @@
       "id": "jim-butcher-small-favor",
       "color": "#543619",
       "avgRating": 4.43,
-      "finished": "2017-01-22",
+      "finished": "2008-05-01",
       "dateEstimated": true
     },
     {
@@ -4634,7 +4640,7 @@
       "pages": 333,
       "asin": "B00JR96KFY",
       "narrator": "David Nathan",
-      "finished": "2017-01-22",
+      "finished": "2004-02-01",
       "dateEstimated": true
     },
     {
@@ -4655,7 +4661,7 @@
       "color": "#3e4424",
       "description": "Seit seine Freundin die Stadt verlassen hat, um mit ihrem neu erworbenen Blutdurst fertigzuwerden, ist Harry Dresden in Chicago am Boden. Er kann die Miete nicht zahlen, vergrault seine Freunde und weiß nicht mehr, wann er zuletzt geduscht hat. Der einzige professionelle Magier im Telefonbuch ist ein verzweifelter Mann. Und gerade als es nicht schlimmer werden kann, spaziert die Winterkönigin der Feen herein. Sie macht ihm ein Angebot, das er nicht ablehnen kann, wenn er sich aus dem Griff seiner Feenpatin befreien will: Er muss herausfinden, wer die rechte Hand der Sommerkönigin, den Sommerritter, ermordet hat, und den Winterhof entlasten …",
       "avgRating": 4.27,
-      "finished": "2017-01-22",
+      "finished": "2004-07-01",
       "dateEstimated": true
     },
     {
@@ -4677,7 +4683,7 @@
       "id": "jim-butcher-turn-coat",
       "color": "#4a3a2b",
       "avgRating": 4.44,
-      "finished": "2017-01-22",
+      "finished": "2009-05-01",
       "dateEstimated": true
     },
     {
@@ -4719,7 +4725,7 @@
       "id": "jim-butcher-white-night",
       "color": "#9ca3aa",
       "avgRating": 4.38,
-      "finished": "2017-01-22",
+      "finished": "2007-05-01",
       "dateEstimated": true
     },
     {
