@@ -10356,10 +10356,10 @@
         "fantasy & scifi"
       ],
       "started": "2026-11-22",
-      "finished": "2026-12-06",
+      "finished": "2026-11-29",
       "log": [
         {
-          "date": "2026-12-06",
+          "date": "2026-11-29",
           "note": "Fertig (Datum geschätzt)"
         },
         {
@@ -10373,7 +10373,7 @@
       "id": "shirtaloon-he-who-fights-with-monsters-5",
       "title": "He Who Fights with Monsters 5",
       "author": "Shirtaloon",
-      "status": "abandoned",
+      "status": "reading",
       "source": "audible",
       "type": "audiobook",
       "asin": "B09PSL6YL4",
@@ -10391,15 +10391,7 @@
       "tags": [
         "englisch"
       ],
-      "started": "2026-11-29",
-      "finished": "2026-12-06",
-      "log": [
-        {
-          "date": "2026-12-06",
-          "note": "Abgebrochen (Datum geschätzt)"
-        }
-      ],
-      "dateEstimated": true
+      "started": "2026-11-29"
     },
     {
       "id": "shirtaloon-he-who-fights-with-monsters-a-litrpg-adventure",
