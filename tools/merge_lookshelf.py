@@ -116,7 +116,7 @@ def main(path):
             b['avgRating'] = round(avg, 2); stats['avg'] += 1
 
     books.sort(key=lambda b: b['id'])
-    BOOKS.write_text(json.dumps({'books': books}, ensure_ascii=False, indent=1) + '\n')
+    BOOKS.write_text(json.dumps({'books': books}, ensure_ascii=False, indent=2) + '\n')
     print(len(books), 'Einträge;', stats)
 
 

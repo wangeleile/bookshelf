@@ -175,7 +175,7 @@ def main(path):
         b.pop('color', None) if merged else None  # neue Coverfarbe ermitteln lassen
 
     books.sort(key=lambda b: b['id'])
-    BOOKS.write_text(json.dumps({'books': books}, ensure_ascii=False, indent=1) + '\n')
+    BOOKS.write_text(json.dumps({'books': books}, ensure_ascii=False, indent=2) + '\n')
     print(len(books), 'Einträge;', stats)
 
 

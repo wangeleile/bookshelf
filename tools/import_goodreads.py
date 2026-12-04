@@ -154,7 +154,7 @@ def main(enriched, extra=None, authors=None):
             existing.append({'id': bid, **book})
 
     existing.sort(key=lambda b: b['id'])
-    BOOKS.write_text(json.dumps({'books': existing}, ensure_ascii=False, indent=1) + '\n')
+    BOOKS.write_text(json.dumps({'books': existing}, ensure_ascii=False, indent=2) + '\n')
     print(f'{len(existing)} Einträge in {BOOKS}')
 
     if authors:
