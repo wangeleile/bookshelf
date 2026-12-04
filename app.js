@@ -294,7 +294,7 @@ function renderDetail(id) {
           ${row('Status', STATUS[b.status]?.long)}
           ${row('Hinzugefügt', yearLink(b.added))}
           ${row('Angefangen', yearLink(b.started))}
-          ${row('Fertig', yearLink(b.finished))}
+          ${row(b.status === 'abandoned' ? 'Abgebrochen' : 'Fertig', yearLink(b.finished) + (b.finished && b.dateEstimated ? ' <span class="muted">(geschätzt)</span>' : ''))}
           ${row(isAudio(b) ? 'Länge' : 'Seiten', esc(fmtAmount(b, b.total)))}
           ${b.status === 'reading' && p != null ? row('Fortschritt', `${esc(fmtAmount(b, b.progress))} · ${p} %<div class="bar"><span style="width:${p}%"></span></div>`) : ''}
           ${row('Tags', (b.tags || []).map((t) => `<a href="#/t/${encodeURIComponent(t)}">${esc(t)}</a>`).join(', '))}

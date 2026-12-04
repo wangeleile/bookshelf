@@ -132,7 +132,7 @@ def main(path):
         if order[status] > order.get(b.get('status', 'want'), 0):
             b['status'] = status
             if status == 'reading' and not b.get('started'):
-                b['started'] = date.today().isoformat()
+                b['started'] = b.get('added') or date.today().isoformat()
         if b['status'] == 'reading' and progress is not None:
             b['progress'] = progress
         if b['status'] == 'read':
