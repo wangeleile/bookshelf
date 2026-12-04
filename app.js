@@ -627,7 +627,7 @@ const pop = document.createElement('div');
 pop.id = 'cover-pop';
 pop.hidden = true;
 document.body.appendChild(pop);
-let popFor = null, pressTimer = null, suppressClick = false;
+let popFor = null, pressTimer = null, suppressClick = false, popOpenedAt = 0;
 
 function showPop(wrapper, touch) {
   const b = books.find((x) => x.id === wrapper.dataset.id);
@@ -646,6 +646,7 @@ function showPop(wrapper, touch) {
       ${touch ? '<small>Antippen für Details</small>' : ''}
     </div>`;
   pop.hidden = false;
+  popOpenedAt = Date.now();
   pop.classList.toggle('touch', !!touch);
   const r = wrapper.querySelector('.spine').getBoundingClientRect();
   const pw = pop.offsetWidth, ph = pop.offsetHeight, m = 10;
@@ -693,7 +694,7 @@ app.addEventListener('contextmenu', (e) => { if (e.target.closest('.spine-wrappe
 document.addEventListener('pointerdown', (e) => { if (!pop.hidden && e.pointerType !== 'mouse' && !e.target.closest('.spine-wrapper, #cover-pop')) hidePop(); });
 addEventListener('scroll', () => { if (!pop.hidden && !pop.classList.contains('touch')) hidePop(); }, { passive: true });
 addEventListener('hashchange', hidePop);
-pop.addEventListener('click', () => { if (popFor) { const h = popFor.getAttribute('href'); hidePop(); location.hash = h; } });
+pop.addEventListener('click', () => { if (popFor && Date.now() - popOpenedAt > 600) { const h = popFor.getAttribute('href'); hidePop(); location.hash = h; } });
 
 // ---------- Router ----------
 function updateChrome() {
