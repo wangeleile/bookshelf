@@ -1145,6 +1145,69 @@
       "dateEstimated": true
     },
     {
+      "id": "bernard-cornwell-arthurs-letzter-schwur",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Arthurs letzter Schwur",
+      "author": "Bernard Cornwell",
+      "series": "Die Artus-Chroniken #3",
+      "finished": "1998-06-01",
+      "published": "1998",
+      "description": "Der Showdown mit den Sachsen steht bevor. Arthur muss sich mit Guinevere versöhnen, Merlin ruft die alten Götter an, und am Berg Badon entscheidet sich das Schicksal Britanniens. (Original: „Excalibur“)",
+      "added": "1998-06-01",
+      "log": [
+        {
+          "date": "1998-06-01",
+          "note": "Lesejahr geschätzt nach deutscher Erstausgabe (Wunderlich/Rowohlt); Jahr der dt. Ausgabe nicht verifiziert."
+        }
+      ]
+    },
+    {
+      "id": "bernard-cornwell-der-schattenfuerst",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Der Schattenfürst",
+      "author": "Bernard Cornwell",
+      "series": "Die Artus-Chroniken #2",
+      "finished": "1997-06-01",
+      "published": "1997",
+      "description": "Arthur hat die Sachsen vorerst zurückgedrängt, doch Merlins Suche nach den Schätzen Britanniens, der wachsende Einfluss der Christen und ein Verrat am eigenen Hof bedrohen seinen Traum von einem geeinten Land. (Original: „Enemy of God“)",
+      "added": "1997-06-01",
+      "log": [
+        {
+          "date": "1997-06-01",
+          "note": "Lesejahr geschätzt nach deutscher Erstausgabe (Wunderlich/Rowohlt); Jahr der dt. Ausgabe nicht verifiziert."
+        }
+      ]
+    },
+    {
+      "id": "bernard-cornwell-der-winterkoenig",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Der Winterkönig",
+      "author": "Bernard Cornwell",
+      "series": "Die Artus-Chroniken #1",
+      "finished": "1996-06-01",
+      "published": "1996",
+      "description": "Britannien nach dem Abzug der Römer: Der junge Krieger Derfel erzählt, wie Arthur, Bastard des Hochkönigs Uther, das Reich für dessen unmündigen Enkel Mordred verteidigen soll und dabei durch seine Liebe zu Guinevere ein Bündnis zerbricht. (Original: „The Winter King“)",
+      "added": "1996-06-01",
+      "log": [
+        {
+          "date": "1996-06-01",
+          "note": "Lesejahr geschätzt nach deutscher Erstausgabe (Wunderlich/Rowohlt); Jahr der dt. Ausgabe nicht verifiziert."
+        }
+      ]
+    },
+    {
       "type": "book",
       "title": "Der deutsche Science-Fiction-Film - Annäherungen an ein vernachlässigtes Genre",
       "author": "Bernd Perplies",
@@ -6516,6 +6579,18 @@
       "id": "margaret-atwood-the-handmaid-s-tale",
       "color": "#43211d",
       "avgRating": 4.13
+    },
+    {
+      "id": "mario-puzo-der-pate",
+      "type": "book",
+      "status": "want",
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Der Pate",
+      "author": "Mario Puzo",
+      "published": "1969",
+      "added": "2026-12-04",
+      "description": "New York nach dem Zweiten Weltkrieg: Don Vito Corleone führt eine der mächtigsten Mafiafamilien. Als er sich weigert, ins Drogengeschäft einzusteigen, beginnt ein blutiger Krieg, in dem sein jüngster Sohn Michael, der eigentlich nichts mit den Geschäften der Familie zu tun haben wollte, zum neuen Paten wird. (Original: „The Godfather“)"
     },
     {
       "type": "book",
