@@ -53,3 +53,13 @@ python3 tools/merge_lookshelf.py mybookshelf-YYYY-MM-DD.json
 ```
 
 Füllt nur Lücken (Cover, Rückenfarbe, Lesedatum, Klappentext, Goodreads-Durchschnitt, Favoriten) und fügt neue Titel hinzu. Eigene Bewertungen werden nicht überschrieben.
+
+## Import aus Audible
+
+Bibliothek mit der Browser-Erweiterung [Audible Library Extractor](https://github.com/joonaspaakko/audible-library-extractor) als Tabelle exportieren, dann:
+
+```
+python3 tools/import_audible.py ALE-spreadsheet-library.xlsx
+```
+
+Gleiche Werke aus Goodreads werden zum Hörbuch zusammengeführt (Seitenzahl bleibt als „Seiten (Print)“). Status wird nur nach vorn bewegt, eigene Bewertungen und Kommentare bleiben.

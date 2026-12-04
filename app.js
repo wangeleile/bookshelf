@@ -224,7 +224,9 @@ function readingAlert() {
   const reading = books.filter((b) => b.status === 'reading');
   const noReview = books.filter((b) => b.status === 'read' && !b.review);
   const parts = [];
-  if (reading.length) parts.push(`Gerade dabei: ${reading.map((b) => `<a href="${link(b)}">${esc(b.title)}</a>${pct(b) != null ? ` (${pct(b)} %)` : ''}`).join(', ')}.`);
+  reading.sort((x, y) => (y.started || y.added || '').localeCompare(x.started || x.added || ''));
+  const shown = reading.slice(0, 4).map((b) => `<a href="${link(b)}">${esc(b.title)}</a>${pct(b) != null ? ` (${pct(b)} %)` : ''}`).join(', ');
+  if (reading.length) parts.push(`Gerade dabei: ${shown}${reading.length > 4 ? ` und <a href="#/queue">${reading.length - 4} weitere</a>` : ''}.`);
   if (noReview.length && canEdit()) parts.push(`${noReview.length} ${noReview.length === 1 ? 'Titel wartet' : 'Titel warten'} auf einen Kommentar.`);
   return parts.length ? `<div class="alert">${parts.join(' ')}</div>` : '';
 }
@@ -296,11 +298,15 @@ function renderDetail(id) {
           ${row(isAudio(b) ? 'Länge' : 'Seiten', esc(fmtAmount(b, b.total)))}
           ${b.status === 'reading' && p != null ? row('Fortschritt', `${esc(fmtAmount(b, b.progress))} · ${p} %<div class="bar"><span style="width:${p}%"></span></div>`) : ''}
           ${row('Tags', (b.tags || []).map((t) => `<a href="#/t/${encodeURIComponent(t)}">${esc(t)}</a>`).join(', '))}
+          ${row('Seiten (Print)', isAudio(b) && b.pages ? esc(b.pages) : '')}
+          ${row('Format', esc(b.format))}
+          ${row('Sprache', esc(b.language))}
           ${row('Verlag', esc(b.publisher))}
           ${row('ISBN', esc(b.isbn))}
-          ${row('Links', [b.goodreads ? `<a href="https://www.goodreads.com/book/show/${encodeURIComponent(b.goodreads)}" target="_blank" rel="noopener">Goodreads</a>` : '', b.isbn ? `<a href="https://openlibrary.org/isbn/${encodeURIComponent(b.isbn)}" target="_blank" rel="noopener">Open Library</a>` : ''].filter(Boolean).join(' · '))}
+          ${row('Links', [b.goodreads ? `<a href="https://www.goodreads.com/book/show/${encodeURIComponent(b.goodreads)}" target="_blank" rel="noopener">Goodreads</a>` : '', b.asin ? `<a href="https://www.audible.de/pd/${encodeURIComponent(b.asin)}" target="_blank" rel="noopener">Audible</a>` : '', b.isbn ? `<a href="https://openlibrary.org/isbn/${encodeURIComponent(b.isbn)}" target="_blank" rel="noopener">Open Library</a>` : ''].filter(Boolean).join(' · '))}
           ${row('Bewertung', stars(b.rating) + (b.favorite ? ' · Lieblingsbuch' : ''))}
           ${row('Ø Goodreads', b.avgRating ? String(b.avgRating).replace('.', ',') : '')}
+          ${row('Ø Audible', b.audibleRating ? String(b.audibleRating).replace('.', ',') : '')}
         </table>
       </div>
       ${coverHtml(b)}
