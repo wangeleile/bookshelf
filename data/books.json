@@ -577,7 +577,7 @@
       "id": "anne-mccaffrey-dragonsdawn",
       "color": "#5b3646",
       "avgRating": 4.22,
-      "finished": "2021-08-05",
+      "finished": "1988-07-01",
       "dateEstimated": true
     },
     {
@@ -4470,8 +4470,9 @@
       "id": "jody-lynn-nye-dragonharper-a-crossroads-adventure-in-the-wor",
       "color": "#130f1a",
       "avgRating": 4.48,
-      "finished": "2021-08-05",
-      "dateEstimated": true
+      "finished": "1987-07-01",
+      "dateEstimated": true,
+      "series": "Pern"
     },
     {
       "id": "joe-abercrombie-heldenklingen",
@@ -8885,7 +8886,7 @@
       "id": "robin-roberts-anne-mccaffrey-a-life-with-dragons",
       "color": "#6f8998",
       "avgRating": 4.43,
-      "finished": "2021-08-05",
+      "finished": "2007-07-01",
       "dateEstimated": true
     },
     {
