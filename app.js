@@ -184,9 +184,10 @@ function spineHtml(b) {
     </div>
   </a>`;
 }
+// Einträge sind Bücher oder fertiges HTML (z. B. Jahres-Trenner)
 function shelfHtml(list) {
   return `<div class="shelf-unit"><div class="shelf-top"></div><div class="shelf-body"><div class="shelf-side"></div>
-    <div class="shelf">${list.map(spineHtml).join('')}</div><div class="shelf-side"></div></div><div class="shelf-bottom"></div></div>`;
+    <div class="shelf">${list.map((x) => (typeof x === 'string' ? x : spineHtml(x))).join('')}</div><div class="shelf-side"></div></div><div class="shelf-bottom"></div></div>`;
 }
 function coverHtml(b) {
   const c = spineColor(b);
@@ -234,13 +235,25 @@ const byAuthor = (a, b) => (a.author || '').localeCompare(b.author || '', 'de') 
 
 // ---------- Ansichten ----------
 function renderHome() {
-  const shown = books.filter((b) => b.status !== 'want' && (shelfType === 'all' || b.type === shelfType)).sort(byAuthor);
+  const shown = books.filter((b) => b.status !== 'want' && (shelfType === 'all' || b.type === shelfType));
+  const byDate = (a, b) => (b.finished || '').localeCompare(a.finished || '') || byAuthor(a, b);
+  const divider = (label, href, cls = '') => `<a class="shelf-divider ${cls}" ${href ? `href="${href}"` : ''} title="${esc(label)}"><span>${esc(label)}</span></a>`;
+  const groups = [];
+  const reading = shown.filter((b) => b.status === 'reading').sort((a, b) => (b.started || b.added || '').localeCompare(a.started || a.added || ''));
+  if (reading.length) groups.push(divider('Dabei', '#/queue', 'now'), ...reading);
+  const read = shown.filter((b) => b.status === 'read').sort(byDate);
+  for (const y of [...new Set(read.map(yearOf))]) {
+    const inYear = read.filter((b) => yearOf(b) === y);
+    groups.push(y ? divider(y, `#/log/${y}`) : divider('ohne Jahr', '#/log/alle'), ...inYear);
+  }
+  const dropped = shown.filter((b) => b.status === 'abandoned').sort(byDate);
+  if (dropped.length) groups.push(divider('Abgebrochen', '#/queue', 'dropped'), ...dropped);
   const btn = (v, l) => `<button type="button" data-type="${v}" aria-pressed="${shelfType === v}">${l}</button>`;
   app.innerHTML = `
     ${readingAlert()}
     <h1>Willkommen im Bücherregal!</h1>
     <div class="filters">${btn('all', 'alles')}${btn('book', 'Bücher')}${btn('audiobook', 'Hörbücher')}</div>
-    ${books.length ? shelfHtml(shown) : `<div class="empty">Das Regal ist noch leer.${canEdit() ? ' <a href="#/add">Ersten Titel eintragen</a>' : ''}</div>`}
+    ${books.length ? shelfHtml(groups) : `<div class="empty">Das Regal ist noch leer.${canEdit() ? ' <a href="#/add">Ersten Titel eintragen</a>' : ''}</div>`}
     <div class="shelf-legend"><span>${STAR_SVG.replace('class="spine-star"', '')}Lieblingsbuch</span><span>${AUDIO_SVG('#777').replace('class="spine-audio"', '')}Hörbuch</span><span>Breite = Länge</span></div>`;
   app.querySelectorAll('[data-type]').forEach((el) => el.addEventListener('click', () => { shelfType = el.dataset.type; renderHome(); }));
 }
