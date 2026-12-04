@@ -5970,33 +5970,75 @@
       "description": "Anna Karenina, die schöne junge Frau eines zaristischen Beamten, scheint alles zu besitzen, was glücklich macht. Doch dann trifft sie auf den geheimnisvollen Grafen Wronskij und verfällt ihm rettungslos. In bedingungsloser Hingabe opfert sie alles: den Ehemann, den geliebten Sohn, sogar die Achtung der Gesellschaft, in der sie lebt. Doch ihre Liebe scheitert und endet in Eifersucht, Hass und Verzweiflung. Die Tragödie einer Frau wird bei Tolstoi zum unerbittlichen Porträt der adligen Gesellschaft im Russland des 19. Jahrhunderts. Einer der bedeutendsten Romane der Weltliteratur - erstmals vollständig gelesen."
     },
     {
-      "id": "lindsey-davis-the-silver-pigs",
-      "title": "The Silver Pigs",
+      "id": "lindsey-davis-bronzeschatten",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Bronzeschatten",
       "author": "Lindsey Davis",
-      "status": "abandoned",
+      "series": "Marcus Didius Falco #2",
+      "finished": "1992-06-01",
+      "published": "1990",
+      "description": "Nach dem gescheiterten Komplott gegen Kaiser Vespasian soll Falco die letzten Verschwörer aufspüren und die Sache diskret aus der Welt schaffen. Die Spur führt ihn in den Süden Italiens, mitten hinein in eine Reise mit Familie, Freundin Helena Justina und einem Mörder, der ihnen immer einen Schritt voraus ist.",
+      "added": "1992-06-01"
+    },
+    {
+      "id": "lindsey-davis-eisenhand",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Eisenhand",
+      "author": "Lindsey Davis",
+      "series": "Marcus Didius Falco #4",
+      "finished": "1992-12-01",
+      "published": "1992",
+      "description": "Kaiser Vespasian schickt Falco nach Germanien: Er soll einer Legion einen kaiserlichen Gruß überbringen, einen verschwundenen Legaten finden und nebenbei einen aufrührerischen Stammesfürsten im Auge behalten. In den dunklen Wäldern jenseits des Rheins lauern Gefahren, mit denen kein Römer gerechnet hat.",
+      "added": "1992-12-01"
+    },
+    {
+      "id": "lindsey-davis-kupfervenus",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Kupfervenus",
+      "author": "Lindsey Davis",
+      "series": "Marcus Didius Falco #3",
+      "finished": "1992-09-01",
+      "published": "1991",
+      "description": "Frisch aus dem Gefängnis entlassen, nimmt Falco den Auftrag einer reichen Familie an: Er soll herausfinden, ob die verführerische Severina Zotica, die schon drei Ehemänner überlebt hat, auf den vierten aus ist. Je näher er der „Kupfervenus“ kommt, desto gefährlicher wird es.",
+      "added": "1992-09-01"
+    },
+    {
+      "id": "lindsey-davis-the-silver-pigs",
+      "title": "Silberschweine",
+      "author": "Lindsey Davis",
+      "status": "read",
       "source": "audible",
-      "type": "audiobook",
-      "asin": "B004V0MHBK",
-      "total": 550,
-      "narrator": "Christian Rodska",
-      "progress": 11,
+      "type": "book",
       "series": "Marcus Didius Falco #1",
-      "cover": "https://m.media-amazon.com/images/I/51HSiK02oiL._SL500_.jpg",
-      "audibleRating": 4.6,
-      "publisher": "Audible Studios",
-      "published": "2006",
+      "published": "1989",
       "added": "2024-08-23",
       "description": "An einem schönen Tag im Jahr 70 n. Chr. läuft Sosia Camillina Marcus Didius Falco auf den Stufen des Forums buchstäblich in die Arme. Sie ist auf der Flucht vor zwei Straßenschlägern, und nach einer schnellen Rettung will Privatermittler Falco wissen, warum. Er erfährt, dass Sosia, die Nichte eines hochrangigen Senators, das Geheimnis eines Vorrats an Silberbarren kennt, die für nichts Gutes bestimmt sind. In der Hoffnung auf künftige Gefälligkeiten ihres mächtigen Onkels gerät Falco in einen verwickelten Fall von Schmuggel, Mord und Verrat, der bis in den Kaiserpalast reicht. Und wenn er nicht vorsichtig ist, wird ihn das Rätsel um die Silberschweine direkt auf seinen eigenen Scheiterhaufen bringen.",
-      "language": "Englisch",
+      "language": "Deutsch",
       "tags": [
         "englisch"
       ],
-      "started": "2024-08-23",
-      "finished": "2024-08-30",
+      "started": "1992-01-01",
+      "finished": "1992-03-01",
       "log": [
         {
           "date": "2024-08-30",
           "note": "Abgebrochen (Datum geschätzt)"
+        },
+        {
+          "date": "2024-08-30",
+          "note": "Als englisches Hörbuch (The Silver Pigs) erneut angefangen und abgebrochen."
         }
       ],
       "dateEstimated": true
@@ -10007,6 +10049,20 @@
       "published": "2006",
       "added": "2015-11-13",
       "description": "Im ersten Teil von Stephen Kings epischer Fantasyserie durchstreift Roland, der letzte Revolvermann, auf der Suche nach dem mysteriösen Dunklen Turm eine sterbende Welt. Der Auftakt zur großen Saga."
+    },
+    {
+      "id": "stephen-king-die-augen-des-drachen",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Die Augen des Drachen",
+      "author": "Stephen King",
+      "finished": "1988-12-01",
+      "published": "1987",
+      "description": "Im Königreich Delain wird König Roland vergiftet, und der finstere Hofmagier Flagg sorgt dafür, dass der ältere Prinz Peter des Mordes beschuldigt und in die Spitze der Nadel, eines hohen Turms, verbannt wird. Während der schwache jüngere Bruder Thomas auf den Thron kommt, schmiedet Peter jahrelang heimlich einen Plan zur Flucht. Ein Märchenroman, den King für seine Tochter schrieb.",
+      "added": "1988-12-01"
     },
     {
       "type": "book",
