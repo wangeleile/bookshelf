@@ -21,6 +21,7 @@ let allBooks = [];
 let books = []; // ohne ausgeblendete Titel (z. B. Kinderhörbücher)
 const setBooks = (list) => { allBooks = list; books = list.filter((b) => !b.hidden); };
 let authors = {};
+let seriesInfo = {};
 let shelfType = 'all';
 
 // ---------- Helpers ----------
@@ -158,6 +159,7 @@ async function save(mutate, message) {
 
 async function load() {
   fetch(`data/authors.json?t=${Date.now()}`).then((r) => (r.ok ? r.json() : {})).then((a) => (authors = a)).catch(() => {});
+  fetch(`data/series.json?t=${Date.now()}`).then((r) => (r.ok ? r.json() : {})).then((a) => { seriesInfo = a; if (location.hash.startsWith('#/s/')) route(); }).catch(() => {});
   if (canEdit()) {
     try { setBooks((await fetchRemote()).books); return; } catch (e) { console.warn(e); }
   }
@@ -380,7 +382,26 @@ function renderSeries(name) {
   const done = list.filter((b) => b.status === 'read').length;
   app.innerHTML = `<h1>Serie: ${esc(name)}</h1>
     <p class="muted" style="margin:0">${list.length} Titel · ${done} fertig · nach Band sortiert · <a href="#/">Filter aufheben, ganzes Regal</a></p>
-    ${list.length ? shelfHtml(list) : '<div class="empty">Keine Titel in dieser Serie.</div>'}<div class="cards">${list.map(cardHtml).join('')}</div>`;
+    ${list.length ? shelfHtml(list) : '<div class="empty">Keine Titel in dieser Serie.</div>'}<div class="cards">${list.map(cardHtml).join('')}</div>
+    ${missingSeriesHtml(name, list)}`;
+}
+// Bände der Serie, die (noch) nicht im Regal stehen, aus data/series.json
+function missingSeriesHtml(name, list) {
+  const info = seriesInfo[name];
+  if (!info?.more?.length) return '';
+  const own = allBooks.filter((b) => seriesName(b) === name).map((b) => fold(b.title));
+  const more = info.more.filter((v) => !own.some((t) => t === fold(v.title) || t.startsWith(fold(v.title) + ':')))
+    .sort((a, b) => (a.no ?? 999) - (b.no ?? 999));
+  if (!more.length) return '';
+  const author = info.author || list[0]?.author || '';
+  const q = (v) => encodeURIComponent(`${v.title} ${author}`.trim());
+  return `<h2 id="fehlend">Weitere Bücher dieser Serie</h2>
+    <p class="muted" style="margin:0 0 8px">${more.length} ${more.length === 1 ? 'Band steht' : 'Bände stehen'} nicht in deinem Regal.</p>
+    <ul class="more-list">${more.map((v) => `<li>
+      <span class="more-no">${v.no != null && v.no > 0 ? esc(String(v.no).replace('.', ',')) : '·'}</span>
+      <span class="more-title">${esc(v.title)}${v.year ? ` <span class="muted">(${esc(v.year)})</span>` : ''}</span>
+      <span class="more-links"><a class="shop" href="https://www.audible.de/search?keywords=${q(v)}" target="_blank" rel="noopener">Audible</a>
+      <a class="shop" href="https://www.amazon.de/s?k=${q(v)}&i=stripbooks" target="_blank" rel="noopener">Amazon</a></span></li>`).join('')}</ul>`;
 }
 
 // Suche über Titel, Autor:in, Sprecher:in, Serie, Tags, Verlag, ISBN

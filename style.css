@@ -308,3 +308,10 @@ a.btn.shop { font-weight: 400; }
 .search-form input { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid #c9c2b5; background: #fff; border-radius: 0; font-size: 1.15rem; -webkit-appearance: none; appearance: none; }
 .search-form input:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
 .foot .inspired a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Fehlende Serienbände */
+.more-list { list-style: none; padding: 0; margin: 0 0 24px; border-top: 1px solid rgba(0,0,0,.12); }
+.more-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,.12); }
+.more-no { min-width: 2ch; color: var(--teal); font-weight: 600; }
+.more-title { flex: 1 1 14rem; }
+.more-links { display: flex; gap: 8px; }
