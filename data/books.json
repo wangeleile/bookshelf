@@ -61,7 +61,9 @@
    ],
    "id": "alex-bradbury-learning-python-with-raspberry-pi",
    "color": "#768f9d",
-   "avgRating": 3.82
+   "avgRating": 3.82,
+   "finished": "2020-03-01",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -368,7 +370,9 @@
    "color": "#c2ddd5",
    "description": "Ein hübsches Gedankenspiel: Hätte einer unserer Urahnen vor 500 Jahren ein paar Florin angelegt, könnten wir heute dank Zins und Zinseszins ein Vermögen einstreichen, das für mehr als ein sorgenfreies Leben ausreichen würde. Für John Fontanelli, den armen Schustersohn aus New York, wird dieser Traum Wirklichkeit: Am 23. April 1995 erfährt er, dass sein Vorfahre Giacomo Fontanelli ihm, dem derzeit jüngsten Fontanelli-Spross, über Eine Billion Dollar hinterlassen hat. Gestern fuhr John noch Pizza aus, heute ist er reicher als die zweihundert reichsten Menschen der Welt zusammen. Und trotzdem nicht glücklich. Denn die Sache hat -- wie kann es anders sein -- einen Haken. In seinem Testament berichtet Giacomo Fontanelli von einer Vision. Sein Erbe soll dank des Vermögens den Menschen ihre verlorene Zukunft zurückgeben. Für John eine drückende Verantwortung : Er, ein Ex-Pizzalieferant, als …",
    "favorite": true,
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -451,7 +455,9 @@
    "color": "#de8e41",
    "description": "Six days ago, astronaut Mark Watney became one of the first people to walk on Mars. Now, he’s sure he’ll be the first person to die there.After a dust storm nearly kills him and forces his crew to evacuate while thinking him dead, Mark finds himself stranded and completely alone with no way to even signal Earth that he’s alive—and even if he could get word out, his supplies would be gone long before a rescue could arrive. Chances are, though, he won’t have time to starve to death. The damaged machinery, unforgiving environment, or plain-old “human error” are much more likely to kill him first. But Mark isn’t ready to give up yet. Drawing on his ingenuity, his engineering skills — and a relentless, dogged refusal to quit — he steadfastly confronts one seemingly insurmountable obstacle after the next. Will his resourcefulness be enough to overcome the impossible odds against him?",
    "favorite": true,
-   "avgRating": 4.41
+   "avgRating": 4.41,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -508,7 +514,9 @@
    "id": "anne-mccaffrey-die-welt-der-drachen",
    "color": "#031204",
    "description": "How can one girls save an entire world?To the nobles who live in Benden Weyr, Lessa is nothing but a ragged kitchen girl. For most of her life she has survived by serving those who betrayed her father and took over his lands. Now the time has come for Lessa to shed her disguise-and take back her stolen birthright.But everything changes when she meets a Queen dragon. The bond they share will be deep and last forever. It will protect them when, for the first time in centuries, Lessa's world is threatened by Thread, an evil substance that falls like rain and destroys everything it touches. Dragons and their Riders once protected the planet from Thread and the blood-red star, but there are very few of them left these days. Only the gigantic, golden Queen can breed new dragons. And the Queen is fading... dying...Now brave Lessa must risk her life, and the life of her beloved dragon, to save …",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -528,7 +536,9 @@
    "description": "Drachen-Revolution Pern, der dritte Planet der Sonne Rubkat im Sagittarius-Sektor, ist schon seit Jahrtausenden von Menschen besiedelt. In regelmäßigen Abständen nähert sich der rote Stern, ein eingefangener Trabant, der auf einer langgestreckten Ellipse um Rubkat kreist. Auf ihm hat sich auch Leben entwickelt, das zwar nicht intelligent, aber deshalb nicht minder gefährlich ist. Er stößt Sporen ab, die in die Atmosphäre eindringen und alles verbrennen, was sich ihnen in den Weg stellt. Nur die Drachenreiter können die Bevölkerung vor der Gefahr aus dem All schützen. Musik genießt auf der dünn besiedelten Welt einen hohen Stellenwert. Piemur träumt von einer Karriere als Sänger, doch der Stimmbruch macht seine Träume zunichte. Der Meisterharfner schickt ihn in einer geheimen Mission auf den Südkontinent, wo die alten Drachenkrieger auf Revolution sinnen. Zwei Dinge kommen Piemur bei …",
    "id": "anne-mccaffrey-drachentrommeln",
    "color": "#3f3631",
-   "avgRating": 4.1
+   "avgRating": 4.1,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -548,7 +558,9 @@
    "description": "Let Anne McCaffrey, storyteller extraordinare and New York Times and Sunday Times bestselling author, take you on a journey to a whole new world: Pern and discover not only its flora, fauna, population and cultural hierarchy, but the history of an entire civilization. If you like David Eddings, David Gemmell and Douglas Adams, you will love this. **Runner Up for the John W. Campbell Award for Best Science Fiction Novel** **Finalist for the Locus Award for Best Novel** 'Anne McCaffrey, one of the queens of science fiction, knows exactly how to give her public what it wants' - THE TIMES Readers love it: ***** - 'The tale of intrepid explorers arriving at their destination, draws the reader in, you feel the joy, the pain and the determination to win through, to create a new home.' ***** - 'An amazing, totally engrossing book!' ***** - 'What impressed me particularly was the way science …",
    "id": "anne-mccaffrey-dragonsdawn",
    "color": "#5b3646",
-   "avgRating": 4.22
+   "avgRating": 4.22,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -571,7 +583,9 @@
    ],
    "id": "anne-mccaffrey-dragonsong",
    "color": "#768a9c",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -590,7 +604,9 @@
    "id": "anne-mccaffrey-the-masterharper-of-pern",
    "color": "#7a4f3f",
    "description": "MasterSinger Merelan and Harper Petiron were a brilliant and devoted couple. Merelan was the most outstanding soprano ever heard on Pern, and was often the only one who could master Petiron's technically accomplished compositions. When, after a long and difficult birth, Robinton was born to them, it should have been the culmination of a unique partnership.But Petiron, almost from the first day, had no time for his son, refusing to see the incredible talent the boy possessed, ignoring his achievements and maintaining a strict and disapproving vigilance over him at all times.Carefully, secretly, the Harper Hall took over, training the greatest talent Pern had ever seen - a talent that was more than just musical, for Robinton was able to talk to the dragons of Pern.As constant sadness beset his personal life, so a startling career sent him like a meteor through the Holds and Weyrs of Pern …",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -726,7 +742,9 @@
    "id": "anthony-ryan-the-waking-fire",
    "color": "#3d3c3c",
    "description": "The New York Times bestselling Raven’s Shadow Trilogy was a perfect read for “fans of broadscale epic fantasy along the lines of Robert Jordan’s Wheel of Time series and George R. R. Martin’s Song of Ice and Fire novels.”* Now, Anthony Ryan begins a new saga, The Draconis Memoria...Throughout the vast lands controlled by the Ironship Syndicate, nothing is more prized than the blood of drakes. Harvested from the veins of captive or hunted Reds, Green, Blues and Blacks, it can be distilled into elixirs that give fearsome powers to the rare men and women who have the ability harness them—known as the blood-blessed. But not many know the truth: that the lines of drakes are weakening. If they fail, war with the neighboring Corvantine Empire will follow swiftly. The Syndicate''''''''''''''''s last hope resides in whispers of the existence of another breed of drake, far more powerful than the …",
-   "avgRating": 4.05
+   "avgRating": 4.05,
+   "finished": "2018-05-17",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -746,7 +764,9 @@
    "description": "'Robin Hobb meets Joe Abercrombie . . . This is fantasy with a totally legendary feel' Fantasy Book Review 'The Wolf's Call is everything a fantasy fan could ever wish for' Booknest 'Anthony Ryan's best work since the release of his incredible debut . . . fantastic storytelling' Novel Notions 'An immensely satisfying, top-notch adventure fantasy' Kirkus Vaelin Al Sorna is a living legend. It was his leadership that overthrew empires and his sacrifice that saved the Unified Realm from destruction. Now he lives a quiet life, his days of warfare behind him. Yet whispers have spread across the sea of an army called the Steel Horde, led by a man who thinks himself a god. When Vaelin learns that Sherin, the woman he lost long ago, has fallen into the Horde's grasp, he resolves to confront this powerful new threat. To this end, he travels to the realms of the Merchant Kings - a strange land …",
    "id": "anthony-ryan-the-wolf-s-call",
    "color": "#606761",
-   "avgRating": 4.28
+   "avgRating": 4.28,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -765,7 +785,9 @@
    "description": "The story of an airman's discovery in the desert of a small boy from another planet.ther planet._",
    "id": "antoine-de-saint-exupery-the-little-prince",
    "color": "#7c7480",
-   "avgRating": 4.32
+   "avgRating": 4.32,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -898,7 +920,9 @@
    ],
    "id": "bas-kast-der-ernaehrungskompass-das-fazit-aller-wissenschaft",
    "color": "#c8b56a",
-   "avgRating": 4.49
+   "avgRating": 4.49,
+   "finished": "2020-01-13",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -992,7 +1016,9 @@
    "id": "ben-aaronovitch-die-fluesse-von-london",
    "color": "#e9d8bc",
    "description": "Peter Grant ist Police Constable in London mit einer ausgeprägten Begabung fürs Magische. Was seinen Vorgesetzten nicht entgeht. Auftritt Thomas Nightingale, Polizeiinspektor und außerdem der letzte Zauberer Englands. Er wird Peter in den Grundlagen der Magie ausbilden. Ein Mord in Covent Garden führt den frischgebackenen Zauberlehrling Peter auf die Spur eines Schauspielers, der vor 200 Jahren an dieser Stelle den Tod fand.",
-   "avgRating": 3.87
+   "avgRating": 3.87,
+   "finished": "2019-06-04",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1010,7 +1036,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1537105596i/41842783.jpg",
    "color": "#c3312a",
    "description": "Mord und Magie im Londoner Untergrund Es ist ja nicht so, dass Peter Grant, Zauberer in Ausbildung und Police Constable, nichts für das Pauken von Lateinvokabeln übrighätte – bestimmt nicht! Aber es ist doch immer wieder schön, wenn zur Abwechslung auch mal reelle Polizeiarbeit gefragt ist. Ein Unbekannter wird im U-Bahn-Tunnel nahe der Station Baker Street tot aufgefunden – erstochen, und es deutet alles auf die Anwesenheit von Magie hin. Ein Fall für Peter! Der unbekannte Tote stellt sich als amerikanischer Kunststudent und Sohn eines US-Senators heraus und ehe man internationale Verwicklungen sagen kann, hat Peter bereits die FBI-Agentin Kimberley Reynolds mitsamt ihren felsenfesten religiösen Überzeugungen am Hals. Dabei gestalten sich seine Ermittlungen auch so schon gruselig genug, denn in vergessenen Flüssen und viktorianischen Abwasserkanälen hört er ein Wispern von alten …",
-   "avgRating": 4.15
+   "avgRating": 4.15,
+   "finished": "2019-06-04",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1045,7 +1073,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1538822732i/42193232.jpg",
    "color": "#223a55",
    "description": "Die Melodie des TodesConstable Peter Grant ist ein ganz normaler Londoner Bobby. Die Abteilung, in der er arbeitet, ist allerdings alles andere als normal: ihr Spezialgebiet ist – die Magie. Peters Vorgesetzter, Detective Inspector Thomas Nightingale, ist der letzte Magier Englands und Peter seit kurzem bei ihm in der Ausbildung.Was im Moment vor allem das Auswendiglernen von Lateinvokabeln bedeutet, die uralten Zaubersprüche wollen schließlich korrekt aufgesagt werden. Doch als Peter eines Nachts zu der Leiche eines Jazzmusikers gerufen wird, verliert das Lateinstudium auf einmal seine Dringlichkeit. Peter findet heraus, dass in den Jazzclubs in Soho, im Herzen Londons, plötzlich verdächtig viele Musiker eines unerwarteten Todes sterben. Hier geht etwas nicht mit rechten Dingen zu ...",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2019-06-04",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -1123,7 +1153,9 @@
    "id": "bernd-perplies-fuer-die-krone",
    "color": "#857d66",
    "description": "Book by Bernd Perplies",
-   "avgRating": 3.67
+   "avgRating": 3.67,
+   "finished": "2017-05-20",
+   "dateEstimated": true
   },
   {
    "id": "bernhard-hennen-minen-der-macht",
@@ -1162,7 +1194,9 @@
    "id": "bill-bryson-eine-kurze-geschichte-von-fast-allem",
    "color": "#cb445d",
    "description": "Bill Bryson, bislang vor allem bekannt für seine amüsanten Reiseberichte, hat sich diesmal einem anderen Thema zugewandt oder besser: so ziemlich allen anderen Themen, die es gibt. Denn in Eine kurze Geschichte von fast allem unternimmt er nichts Geringeres als den Versuch, die Welt und das Universum auf knapp 700 Seiten zu erklären.Ausgangspunkt ist ein traumatisches Erlebnis. In einem Schulbuch entdeckte der kleine Bill eine Abbildung, auf der man das Erdinnere sehen konnte. Doch das Buch war sterbenslangweilig, und vor allem beantwortete es keine der Fragen, die Bill auf den Nägeln brannten. Fragen wie Warum verbrennen wir uns am Erdboden nicht die Füße, wenn das Erdinnere so heiß ist? Und vor allem: Woher wissen die das alles? Die Enttäuschung des kleinen Bill war -- bei allem Mitgefühl -- ein Glück für uns. Denn nur deshalb können wir heute dieses großartige, urkomische, lehrreiche …",
-   "avgRating": 4.21
+   "avgRating": 4.21,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "id": "brandon-sanderson-der-rithmatist",
@@ -1202,7 +1236,9 @@
    "description": "From #1 New York Times bestselling author Brandon Sanderson, The Way of Kings, Book One of the Stormlight Archive begins an incredible new saga of epic proportion. Roshar is a world of stone and storms. Uncanny tempests of incredible power sweep across the rocky terrain so frequently that they have shaped ecology and civilization alike. Animals hide in shells, trees pull in branches, and grass retracts into the soilless ground. Cities are built only where the topography offers shelter. It has been centuries since the fall of the ten consecrated orders known as the Knights Radiant, but their Shardblades and Shardplate remain: mystical swords and suits of armor that transform ordinary men into near-invincible warriors. Men trade kingdoms for Shardblades. Wars were fought for them, and won by them. One such war rages on a ruined landscape called the Shattered Plains. There, Kaladin, who …",
    "id": "brandon-sanderson-der-weg-von-koenigen",
    "color": "#8e737a",
-   "avgRating": 4.63
+   "avgRating": 4.63,
+   "finished": "2019-11-21",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1242,7 +1278,9 @@
    "description": "Die Welt Roschar wird von Stürmen und Machtkämpfen erschüttert. Der Krieg zwischen dem Volk von Alethkar und den geheimnisvollen Parshendi tobt bereits jahrelang – ein Krieg, der magische Geheimnisse aus dunkler Vergangenheit heraufbeschwört. Ein Krieg, in dem einfache Menschen als Helden aufstehen, Jäger zu Gejagten werden und sich Magie in Fluch verwandeln kann. Sechs Jahre ist es her, dass der König von Alethkar ermordet wurde. Sein Mörder, ein geheimnisvoller, weiß gewandeter Attentäter, wurde offenbar von dem Volk beauftragt, mit dem der König gerade einen Friedensvertrag unterzeichnet hatte: den Parshendi. In ihrem Rachedurst stellten die Großprinzen der Alethi ein Heer zusammen und zogen gegen die Parshendi in den Krieg. Nun, sechs Jahre später, ist dieser Krieg zu einem Stellungskampf auf der unwirtlichen Zerschmetterten Ebene erstarrt. Schon beginnen sich die Adligen in …",
    "id": "brandon-sanderson-die-worte-des-lichts",
    "color": "#79887e",
-   "avgRating": 4.71
+   "avgRating": 4.71,
+   "finished": "2018-09-13",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1262,7 +1300,9 @@
    "description": "The #1 New York Times bestselling sequel to Words of Radiance, from epic fantasy author Brandon Sanderson at the top of his game. In Oathbringer, the third volume of the New York Times bestselling Stormlight Archive, humanity faces a new Desolation with the return of the Voidbringers, a foe with numbers as great as their thirst for vengeance. Dalinar Kholin’s Alethi armies won a fleeting victory at a terrible cost: The enemy Parshendi summoned the violent Everstorm, which now sweeps the world with destruction, and in its passing awakens the once peaceful and subservient parshmen to the horror of their millennia-long enslavement by humans. While on a desperate flight to warn his family of the threat, Kaladin Stormblessed must come to grips with the fact that the newly kindled anger of the parshmen may be wholly justified. Nestled in the mountains high above the storms, in the tower city …",
    "id": "brandon-sanderson-oathbringer",
    "color": "#7c6f5b",
-   "avgRating": 4.62
+   "avgRating": 4.62,
+   "finished": "2018-09-13",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1301,7 +1341,9 @@
    "description": "Now with over 10 million copies sold, The Mistborn Series has the thrills of a heist story, the twistiness of political intrigue, and the epic scale of a landmark fantasy saga. For a thousand years the ash fell and no flowers bloomed. For a thousand years the Skaa slaved in misery and lived in fear. For a thousand years the Lord Ruler, the \"Sliver of Infinity,\" reigned with absolute power and ultimate terror, divinely invincible. Then, when hope was so long lost that not even its memory remained, a terribly scarred, heart-broken half-Skaa rediscovered it in the depths of the Lord Ruler's most hellish prison. Kelsier \"snapped\" and found in himself the powers of a Mistborn. A brilliant thief and natural leader, he turned his talents to the ultimate caper, with the Lord Ruler himself as the mark. Kelsier recruited the underworld's elite, the smartest and most trustworthy allomancers, each …",
    "id": "brandon-sanderson-the-final-empire",
    "color": "#855b58",
-   "avgRating": 4.47
+   "avgRating": 4.47,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1320,7 +1362,9 @@
    "id": "brandon-sanderson-the-rithmatist",
    "color": "#654e4b",
    "description": "More than anything, Joel wants to be a Rithmatist. Rithmatists have the power to infuse life into two-dimensional figures known as Chalklings. Rithmatists are humanity’s only defense against the Wild Chalklings. Having nearly overrun the territory of Nebrask, the Wild Chalklings now threaten all of the American Isles.As the son of a lowly chalkmaker at Armedius Academy, Joel can only watch as Rithmatist students learn the magical art that he would do anything to practice. Then students start disappearing—kidnapped from their rooms at night, leaving trails of blood. Assigned to help the professor who is investigating the crimes, Joel and his friend Melody find themselves on the trail of an unexpected discovery—one that will change Rithmatics—and their world—forever.",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -1386,7 +1430,9 @@
    "id": "brent-weeks-the-way-of-shadows",
    "color": "#f9f5fb",
    "description": "From New York Times Bestselling author Brent Weeks... For Durzo Blint, assassination is an art-and he is the city's most accomplished artist. For Azoth, survival is precarious. Something you never take for granted. As a guild rat, he's grown up in the slums, and learned to judge people quickly - and to take risks. Risks like apprenticing himself to Durzo Blint.But to be accepted, Azoth must turn his back on his old life and embrace a new identity and name. As Kylar Stern, he must learn to navigate the assassins' world of dangerous politics and strange magics - and cultivate a flair for death.",
-   "avgRating": 4.15
+   "avgRating": 4.15,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1469,7 +1515,9 @@
    "id": "brynne-stephens-der-weisse-drache",
    "color": "#9d2612",
    "description": "HOW CAN ONE GIRL SAVE AN ENTIRE WORLD?To the nobles who live in Benden Weyr, Lessa is nothing but a ragged kitchen girl. For most of her life she has survived by serving those who betrayed her father and took over his lands. Now the time has come for Lessa to shed her disguise—and take back her stolen birthright. But everything changes when she meets a queen dragon. The bond they share will be deep and last forever. It will protect them when, for the first time in centuries, Lessa’s world is threatened by Thread, an evil substance that falls like rain and destroys everything it touches. Dragons and their Riders once protected the planet from Thread, but there are very few of them left these days. Now brave Lessa must risk her life, and the life of her beloved dragon, to save her beautiful world. . . .",
-   "avgRating": 4.53
+   "avgRating": 4.53,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1488,7 +1536,9 @@
    "id": "brynne-stephens-drachentrommeln",
    "color": "#342123",
    "description": "Anne McCaffrey's beloved science fantasy epic becomes a fully-painted graphic novel. Join Lessa, sole remnant of a noble house, as she comes of age and dares to reclaim her birthright--and battles to save Pern from the deadly silver threadfall that threatens devastation of the planet. This is all three volumes in one edition.",
-   "avgRating": 4.45
+   "avgRating": 4.45,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "id": "c-k-mcdonnell-love-will-tear-us-apart-nach-dem-tod-faengt-da",
@@ -1669,7 +1719,9 @@
    ],
    "id": "christelle-dabos-die-verlobten-des-winters",
    "color": "#709bc0",
-   "avgRating": 4.05
+   "avgRating": 4.05,
+   "finished": "2020-02-02",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -1758,7 +1810,9 @@
    ],
    "id": "christopher-paolini-eragon",
    "color": "#686762",
-   "avgRating": 3.94
+   "avgRating": 3.94,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1816,7 +1870,9 @@
    "id": "claire-north-die-vielen-leben-des-harry-august",
    "color": "#060507",
    "description": "MANCHMAL IST EIN LEBEN NICHT GENUG, UM DIE WELT ZU RETTEN! Harry August stirbt. Mal wieder. Es ist das elfte Mal, dass Harrys Leben ein Ende findet. Und er weiß genau, wie es weitergehen wird: Er wird erneut im Jahr 1919 geboren werden mit all dem Wissen seiner vorherigen Leben. Harry hat akzeptiert, dass er in dieser Zeitschleife festhängt, auch wenn er nicht weiß, wieso. Doch dann steht plötzlich ein junges Mädchen an seinem Sterbebett und überbringt ihm eine erschütternde Botschaft: Der Untergang der Welt steht bevor! Und das auslösende Ereignis findet vermutlich zu Beginn des 20. Jahrhunderts statt. Harry, der bald wieder im Jahr 1919 sein wird, muss nun nicht weniger tun, als diese Zukunft zu verhindern.",
-   "avgRating": 4.03
+   "avgRating": 4.03,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1836,7 +1892,9 @@
    "description": "*INCLUDES AN EXTRACT FROM ORIGIN,THE NEW THRILLER BY DAN BROWN: OUT NOW* --------------------------------------------------------------------------------------------------- Harvard professor Robert Langdon receives an urgent late-night phone call while on business in Paris: the elderly curator of the Louvre has been brutally murdered inside the museum. Alongside the body, police have found a series of baffling codes. As Langdon and a gifted French cryptologist, Sophie Neveu, begin to sort through the bizarre riddles, they are stunned to find a trail that leads to the works of Leonardo Da Vinci - and suggests the answer to a mystery that stretches deep into the vault of history. Unless Langdon and Neveu can decipher the labyrinthine code and quickly assemble the pieces of the puzzle, a stunning historical truth will be lost forever...",
    "id": "dan-brown-the-da-vinci-code",
    "color": "#937b68",
-   "avgRating": 3.91
+   "avgRating": 3.91,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -1995,7 +2053,9 @@
    "id": "david-gerrold-a-day-for-damnation",
    "color": "#f5f5f5",
    "description": "1984 1st Pbk. Ed. S&S",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -2014,7 +2074,9 @@
    "id": "david-gerrold-a-matter-for-men",
    "color": "#221104",
    "description": "With the human population ravaged by a series of devastating plagues, the alien Chtorr arrive to begin the final phase of their invasion. Even as many on Earth deny their existence, the giant wormlike carnivores prepare the world for the ultimate violation--the enslavement of humanity for food!",
-   "avgRating": 4.06
+   "avgRating": 4.06,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "id": "dennis-e-taylor-alle-diese-welten",
@@ -2254,7 +2316,9 @@
    "id": "dmitry-glukhovsky-metro-2034",
    "color": "#0d0a0e",
    "description": "The basis of two bestselling computer games Metro 2033 and Metro Last Light, the Metro books have put Dmitry Glukhovsky in the vanguard of Russian speculative fiction alongside the creator of Night Watch, Sergei Lukyanenko. A year after the events of METRO 2033 the last few survivors of the apocalypse, surrounded by mutants and monsters, face a terrifying new danger as they hang on for survival in the tunnels of the Moscow Metro.Featuring blistering action, vivid and tough characters, claustrophobic tension and dark satire the Metro books have become bestsellers across Europe.**ReviewThe Metro universe is still one of the best realized apocalyptic settings around. —Nerd Like YouAbout the authorDmitry Glukhovsky is a Russian writer and journalist. His first novel, METRO 2033, a post-nuclear dystopia set in the Moscow subway, the world''''''''''''''''s biggest bomb shelter, was written as …",
-   "avgRating": 3.5
+   "avgRating": 3.5,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -2274,7 +2338,9 @@
    "description": "'One of the greatest achievements in comedy. A work of staggering genius' - David Walliams An international phenomenon and pop-culture classic, The Hitchhiker's Guide to the Galaxy has been a radio show, TV series, novel, stage play, comic book and film. Following the galactic (mis)adventures of Arthur Dent, Hitchhiker’s in its various incarnations has captured the imaginations of curious minds around the world . . . It's an ordinary Thursday lunchtime for Arthur Dent until his house gets demolished. The Earth follows shortly afterwards to make way for a new hyperspace express route, and his best friend has just announced that he's an alien. At this moment, they're hurtling through space with nothing but their towels and an innocuous-looking book inscribed, in large friendly letters, with the words: DON'T PANIC. The weekend has only just begun . . . This 42nd Anniversary Edition …",
    "id": "douglas-adams-the-hitchhiker-s-guide-to-the-galaxy",
    "color": "#af2c38",
-   "avgRating": 4.23
+   "avgRating": 4.23,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -2319,7 +2385,9 @@
    ],
    "id": "eoin-colfer-the-arctic-incident",
    "color": "#90a7b8",
-   "avgRating": 3.96
+   "avgRating": 3.96,
+   "finished": "2019-12-16",
+   "dateEstimated": true
   },
   {
    "id": "erdman-penner-dornroeschen-hoerspiel-zum-disney-film",
@@ -2377,7 +2445,9 @@
    "id": "ernest-hemingway-the-old-man-and-the-sea",
    "color": "#8d8e78",
    "description": "Librarian''''''''''''''''s note: An alternate cover edition can be found hereThis short novel, already a modern classic, is the superbly told, tragic story of a Cuban fisherman in the Gulf Stream and the giant Marlin he kills and loses—specifically referred to in the citation accompanying the author''''''''''''''''s Nobel Prize for literature in 1954.",
-   "avgRating": 3.8
+   "avgRating": 3.8,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -2396,7 +2466,9 @@
    "description": "The only authorized edition of the twentieth-century classic, featuring F. Scott Fitzgerald’s final revisions, a foreword by his granddaughter, and a new introduction by National Book Award winner Jesmyn Ward. The Great Gatsby, F. Scott Fitzgerald’s third book, stands as the supreme achievement of his career. First published in 1925, this quintessential novel of the Jazz Age has been acclaimed by generations of readers. The story of the mysteriously wealthy Jay Gatsby and his love for the beautiful Daisy Buchanan, of lavish parties on Long Island at a time when The New York Times noted “gin was the national drink and sex the national obsession,” it is an exquisitely crafted tale of America in the 1920s.",
    "id": "f-scott-fitzgerald-the-great-gatsby",
    "color": "#555f7b",
-   "avgRating": 3.93
+   "avgRating": 3.93,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -2455,7 +2527,9 @@
    "description": "NOW A MAJOR MOTION PICTURE directed by Denis Villeneuve and starring Timothée Chalamet, Zendaya, Jason Momoa, Rebecca Ferguson, Oscar Isaac, Josh Brolin, Stellan Skarsgård, Dave Bautista, Stephen McKinley Henderson, Chang Chen, Charlotte Rampling, and Javier Bardem A deluxe hardcover edition of the best-selling science-fiction book of all time—part of Penguin Galaxy, a collectible series of six sci-fi/fantasy classics, featuring a series introduction by Neil Gaiman Winner of the AIGA + Design Observer 50 Books | 50 Covers competition Science fiction’s supreme masterpiece, Dune will be forever considered a triumph of the imagination. Set on the desert planet Arrakis, it is the story of the boy Paul Atreides, who will become the mysterious man known as Muad’Dib. Paul’s noble family is named stewards of Arrakis, whose sands are the only source of a powerful drug called “the spice.” After …",
    "id": "frank-herbert-dune",
    "color": "#6d491c",
-   "avgRating": 4.26
+   "avgRating": 4.26,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -2491,7 +2565,9 @@
    "description": "Frank Schätzing's amazing novel is a publishing phenomenon with translation rights sold around the world, drawing rave reviews for both pulsating suspense and great scientific knowledge. The world begins to suffer an escalating and sensational series of natural disasters, and two marine biologists begin to develop a theory that the cause lies in the oceans, where an entity know as the Yrr has developed a massive network of single-cell organisms. It is wreaking havoc in order to prevent humankind from destroying the earth's ecological balance forever. The Americans, under the ruthless General Judith Lee, take a more pragmatic approach than the scientists, seeking to wipe out the being of the deep. The scene is set for a massive confrontation...",
    "id": "frank-schaetzing-the-swarm",
    "color": "#3e858f",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -2511,7 +2587,9 @@
    "description": "HBO’s hit series A GAME OF THRONES is based on George R R Martin’s internationally bestselling series A SONG OF ICE AND FIRE, the greatest fantasy epic of the modern age. A DANCE WITH DRAGONS: AFTER THE FEAST is the SECOND part of the fifth volume in the series. ‘Vivid, rich, multi-layered and utterly addictive’ Daily Express",
    "id": "george-r-r-martin-a-dance-with-dragons",
    "color": "#37342d",
-   "avgRating": 4.33
+   "avgRating": 4.33,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3024,7 +3102,9 @@
    "description": "'There is a plot, Harry Potter. A plot to make most terrible things happen at Hogwarts School of Witchcraft and Wizardry this year.' Harry Potter's summer has included the worst birthday ever, doomy warnings from a house-elf called Dobby, and rescue from the Dursleys by his friend Ron Weasley in a magical flying car! Back at Hogwarts School of Witchcraft and Wizardry for his second year, Harry hears strange whispers echo through empty corridors - and then the attacks start. Students are found as though turned to stone... Dobby's sinister predictions seem to be coming true. Having become classics of our time, the Harry Potter eBooks never fail to bring comfort and escapism. With their message of hope, belonging and the enduring power of truth and love, the story of the Boy Who Lived continues to delight generations of new readers.",
    "id": "j-k-rowling-harry-potter-and-the-chamber-of-secrets",
    "color": "#59778c",
-   "avgRating": 4.43
+   "avgRating": 4.43,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3044,7 +3124,9 @@
    "description": "Harry Potter, now an overworked employee of the Ministry of Magic and father of three, watches as his youngest son struggles with the family legacy. But together they must face the fact that sometimes darkness comes from unexpected places.",
    "id": "j-k-rowling-harry-potter-and-the-cursed-child-parts-one-and-",
    "color": "#c0a256",
-   "avgRating": 3.5
+   "avgRating": 3.5,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3067,7 +3149,9 @@
    ],
    "id": "j-k-rowling-harry-potter-and-the-deathly-hallows",
    "color": "#515555",
-   "avgRating": 4.62
+   "avgRating": 4.62,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3087,7 +3171,9 @@
    "description": "Fourth in the series.",
    "id": "j-k-rowling-harry-potter-and-the-goblet-of-fire",
    "color": "#786446",
-   "avgRating": 4.56
+   "avgRating": 4.56,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3110,7 +3196,9 @@
    ],
    "id": "j-k-rowling-harry-potter-and-the-half-blood-prince",
    "color": "#52654b",
-   "avgRating": 4.58
+   "avgRating": 4.58,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3129,7 +3217,9 @@
    "description": "Harry Potter ist überzeugt davon, dass Lord Voldemort zurückgekehrt ist. Doch im Zaubereiministerium scheint niemand dem 15-jährigen Teenager Glauben schenken zu wollen. Zum Glück ist da auch noch der Orden des Phönix, eine Gemeinschaft von aufrechten Zauberern, die unter der Führung von Professor Dumbledore im Geheimen für das Gute kämpft.",
    "id": "j-k-rowling-harry-potter-and-the-order-of-the-phoenix",
    "color": "#786d56",
-   "avgRating": 4.5
+   "avgRating": 4.5,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3152,7 +3242,9 @@
    ],
    "id": "j-k-rowling-harry-potter-and-the-prisoner-of-azkaban",
    "color": "#917978",
-   "avgRating": 4.58
+   "avgRating": 4.58,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3175,7 +3267,9 @@
    "id": "j-k-rowling-harry-potter-and-the-sorcerer-s-stone",
    "color": "#a9656c",
    "description": "Harry Potter has no idea how famous he is. That's because he's being raised by his miserable aunt and uncle who are terrified Harry will learn that he's really a wizard, just as his parents were. But everything changes when Harry is summoned to attend an infamous school for wizards, and he begins to discover some clues about his illustrious birthright. From the surprising way he is greeted by a lovable giant, to the unique curriculum and colorful faculty at his unusual school, Harry finds himself drawn deep inside a mystical world he never knew existed and closer to his own noble destiny.",
-   "avgRating": 4.47
+   "avgRating": 4.47,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3210,7 +3304,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1355663033i/17034242.jpg",
    "color": "#b3ee47",
    "description": "Durch einen merkwürdigen Zufall fällt dem Hobbit Bilbo Beutlin ein Zauberring zu, dessen Kraft, käme er in die falschen Hände, zu einer absoluten Herrschaft des Bösen führen würde. Bilbo übergibt den Ring an seinen Neffen Frodo, der den Ring in der Schicksalskluft zerstören soll. Hobbits sind kleine, gemütliche Leute, dabei aber erstaunlich zäh. Sie leben in einem ländlichen Idyll, dem Auenland.",
-   "avgRating": 4.39
+   "avgRating": 4.39,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3229,7 +3325,9 @@
    "id": "j-r-r-tolkien-die-rueckkehr-des-koenigs",
    "color": "#a7f107",
    "description": "THE RETURN OF THE KING, which brings to a close the great epic of war and adventure begun in The Fellowship of the Ring and continued in The Two Towers, is the third and final part of J. R. R. Tolkien’s masterpiece, “The Lord of the Rings.”In these three books, which form one continuous narrative, Tolkien created the saga of the Hobbits of Middle-earth and the great War of the Rings. Praised by such writers and poets as W. H. Auden, Richard Hughes and C. S. Lewis, “The Lord of the Rings” – that special world of beauty and terror and meaning – holds a secure place among the books that will live.--back cover",
-   "avgRating": 4.56
+   "avgRating": 4.56,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3248,7 +3346,9 @@
    "id": "j-r-r-tolkien-die-zwei-tuerme",
    "color": "#b7f54a",
    "description": "The Two Towers. Book Two in J.R.R. Tolkien's acclaimed trilogy, a masterpiece of high fantasy. Frodo and his Companions of the Ring have been beset by danger during their quest to prevent the Ruling Ring from falling into the hands of the Dark Lord by destroying it in the Cracks of Doom. They have lost the wizard, Gandalf, in a battle in the Mines of Moria. And Boromir, seduced by the power of the Ring, tried to seize it by force. While Frodo and Sam made their escape, the rest of the company was attacked by Orcs. Now they continue the journey alone down the great River Anduin -- alone, that is, save for the mysterious creeping figure that follows wherever they go.",
-   "avgRating": 4.48
+   "avgRating": 4.48,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3263,7 +3363,9 @@
    "published": "1954",
    "isbn": "9780345538376",
    "cover": "https://covers.openlibrary.org/b/isbn/9780345538376-L.jpg?default=false",
-   "id": "j-r-r-tolkien-j-r-r-tolkien-4-book-boxed-set-the-hobbit-and-"
+   "id": "j-r-r-tolkien-j-r-r-tolkien-4-book-boxed-set-the-hobbit-and-",
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3283,7 +3385,9 @@
    "description": "The stirring adventure that begins The Lord of the Rings, the greatest fantasy epic of all time When Thorin Oakenshield and his band of dwarves embark upon a dangerous quest to reclaim the hoard of gold stolen from them by the evil dragon Smaug, Gandalf the wizard suggests an unlikely accomplice: Bilbo Baggins, an unassuming Hobbit dwelling in peaceful Hobbiton. Along the way, the company faces trolls, goblins, giant spiders, and worse. But as they journey from the wonders of Rivendell to the terrors of Mirkwood and beyond, Bilbo will find that there is more to him than anyone—himself included—ever dreamed. Unexpected qualities of courage and cunning, and a love of adventure, propel Bilbo toward his great destiny . . . a destiny that waits in the dark caverns beneath the Misty Mountains, where a twisted creature known as Gollum jealously guards a precious magic ring.",
    "id": "j-r-r-tolkien-the-hobbit",
    "color": "#f9f9f9",
-   "avgRating": 4.28
+   "avgRating": 4.28,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3387,7 +3491,9 @@
    "description": "Admiral John “Black Jack” Geary was revived from cryogenic sleep to lead the Alliance against the Syndicate Worlds. But his superiors question his loyalty to the regime. Now in command of the First Fleet, he is tasked with exploring the frontier beyond Syndic space, a mission he fears deliberately puts the fleet—and himself—in harm’s way... An encounter with the alien enigmas confirms Geary’s fears. Attacked without warning, he orders the fleet to jump star systems—only to enter the crosshairs of another hostile alien armada. Ignoring the First Fleet’s peaceful communications, this species sends its ships into battle while it guards the exiting jump point with a fortress of incalculable power. Now Geary must find a way to reach the jump point without massive casualties—even though the enigmas could be waiting on the other side…",
    "id": "jack-campbell-invincible",
    "color": "#5b463f",
-   "avgRating": 4.12
+   "avgRating": 4.12,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3592,7 +3698,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1466112036i/30634480.jpg",
    "color": "#082233",
    "description": "Gefürchtet von den Menschen in seinem Dorf und vergessen vom Rest des Königreiches lebt der junge Hexer Larkin zurückgezogen im Schattenwald. Sein Leben nimmt jedoch eine überraschende Wende, als er eines Nachts den schwer verletzten Krieger Kian findet und diesem das Leben rettet. Denn Kian ist weitaus mehr, als er vorgibt zu sein und er weckt Gefühle in Larkin, die sie beide den Kopf kosten könnten. Als dann auch noch die Feen auf den Plan treten, werden Larkin und Kian in einen Kampf verwickelt, bei dem nicht nur ihr Leben, sondern das Schicksal des gesamten Königreiches auf dem Spiel steht...",
-   "avgRating": 3.7
+   "avgRating": 3.7,
+   "finished": "2018-06-24",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3615,7 +3723,9 @@
    ],
    "id": "jason-fung-the-obesity-code-unlocking-the-secrets-of-weight-",
    "color": "#e6e0d6",
-   "avgRating": 4.38
+   "avgRating": 4.38,
+   "finished": "2020-02-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3760,7 +3870,9 @@
    "id": "jim-butcher-academ-s-fury",
    "color": "#3a1f1b",
    "description": "For centuries, the people of Alera have relied on the power of the furies to protect them from outside invaders. But the gravest threat might be closer than they think.Tavi has escaped the Calderon Valley and the mysterious attack of the Marat on his homeland. But he is far from safe, as trying to keep up the illusion of being a student while secretly training as one of the First Lord's spies is a dangerous game. And he has not yet learned to use the furies, making him especially vulnerable.When the attack comes it's on two fronts. A sudden strike threatens the First Lord's life and threatens to plunge the land into civil war. While in the Calderon Valley, the threat faced from the Marat is dwarfed by an ancient menace. And Tavi must learn to harness the furies if he has any chance of fighting the greatest threat Alera has ever known . . .",
-   "avgRating": 4.26
+   "avgRating": 4.26,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3779,7 +3891,9 @@
    "id": "jim-butcher-blood-rites",
    "color": "#070b04",
    "description": "For Harry Dresden, Chicago's only professional wizard, there have been worse assignments than going undercover on the set of an adult film. Dodging flaming monkey poo, for instance. Or going toe-to-leaf with a walking plant monster. Still, there is something more troubling than usual about his newest case. The film's producer believes he's the target of a sinister entropy curse, but it's the women around him who are dying, in increasingly spectacular ways.Harry is doubly frustrated because he got involved with this bizarre mystery only as a favor to Thomas, his flirtatious, self-absorbed vampire acquaintance of dubious integrity. Thomas has a personal stake in the case Harry can't quite figure out, until his investigation leads him straight to Thomas' oversexed vampire family. Harry is about to discover that Thomas' family tree has been hiding a shocking secret; a revelation that will …",
-   "avgRating": 4.3
+   "avgRating": 4.3,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3799,7 +3913,9 @@
    "description": "Tavi of Calderon, now captain of his own Legion, has been fighting a bitter war for two years. Then he discovers the invading Canim warriors are harbingers of a far greater threat. The Canim are being hunted in their turn by a savage race that forced them from their homeland - and which has pursued them to the Aleran borders. With options fast running out, Tavi proposes an alliance with the Canim. But the Senate's new military commander wishes only to wipe out the Canim 'scourge', and would also kill Aleran slaves that have sought freedom with these aggressors. Tavi must reconcile Aleran and Canim, slavemaster and slave, Citizen and Proletarian, if an alliance is to be forced. And he must lead his Legion in defiance of the law, against both friend and enemy - before the greatest army of all launches its assault.",
    "id": "jim-butcher-captain-s-fury",
    "color": "#274543",
-   "avgRating": 4.37
+   "avgRating": 4.37,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3819,7 +3935,9 @@
    "description": "Meet Harry Dresden, Chicago's first (and only) Wizard P.I. Turns out the 'everyday' world is full of strange and magical things - and most of them don't play well with humans. That's where Harry comes in. But even a career of narrow escapes and supernatural shenanigans hasn't prepared Harry for this. A vampire with a grudge has kidnapped his daughter. A daughter he never knew he had. Furthermore, this vampire plans to use her blood in a violent ritual sacrifice - designed to kill Harry, his ex-partner Susan and their child. As allies are perilously thin on the ground, Harry must find a new source of strength. In the past, there had always been a line he wouldn't cross, and he's never given in to the full fury of his own untapped dark powers. But then, only his own life was at stake. Magic - it can get a guy killed.",
    "id": "jim-butcher-changes",
    "color": "#53381f",
-   "avgRating": 4.5
+   "avgRating": 4.5,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3838,7 +3956,9 @@
    "id": "jim-butcher-cursor-s-fury",
    "color": "#859daa",
    "description": "When the ambitious and ruthless High Lord of Kalare enters into a dangerous alliance with the Canim, bestial enemies of Alera, and treachery destroys the Aleran army's command structure, an inexperienced, young Tavi of Calderon finds himself leading a poorly equipped legion that is the only force standing between the Canim horde and Alera's future.",
-   "avgRating": 4.36
+   "avgRating": 4.36,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3857,7 +3977,9 @@
    "id": "jim-butcher-dead-beat",
    "color": "#060a07",
    "description": "Meet Harry Dresden, Chicago's first (and only) Wizard P.I. Turns out the 'everyday' world is full of strange and magical things - and most of them don't play well with humans. That's where Harry comes in.Luckily, however, he's not alone. Although most people don't believe in magic, the Chicago P.D. has a Special Investigations department, headed by his good friend Karrin Murphy. They deal with the . . . stranger cases. It's down to Karrin that Harry sneaks into Graceland Cemetery to meet a vampire named Mavra. Mavra has evidence that would destroy Karrin's career, and her demands are simple. She wants the Word of Kemmler - and all the power that comes with it. But first, Harry's keen to know what he'd be handing over. Before long he's racing against time, and six necromancers, to get the Word. And to prevent a Halloween that would truly wake the dead.Magic - it can get a guy killed.",
-   "avgRating": 4.41
+   "avgRating": 4.41,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3876,7 +3998,9 @@
    "id": "jim-butcher-death-masks",
    "color": "#0d1213",
    "description": "Harry Dresden, Chicago's only practicing professional wizard, should be happy that business is pretty good for a change. But now he's getting more than he bargained duel with the Red Court of Vampires' champion, who must kill Harry to end the war between vampires and wizards...Professional hit men using Harry for target practice...The missing Shroud of Turin...A handless and headless corpse the Chicago police need identified...Not to mention the return of Harry's ex-girlfriend Susan, who's still struggling with her semi-vampiric nature. And who seems to have a new man in her life. Some days, it just doesn't pay to get out of bed. No matter how much you're charging.",
-   "avgRating": 4.29
+   "avgRating": 4.29,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "id": "jim-butcher-der-protektor-von-calderon",
@@ -3941,7 +4065,9 @@
    "description": "The aging First Lord of Alera has fallen in battle. Yet his people must continue to resist an invading inhuman army. Desperate Alerans even pledge fealty to the Vord Queen to survive, turning the incredible power of Aleran furies back on their own people. And despite all efforts, the Alerans are being ground into dust and pushed to the farthest reaches of their own realm. However, Tavi has returned with vital insights from the Canim Blood Lands. He knows how to counter the Vord and, more importantly, believes human ingenuity can equal fury-born powers. Now events are rushing towards a last stand, where Tavi and the last Aleran legions must formulate a dangerous new strategy, together. For a civilisation is on the brink of extinction.",
    "id": "jim-butcher-first-lord-s-fury",
    "color": "#612a1c",
-   "avgRating": 4.39
+   "avgRating": 4.39,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3964,7 +4090,9 @@
    ],
    "id": "jim-butcher-fool-moon",
    "color": "#503030",
-   "avgRating": 3.99
+   "avgRating": 3.99,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -3984,7 +4112,9 @@
    "description": "A compulsively fast-paced fantasy adventure, set in Alera, a 'great world in which any reader can get lost' (SF Site) For a thousand years, the people of Alera have united against the aggressive races that inhabit the world, using their unique bond with the furies - elementals of earth, air, fire, water and metal. But now, Gaius Sextus, First Lord of Alera, grows old and lacks an heir. Ambitious Lords manoeuvre to place their Houses in positions of power, and a war of succession looms on the horizon. Far from city politics in the Calderon Valley, young Tavi struggles with his lack of furycrafting. At fifteen, he has no wind fury to help him fly, no fire fury to light his lamps. Yet as the Alerans' most savage enemy - the Marat - return to the Valley, his world will change. Caught in a storm of deadly wind furies, Tavi saves the life of a runaway slave. But Amara is actually a spy, …",
    "id": "jim-butcher-furies-of-calderon",
    "color": "#6f4731",
-   "avgRating": 4.13
+   "avgRating": 4.13,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4003,7 +4133,9 @@
    "id": "jim-butcher-ghost-story",
    "color": "#d6c8c4",
    "description": "When we last left the mighty wizard detective Harry Dresden, he wasn't doing well. In fact, he had been murdered by an unknown assassin.But being dead doesn't stop him when his friends are in danger. Except now he has no body, and no magic to help him. And there are also several dark spirits roaming the Chicago shadows who owe Harry some payback of their own.To save his friends—and his own soul—Harry will have to pull off the ultimate trick without any magic...",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "id": "jim-butcher-grabesruh-die-dunklen-faelle-des-harry-dresden-3",
@@ -4037,7 +4169,9 @@
    "id": "jim-butcher-grave-peril",
    "color": "#352f21",
    "description": "This an alternate cover for 9780451458445Harry Dresden - WizardLost Items Found. Paranormal Investigations. Consulting. Advice. Reasonable Rates. No Love Potions, Endless Purses, or Other Entertainment.Harry Dresden has faced some pretty terrifying foes during his career. Giant scorpions. Oversexed vampires. Psychotic werewolves. It comes with the territory when you''''''''''''''''re the only professional wizard in the Chicago-area phone book.But in all Harry''''''''''''''''s years of supernatural sleuthing, he''''''''''''''''s never faced anything like this: The spirit world has gone postal. All over Chicago, ghosts are causing trouble - and not just of the door-slamming, boo-shouting variety. These ghosts are tormented, violent, and deadly. Someone - or something - is purposely stirring them up to wreak unearthly havoc. But why? And why do so many of the victims have ties to Harry? If …",
-   "avgRating": 4.14
+   "avgRating": 4.14,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4057,7 +4191,9 @@
    "description": "After bitter fighting, Tavi of Calderon has eventually forged an alliance with Alera's oldest foes, the savage Canim, and he must escort them on their long sea-voyage home. This will strain their fragile accord - but the worst is yet to come. The inhuman Vord have spent the last three years laying waste to the Canim homeland, making it a desolate place indeed. Then the Alerans become stranded there, cut off from their ships. The Canim alliance will be tested as they enter the killing fields together, depending on each other's strengths if they both are to survive. For a thousand years, Alera and her furies have withstood every enemy, and survived every foe. The thousand years are over.",
    "id": "jim-butcher-princeps-fury",
    "color": "#323737",
-   "avgRating": 4.37
+   "avgRating": 4.37,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4077,7 +4213,9 @@
    "description": "Meet Harry Dresden, Chicago's first (and only) Wizard P.I. Turns out the 'everyday' world is full of strange and magical things - and most of them don't play well with humans. That's where Harry comes in. Harry has no friends on the White Council of Wizards, who find him brash and undisciplined (and they may have a point). However, now vampire wars have thinned out the wizards a little, they need him. So before he can blink, he's assigned to investigate rumours of black magic. Harry's other problem is an old friend's daughter - all grown-up and in trouble already. Her boyfriend insists he's innocent of something resembling a crime straight out of a horror film. This first impression turns out to be . . . well, pretty accurate, as Harry discovers malevolent entities feeding on fear. All in a day's work for a wizard, his dog, and a talking skull named Bob. Magic - it can get a guy killed.",
    "id": "jim-butcher-proven-guilty",
    "color": "#2f462f",
-   "avgRating": 4.39
+   "avgRating": 4.39,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4095,7 +4233,9 @@
    "id": "jim-butcher-shadowed-souls",
    "color": "#161622",
    "description": "In this dark and gritty collection—featuring short stories from Jim     Butcher, Seanan McGuire, Kevin J. Anderson, and Rob Thurman—nothing is as   simple   as black and white, light and dark, good and evil..Unfortunately,  that’s  exactly   what makes it so easy to cross the line.In #1 New York Times  bestselling  author   Jim Butcher’s Cold Case, Molly Carpenter—Harry Dresden’s  apprentice-turned-Winter    Lady—must collect a tribute from a remote Fae colony  and discovers that even    if you’re a good girl, sometimes you have to be bad...New  York Times bestselling    author Seanan McGuire’s Sleepover finds half-succubus  Elsie Harrington kidnapped    by a group of desperate teenage boys. Not for  anything “weird.” They just  need   her to rescue a little girl from the boogeyman.  No biggie.In New York  Times   bestselling Kevin J. Anderson’s Eye of Newt,  Zombie P.I. Dan Shamble’s  …",
-   "avgRating": 3.79
+   "avgRating": 3.79,
+   "finished": "2017-05-20",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4114,7 +4254,9 @@
    "id": "jim-butcher-skin-game",
    "color": "#301b13",
    "description": "Harry Dresden, Chicago's only professional wizard, is about to have a very bad day…Because as Winter Knight to the Queen of Air and Darkness, Harry never knows what the scheming Mab might want him to do. Usually, it’s something awful.He doesn’t know the half of it…Mab has just traded Harry’s skills to pay off one of her debts. And now he must help a group of supernatural villains—led by one of Harry’s most dreaded and despised enemies, Nicodemus Archleone—to break into the highest-security vault in town, so that they can then access the highest-security vault in the Nevernever. It's a smash and grab job to recover the literal Holy Grail from the vaults of the greatest treasure hoard in the supernatural world—which belongs to the one and only Hades, Lord of the freaking Underworld and generally unpleasant character. Worse, Dresden suspects that there is another game afoot that no one is …",
-   "avgRating": 4.56
+   "avgRating": 4.56,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4134,7 +4276,9 @@
    "description": "Meet Harry Dresden, Chicago's first (and only) Wizard P.I. Turns out the 'everyday' world is full of strange and magical things - and most of them don't play well with humans. That's where Harry comes in. Harry Dresden is feeling happy. No one's tried to kill him in nearly a year, and the worst problem he's had lately is removing stains his apprentice bungled into his carpeting. The future seems bright. Unfortunately, the past isn't looking nearly so optimistic. An old bargain placed Harry in debt to Mab, faerie monarch of the Winter Court and the Queen of Air and Darkness. Harry still owes her two favours, and it's time to pay up. It's a small favour he really can't refuse, but it will trap Harry between a nightmarish foe and a deadly ally, stretching his skills and loyalties to their limits. It figures. Everything was going too well to last. Magic - it can get a guy killed.",
    "id": "jim-butcher-small-favor",
    "color": "#543619",
-   "avgRating": 4.43
+   "avgRating": 4.43,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -4176,7 +4320,9 @@
    "id": "jim-butcher-summer-knight",
    "color": "#3e4424",
    "description": "For the 1st printing edition of this ISBN, see here.HARRY DRESDEN -- WIZARDLost items found. Paranormal Investigations. Consulting. Advice. Reasonable Rates.No Love Potions, Endless Purses, or Other EntertainmentEver since his girlfriend left town to deal with her newly acquired taste for blood, Harry Dresden has been down and out in Chicago. He can't pay his rent. He's alienating his friends. He can't even recall the last time he took a shower.The only professional wizard in the phone book has become a desperate man.And just when it seems things can't get any worse, in saunters the Winter Queen of Faerie. She has an offer Harry can't refuse if he wants to free himself of the supernatural hold his faerie godmother has over him--and hopefully end his run of bad luck. All he has to do is find out who murdered the Summer Queen's right-hand man, the Summer Knight, and clear the Winter …",
-   "avgRating": 4.27
+   "avgRating": 4.27,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4196,7 +4342,9 @@
    "description": "Meet Harry Dresden, Chicago's first (and only) Wizard P.I. Turns out the 'everyday' world is full of strange and magical things - and most of them don't play well with humans. That's where Harry comes in. Harry has always tried to keep his nose clean where the White Council of Wizards is concerned, but past misdeeds haven't gone down well. Which places him in an awkward position. Morgan, formerly his chief persecutor on the Council, has been wrongly accused of treason. Facing the ultimate punishment, Morgan needs someone with a knack for backing the underdog, however much that someone isn't interested. Soon, Harry is working to clear the less-than-agreeable Morgan's name, hiding from the Council and bounty hunters alike and seeking the true turncoat. A single mistake may mean that heads - quite literally - could roll. And one of them might be his. Magic - it can get a guy killed.",
    "id": "jim-butcher-turn-coat",
    "color": "#4a3a2b",
-   "avgRating": 4.44
+   "avgRating": 4.44,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4214,7 +4362,9 @@
    "id": "jim-butcher-welcome-to-the-jungle",
    "color": "#0f1a11",
    "description": "When the supernatural world spins out of control, when the police can’t handle what goes bump in the night, when monsters come screaming out of nightmares and into the mean streets, there’s just one man to call: Harry Dresden, the only professional wizard in the Chicago phone book. A police consultant and private investigator, Dresden has to walk the dangerous line between the world of night and the light of day.Now Harry Dresden is investigating a brutal mauling at the Lincoln Park Zoo that has left a security guard dead and many questions unanswered. As an investigator of the supernatural, he senses that there’s more to this case than a simple animal attack, and as Dresden searches for clues to figure out who is really behind the crime, he finds himself next on the victim list, and being hunted by creatures that won’t leave much more than a stain if they catch him.Written exclusively …",
-   "avgRating": 4.1
+   "avgRating": 4.1,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4234,7 +4384,9 @@
    "description": "Assigned to investigate a series of deaths of magic practitioners, all of whom lacked the ability to become full-fledged wizards, professional Chicago wizard Harry Dresden is shocked when the evidence points to his half-brother Thomas as the killer, until he uncovers a conspiracy within the White Council of Wizards that threatens both him and his family. 100,000 first printing.",
    "id": "jim-butcher-white-night",
    "color": "#9ca3aa",
-   "avgRating": 4.38
+   "avgRating": 4.38,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4318,7 +4470,9 @@
    "description": "Chance and the reader's decisions will determine whether Robinton, a journeyman harper on Pern will succeed in his first assignment at Benden Hold",
    "id": "jody-lynn-nye-dragonharper-a-crossroads-adventure-in-the-wor",
    "color": "#130f1a",
-   "avgRating": 4.48
+   "avgRating": 4.48,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "id": "joe-abercrombie-heldenklingen",
@@ -4703,7 +4857,9 @@
    "description": "'A work of genius' Independent 'Marvellously funny . . . What better entertainment is there than a serious book which makes you laugh?' Spectator 'If you care about something you have to protect it. If you're lucky enough to find a way of life you love, you have to find the courage to live it.' Summer, 1953. In the small town of Gravesend, New Hampshire, eleven-year-old John Wheelwright and his best friend Owen Meany are playing in a Little League baseball game. When Owen hits a foul ball which kills John's mother, their lives are changed in an instant. It is dismissed as a tragic accident but Owen disagrees. He believes that he is God's instrument, put on Earth for a higher purpose. And as the boys come into adulthood to the background of the Vietnam War, a series of remarkable events show that perhaps Owen's divine plan was not imagined after all. Discover the funny yet poignant …",
    "id": "john-irving-a-prayer-for-owen-meany",
    "color": "#a79991",
-   "avgRating": 4.24
+   "avgRating": 4.24,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4740,7 +4896,9 @@
    "id": "john-irving-the-world-according-to-garp",
    "color": "#f7d17c",
    "description": "This is the life and times of T. S. Garp, the bastard son of Jenny Fields—a feminist leader ahead of her times. This is the life and death of a famous mother and her almost-famous son; theirs is a world of sexual extremes—even of sexual assassinations. It is a novel rich with lunacy and sorrow; yet the dark, violent events of the story do not undermine a comedy both ribald and robust. In more than thirty languages, in more than forty countries—with more than ten million copies in print—this novel provides almost cheerful, even hilarious evidence of its famous last line: In the world according to Garp, we are all terminal cases.",
-   "avgRating": 4.1
+   "avgRating": 4.1,
+   "finished": "2016-10-30",
+   "dateEstimated": true
   },
   {
    "id": "john-maddox-roberts-senatus-populus-que-romanus-spqr-1",
@@ -4773,7 +4931,9 @@
    "id": "john-scalzi-die-letzte-einheit",
    "color": "#d3d5da",
    "description": "Das All ist besiedelt, und die Menschheit hat in den angrenzenden Sternensystemen Kolonien errichtet. Dort draußen, weit von der Erde entfernt, herrscht Krieg. Eine neue Art von Krieg – denn die Soldaten sind Klone mit implantiertem Bewusstsein. Neben diesen Klonkriegern gibt es jedoch auch noch eine Einheit von ungeklonten, dem Tod geweihten Menschen, die für besondere Aufgaben eingesetzt werden. Dies ist ihre Geschichte …",
-   "avgRating": 4.08
+   "avgRating": 4.08,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4789,7 +4949,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1481388834i/10870957.jpg",
    "color": "#c42229",
    "description": "Nur John Perry kann die drohende Vernichtung der Menschheit verhindernJohn Perry ist als altgedienter Veteran der Klon-Armee im Ruhestand, doch das Abenteuer fehlt ihm. Er erklärt sich bereit, die Leitung einer neugegründeten Kolonie zu übernehmen, nichts ahnend, dass die Siedler nur Schachfiguren in einem Ränkespiel zwischen Menschen und Aliens sind. Nach und nach kommt Perry hinter das Intrigenspiel – und versucht, mit allen Mitteln zu verhindern, dass seine Kolonie die letzte in der Galaxis wird.",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4823,7 +4985,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1470305470i/31348123.jpg",
    "color": "#0f161e",
    "description": "Mit dem Rücken zur WandDie Menschen haben ferne Planeten und fremde Welten besiedelt – unter den misstrauischen Augen der Aliens und unter dem Schutz der Kolonialen Union. Wenn diese nun wie geplant aufgelöst wird, wären die menschlichen Kolonien den feindlich gesinnten Aliens hilflos ausgeliefert. Ausgerechnet in dieser prekären Lage taucht ein neuer Feind auf, der Menschen und Aliens gegeneinander ausspielt. Für Lieutenant Harry Wilson beginnt ein Wettlauf gegen die Zeit, denn sollte er nicht herausfinden, wer hinter dem intergalaktischen Intrigenspiel steckt, sind Menschen und Aliens gleichermaßen dem Untergang geweiht ...",
-   "avgRating": 3.99
+   "avgRating": 3.99,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4862,7 +5026,9 @@
    "id": "john-scalzi-krieg-der-klone",
    "color": "#010102",
    "description": "In ferner Zukunft wird der interstellare Krieg gegen Alien-Invasionen mit scheinbar bizarren Mitteln geführt: Für die Verteidigung der Kolonien weit draußen im All werden nur alte Menschen rekrutiert. So wie John Perry, der mit 75 noch einmal einen neuen Anfang machen will. Doch bald erfährt er das wohlgehütete Geheimnis: Das Bewusstsein der Rekruten wird in jüngere Klone ihrer selbst übertragen, die als unerschöpfliches Kanonenfutter in den Kampf geschickt werden.",
-   "avgRating": 4.23
+   "avgRating": 4.23,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4882,7 +5048,9 @@
    "description": "The opening episode of The Human Division, John Scalzi's new thirteen-episode novel in the world of his bestselling Old Man's War. Beginning on January 15, 2013, a new episode of The Human Division will appear in e-book form every Tuesday. Colonial Union Ambassador Ode Abumwe and her team are used to life on the lower end of the diplomatic ladder. But when a high-profile diplomat goes missing, Abumwe and her team are last minute replacements on a mission critical to the Colonial Union's future. As the team works to pull off their task, CDF Lieutenant Harry Wilson discovers there's more to the story of the missing diplomats than anyone expected...a secret that could spell war for humanity. At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
    "id": "john-scalzi-the-b-team",
    "color": "#546063",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -4988,7 +5156,9 @@
    "id": "jonathan-stroud-das-flammende-phantom",
    "color": "#331a0e",
    "description": "Im vierten Abenteuer um die Geisterjägeragentur Lockwood & Co. bekommen Anthony Lockwood und George es mit einem besonders schrecklichen Verbrechen zu tun. Die Spur hinter dessen dunklem Geheimnis führt sie mitten ins Herz der Londoner Gesellschaft. Um diesen Fall zu klären, müssen sie alle Kräfte mobilisieren und so bitten sie die in Geisterdingen hochbegabte Lucy, als Beraterin in die Agentur zurückzukehren. Doch die Freunde ahnen nicht, wie sehr diese Nachforschungen sie selbst in ihren beruflichen und persönlichen Grundfesten erschüttern werden und dass sie damit Kräfte auf den Plan rufen, die selbst sie nicht mehr kontrollieren können ...",
-   "avgRating": 4.52
+   "avgRating": 4.52,
+   "finished": "2017-01-27",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -5011,7 +5181,9 @@
    ],
    "id": "jonathan-stroud-die-raunende-maske",
    "color": "#4e6a64",
-   "avgRating": 4.37
+   "avgRating": 4.37,
+   "finished": "2019-11-18",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -5174,7 +5346,9 @@
    "description": "#1 New York Times Bestseller Oprah's Book Club Selection The “extraordinary . . . monumental masterpiece” (Booklist) that changed the course of Ken Follett’s already phenomenal career—and begins where its prequel, The Evening and the Morning, ended. “Follett risks all and comes out a clear winner,” extolled Publishers Weekly on the release of The Pillars of the Earth. A departure for the bestselling thriller writer, the historical epic stunned readers and critics alike with its ambitious scope and gripping humanity. Today, it stands as a testament to Follett’s unassailable command of the written word and to his universal appeal. The Pillars of the Earth tells the story of Philip, prior of Kingsbridge, a devout and resourceful monk driven to build the greatest Gothic cathedral the world has known . . . of Tom, the mason who becomes his architect—a man divided in his soul . . . of the …",
    "id": "ken-follett-die-saeulen-der-erde",
    "color": "#aec4ce",
-   "avgRating": 4.33
+   "avgRating": 4.33,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -5284,7 +5458,9 @@
    "description": "2 100-year old Atticus O'Sullivan last of the Druids discovers that he is in high demand after killing an ancient Celtic god. Gods from many other pantheons want him to knock off their rivals and everyone -- even his lawyer -- wants him to teach Thor the Norse thunder god a fatal lesson.",
    "id": "kevin-hearne-hexed",
    "color": "#585c32",
-   "avgRating": 4.22
+   "avgRating": 4.22,
+   "finished": "2023-09-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -5304,7 +5480,9 @@
    "description": "The first novel in the New York Times bestselling Iron Druid Chronicles—the hilarious, action-packed tales of a two-thousand-year-old Druid pursued by ancient gods in the modern world “A page-turning and often laugh-out-loud-funny caper through a mix of the modern and the mythic.”—Ari Marmell, author of The Warlord’s Legacy Atticus O’Sullivan is the last of the ancient druids. He has been on the run for more than two thousand years and he’s tired of it. The Irish gods who want to kill him are after an enchanted sword he stole in a first-century battle, and when they find him managing an occult bookshop in Tempe, Arizona, Atticus doesn’t want to uproot his life again. He just wants everything to end one way or another, but preferably the way in which he can continue to enjoy fish and chips. He does have some small hope of survival: The Morrigan, the Irish Chooser of the Slain, is on his …",
    "id": "kevin-hearne-hounded",
    "color": "#be441a",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2023-09-02",
+   "dateEstimated": true
   },
   {
    "id": "kevin-hearne-papier-und-blut",
@@ -5387,7 +5565,9 @@
    "description": "Druid Atticus O’Sullivan hasn’t stayed alive for more than two millennia without a fair bit of Celtic cunning. So when vengeful thunder gods come Norse by Southwest looking for payback, Atticus, with a little help from the Navajo trickster god Coyote, lets them think that they’ve chopped up his body in the Arizona desert. But the mischievous Coyote is not above a little sleight of paw, and Atticus soon finds that he’s been duped into battling bloodthirsty desert shapeshifters called skinwalkers. Just when the Druid thinks he’s got a handle on all the duplicity, betrayal comes from an unlikely source. If Atticus survives this time, he vows he won’t be fooled again. Famous last words. Don’t miss any of Kevin Hearne’s phenomenal Iron Druid Chronicles novels: HOUNDED | HEXED | HAMMERED | TRICKED | TRAPPED | HUNTED | SHATTERED | STAKED",
    "id": "kevin-hearne-tricked",
    "color": "#b86d13",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2023-09-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -5421,7 +5601,9 @@
    "cover": "https://covers.openlibrary.org/b/isbn/9783821808888-L.jpg?default=false",
    "id": "klaus-modick-von-lust-und-last-literarischen-schreibens-ein-",
    "color": "#fefefe",
-   "description": "Libro usado en buenas condiciones, por su antiguedad podria contener señales normales de uso"
+   "description": "Libro usado en buenas condiciones, por su antiguedad podria contener señales normales de uso",
+   "finished": "2016-02-14",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -5551,7 +5733,9 @@
    "id": "larry-correia-monster-hunter-nemesis",
    "color": "#27221d",
    "description": "#5 in multiple New York Times bestseller Larry Correia''''''''''''''''s Monster Hunter series. Agent Franks of the U.S. Monster Control Bureau is a man of many parts—parts from other people, that is. Franks is nearly seven feet tall and all muscle. He''''''''''''''''s nearly indestructible. Plus he’s animated by a powerful alchemical substance and inhabited by a super-intelligent spirit more ancient than humanity itself.Good thing he’s on our side. More or less.Sworn to serve and protect the United States of America from all monsters by one of the country’s founding fathers, Franks has only one condition to the agreement: no matter what the government learns of him, no matter what is discovered concerning his odd physiology or the alchemy behind the elixir that made him, the government is never, ever allowed to try and make more like him. Such is absolutely forbidden and should the …",
-   "avgRating": 4.38
+   "avgRating": 4.38,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -5665,7 +5849,9 @@
    "id": "lee-child-killing-floor",
    "color": "#fbfbfa",
    "description": "Jack Reacher jumps off a bus and walks fourteen miles down a country road into Margrave, Georgia. An arbitrary decision he''''''''''''''''s about to regret.Reacher is the only stranger in town on the day they have had their first homicide in thirty years. The cops arrest Reacher and the police chief turns eyewitness to place him at the scene. As nasty secrets leak out, and the body count mounts, one thing is for sure.They picked the wrong guy to take the fall.Although the Jack Reacher novels can be read in any order, Killing Floor is the first book in the internationally popular series. It presents Reacher for the first time, as the tough ex-military cop of no fixed abode: a righter of wrongs, the perfect action hero.",
-   "avgRating": 4.07
+   "avgRating": 4.07,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "id": "leigh-bardugo-das-lied-der-kraehen",
@@ -5731,7 +5917,9 @@
    "id": "leonard-balsera-your-story",
    "color": "#182a36",
    "description": "Tell Us Your StoryBeneath the normal surface of the world are things and people which most of us don't want to know about, and will do our best to forget about if we ever come near them. People won't see what they don't want to see.But that's most of us. And you-you're not most of us.What's Your Story?Whether you're a champion of God, changeling, vampire, werewolf, wizard, or plain vanilla mortal human being, this volume of The Dresden Files RPG gives you all the rules you need to build characters and tell your own stories in the Dresdenverse. Inside, you'll uncover the secrets of spellcasting, the extents of mortal and supernatural power, and the hidden occult reality of the unfamiliar city you call home.Together with Volume Our World, The Dresden Files Your Story gives you everything you need to make your own adventures in the thrilling and dangerous world of New York Times …",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2019-10-22",
+   "dateEstimated": true
   },
   {
    "id": "lew-tolstoi-anna-karenina",
@@ -6030,7 +6218,9 @@
    "description": "Winner of the Whitbread Book of the Year 'Outstanding...a stunningly good read' Observer 'Mark Haddon's portrayal of an emotionally dissociated mind is a superb achievement... Wise and bleakly funny' Ian McEwan The Curious Incident of the Dog in the Night-Time is a murder mystery novel like no other. The detective, and narrator, is Christopher Boone. Christopher is fifteen and has Asperger's Syndrome. He knows a very great deal about maths and very little about human beings. He loves lists, patterns and the truth. He hates the colours yellow and brown and being touched. He has never gone further than the end of the road on his own, but when he finds a neighbour's dog murdered he sets out on a terrifying journey which will turn his whole world upside down.",
    "id": "mark-haddon-the-curious-incident-of-the-dog-in-the-night-tim",
    "color": "#1f5060",
-   "avgRating": 3.89
+   "avgRating": 3.89,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6068,7 +6258,9 @@
    "description": "Die Albae Sinthoras und Caphalor sehen sich beinahe am Ziel ihrer dunklen Pläne: Das Geborgene Land, die Heimat der Zwerge, wird von der Armee aus Trollen, Barbaren und Albae erobert. Die Länder der verhassten Elben sind zum Greifen nahe. Aber bald schon schwindet der Halt unter den Verbündeten, und die Gier siegt über den Gehorsam. Dazu droht Sinthoras und Caphalor neues Unheil. Denn es erscheint ein unerwarteter, bezwungen geglaubter Feind vor dem Reich der Albae – während die besten Krieger im Geborgenen Land kämpfen und die Heimat der Albae dem Gegner nahezu schutzlos ausgeliefert ist ... Lang erwartet – Band 2 um die finsteren Feinde der Zwerge!",
    "id": "markus-heitz-vernichtender-hass",
    "color": "#c4c5c3",
-   "avgRating": 4.04
+   "avgRating": 4.04,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6415,7 +6607,9 @@
    "id": "michael-j-sullivan-the-crown-tower",
    "color": "#776a4a",
    "description": "TWO MEN WHO HATE EACH OTHER. ONE IMPOSSIBLE MISSION. A LEGEND IN THE MAKING.A warrior with nothing to fight for is paired with a thieving assassin with nothing to lose. Together they must steal a treasure that no one can reach. The Crown Tower is the impregnable remains of the grandest fortress ever built and home to the realm’s most valuable possessions. But it isn’t gold or jewels the old wizard is after, and this prize can only be obtained by the combined talents of two remarkable men. Now if Arcadius can just keep Hadrian and Royce from killing each other, they just might succeed.The Riyria Revelations and The Riyria Chronicles are two separate, but related series, and you can start reading with either Theft of Swords (publication order) or The Crown Tower (chronological order).",
-   "avgRating": 4.33
+   "avgRating": 4.33,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6434,7 +6628,9 @@
    "id": "michael-j-sullivan-the-death-of-dulgath",
    "color": "#406d45",
    "description": "Three times they tried to kill her. Then a professional was hired. So was Riyria.When the last member of the oldest noble family in Avryn is targeted for assassination, Riyria is hired to foil the plot. Three years have passed since the war-weary mercenary Hadrian and the cynical ex-assassin Royce joined forces to start life as rogues-for-hire. Things have gone well enough until they're asked to help prevent a murder. Now they must venture into an ancient corner of the world to save a mysterious woman who knows more about Royce than is safe and cares less about herself than is sane.From the best-selling author of The Riyria Revelations comes the third installment of The Riyria Chronicles. Although part of a series, it's designed to thrill both new readers looking for fun, fast-paced fantasy and Riyria veterans wishing to reunite with old friends.",
-   "avgRating": 4.38
+   "avgRating": 4.38,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6454,7 +6650,9 @@
    "description": "Two thieves want answers. Riyria is born... For more than a year Royce Melborn has tried to forget Gwen DeLancy, the woman who saved him and his partner Hadrian Blackwater from certain death. Unable to get her out of his mind, Royce returns to Medford with Hadrian but the two receive a very different reception --- Gwen refuses to see them. The victim of abuse by a powerful noble, she suspects that Royce will ignore any danger in his desire for revenge. By turning the thieves away, Gwen hopes to once more protect them. What she doesn't realize is what the two are capable of --- but she's about to find out. Chronological Order The Crown Tower (Riyria Chronicles #1) The Rose and the Thorn (Riyria Chronicles #2) Theft of Swords (Riyria Revelations #1 & #2): contains The Crown Conspiracy & Avempartha Rise of Empire (Riyria Revelations #3 & #4): contains Nyphron Rising & The Emerald Storm …",
    "id": "michael-j-sullivan-the-rose-and-the-thorn",
    "color": "#53524c",
-   "avgRating": 4.4
+   "avgRating": 4.4,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -6628,7 +6826,9 @@
    "description": "Limited to 500 signed numbered illustrated copies.",
    "id": "naomi-novik-black-powder-war",
    "color": "#8a8b8d",
-   "avgRating": 3.9
+   "avgRating": 3.9,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6647,7 +6847,9 @@
    "id": "naomi-novik-blood-of-tyrants",
    "color": "#100e0e",
    "description": "Shipwrecked and cast ashore in Japan with no memory of Temeraire or his own experiences as an English aviator, Laurence finds himself tangled in deadly political intrigues that threaten not only his own life but England’s already precarious position in the Far East. Age-old enmities and suspicions have turned the entire region into a powder keg ready to erupt at the slightest spark—a spark that Laurence and Temeraire may unwittingly provide, leaving Britain faced with new enemies just when they most desperately need allies instead.For to the west, another, wider conflagration looms. Napoleon has turned on his former ally, the emperor Alexander of Russia, and is even now leading the largest army the world has ever seen to add that country to his list of conquests. It is there, outside the gates of Moscow, that a reunited Laurence and Temeraire—along with some unexpected allies and old …",
-   "avgRating": 3.99
+   "avgRating": 3.99,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6666,7 +6868,9 @@
    "id": "naomi-novik-crucible-of-gold",
    "color": "#c4b9ab",
    "description": "Naomi Novik’s beloved series returns, with Captain Will Laurence and his fighting dragon Temeraire once again taking to the air against the broadsides of Napoleon’s forces and the friendly—and sometimes not-so-friendly—fire of British soldiers and politicians who continue to suspect them of divided loyalties, if not outright treason.  For Laurence and Temeraire, put out to pasture in Australia, it seems their part in the war has come to an end just when they are needed most. But perhaps they are no longer alone in this opinion. Newly allied with the powerful African empire of the Tswana, the French have occupied Spain and brought revolution and bloodshed to Brazil, threatening Britain’s last desperate hope to defeat Napoleon. And now the government that sidelined them has decided they have the best chance at negotiating a peace with the angry Tswana, who have besieged the Portuguese …",
-   "avgRating": 3.97
+   "avgRating": 3.97,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6704,7 +6908,9 @@
    "id": "naomi-novik-empire-of-ivory",
    "color": "#2c5f99",
    "description": "Tragedy has struck His Majesty’s Aerial Corps, whose magnificent fleet of fighting dragons and their human captains valiantly defend England’s shores against the encroaching armies of Napoleon Bonaparte. An epidemic of unknown origin and no known cure is decimating the noble dragons’ ranks–forcing the hopelessly stricken into quarantine. Now only Temeraire and a pack of newly recruited dragons remain uninfected–and stand as the only means of an airborne defense against France’s ever bolder sorties.Bonaparte’s dragons are already harrowing Britain’s ships at sea. Only one recourse remains: Temeraire and his captain, Will Laurence, must take wing to Africa, whose shores may hold the cure to the mysterious and deadly contagion. On this mission there is no time to waste, and no telling what lies in store beyond the horizon or for those left behind to wait, hope, and hold the line.",
-   "avgRating": 3.98
+   "avgRating": 3.98,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6724,7 +6930,9 @@
    "description": "In the first novel of the New York Times bestselling Temeraire series, a rare bond is formed between a young man and a dragon, and together they must battle in the Napoleonic Wars. “A terrifically entertaining fantasy novel.”—Stephen King Aerial combat brings a thrilling new dimension to the Napoleonic Wars as valiant warriors rise to Britain’s defense by taking to the skies . . . not aboard aircraft but atop the mighty backs of fighting dragons. When HMS Reliant captures a French frigate and seizes its precious cargo, an unhatched dragon egg, fate sweeps Capt. Will Laurence from his seafaring life into an uncertain future–and an unexpected kinship with a most extraordinary creature. Thrust into the rarified world of the Aerial Corps as master of the dragon Temeraire, he will face a crash course in the daring tactics of airborne battle. For as France’s own dragon-borne forces rally to …",
    "id": "naomi-novik-his-majesty-s-dragon",
    "color": "#bdc4c9",
-   "avgRating": 4.06
+   "avgRating": 4.06,
+   "finished": "2016-10-30",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6744,7 +6952,9 @@
    "description": "In the second novel of the New York Times bestselling Temeraire series, the Napoleonic Wars take Captain Will Laurence and his dragon to China on a perilous mission. “Full of wonderful characters with real heart.”—Peter Jackson When Britain intercepted a French ship and its precious cargo—an unhatched dragon's egg—Captain Will Laurence of HMS Reliant unexpectedly became master and commander of the noble dragon he named Temeraire. As new recruits in Britain’s Aerial Corps, man and dragon soon proved their mettle in daring combat against Napoleon Bonaparte’s invading forces. Now China has discovered that its rare gift, intended for Napoleon, has fallen into British hands—and an angry Chinese delegation vows to reclaim the remarkable beast. A reluctant Laurence has no choice but to take Temeraire back to China—a long voyage fraught with peril, intrigue, and the untold terrors of the deep. …",
    "id": "naomi-novik-throne-of-jade",
    "color": "#d4c5bf",
-   "avgRating": 3.89
+   "avgRating": 3.89,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6763,7 +6973,9 @@
    "id": "naomi-novik-tongues-of-serpents",
    "color": "#eaeaeb",
    "description": "A dazzling blend of military history, high-flying fantasy, and edge-of-your-seat adventure, Naomi Novik’s Temeraire novels, set in an alternate Napoleonic era in which intelligent dragons have been harnessed as weapons of war, are more than just perennial bestsellers—they are a worldwide phenomenon. Now, in Tongues of Serpents, Naomi Novik is back, along with the dragon Temeraire and his rider and friend, Capt. Will Laurence.Convicted of treason despite their heroic defense against Napoleon’s invasion of England, Temeraire and Laurence—stripped of rank and standing—have been transported to the prison colony at New South Wales in distant Australia, where, it is hoped, they cannot further corrupt the British Aerial Corps with their dangerous notions of liberty for dragons. Temeraire and Laurence carry with them three dragon eggs intended to help establish a covert in the colony and …",
-   "avgRating": 3.75
+   "avgRating": 3.75,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6782,7 +6994,9 @@
    "id": "naomi-novik-victory-of-eagles",
    "color": "#f1ead8",
    "description": "Naomi Novik''''''''''''''''s triumphant debut, His Majesty''''''''''''''''s Dragon, introduced a dynamic new pair of heroes to the annals of fantasy fiction: the noble fighting dragon Temeraire and his master and commander, Capt. Will Laurence. Now in the latest novel, they soar to new heights of breathtaking action and brilliant imagination.It is a grim time for the dragon Temeraire. On the heels of his mission to Africa, seeking the cure for a deadly contagion, he has been removed from military service - and his captain, Will Laurence, has been condemned to death for treason. For Britain, conditions are grimmer still: Napoleon''''''''''''''''s resurgent forceshave breached the Channel and successfully invaded English soil. Napoleon''''''''''''''''s prime objective: the occupation of London.Separated by their own government and threatened at every turn by Napoleon''''''''''''''''s …",
-   "avgRating": 4.07
+   "avgRating": 4.07,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "id": "neal-shusterman-das-vermaechtnis-der-aeltesten",
@@ -6876,7 +7090,9 @@
    "id": "neal-shusterman-the-toll",
    "color": "#ebe6c5",
    "description": "It’s been three years since Rowan and Citra disappeared; since Scythe Goddard came into power; since the Thunderhead closed itself off to everyone but Grayson Tolliver.In this pulse-pounding conclusion to New York Times bestselling author Neal Shusterman’s Arc of a Scythe trilogy, constitutions are tested and old friends are brought back from the dead.",
-   "avgRating": 4.2
+   "avgRating": 4.2,
+   "finished": "2020-03-21",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -6921,7 +7137,9 @@
    "description": "AN ACCLAIMED, EMMY-NOMINATED TV SERIES ON AMAZON PRIME VIDEO WINNER OF THE HUGO, LOCUS AND BRAM STOKER AWARDS 'To give him his full title: Neil Gaiman, Architect of Worlds, Svengali of Plot, Shaman of Character, Exploder of Cliché, Master Craftsman of Style, Dreamer Laureate of the Republic of Letters' DAVID MITCHELL 'Original, engrossing, and endlessly inventive' GEORGE R.R. MARTIN 'Brilliant and unique' GUARDIAN --- 'This is about the soul of America, the idea that everyone came here from somewhere' NEIL GAIMAN --- After three years in prison, Shadow Moon is free to go home. But hours before his release, his beloved wife is killed in a freak accident. Numbly, he boards a plane where he meets an enigmatic stranger who seems to know Shadow and claims to be an ancient god - and king of America. Together they embark on a profoundly strange road trip across the USA, encountering a …",
    "id": "neil-gaiman-american-gods",
    "color": "#962b40",
-   "avgRating": 4.11
+   "avgRating": 4.11,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "id": "neil-gaiman-das-graveyard-buch",
@@ -7198,7 +7416,9 @@
    "id": "otfried-preussler-krabat-schulausgabe",
    "color": "#6681af",
    "description": "Krabat - das ist ein 14jähriger Waisenjunge, im Großraum Lausitz/Dresden, im 17.Jahrhundert, der ein Bettlerleben führt. Eines Tages sucht er sein Glück bei einem Müllermeister, der ihn zu sich lockt und als Geselle anstellt. Sofort stellt sich heraus, dass mehr hinter dem Meister stecken muss. Dunkle Magie, Intrigen, Täuschungen, Vertrauen, Freundschaft, Rache und ja, auch die Liebe zeichnen die folgende Geschichte aus. Dies alles bildet eine zauberhafte Erzählung, die märchenhaft und spannend beschrieben wird.",
-   "avgRating": 3.93
+   "avgRating": 3.93,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7350,7 +7570,9 @@
    "id": "patrick-rothfuss-die-furcht-des-weisen-2",
    "color": "#e7eecb",
    "description": "Drei Dinge gibt es, die jeder Weise fürchtet: den Sturm auf hoher See, eine mondlose Nacht und den Zorn eines sanftmütigen Mannes. Verfolgen Sie die Abenteuer von Kvothe, wie er zum größten Magier seiner Zeit wurde.Eine Intrige zwingt Kvothe die arkanische Universität zu verlassen. Seine Suche nach den sagenumwobenen Chandrian, die seine Eltern getötet haben, führt ihn an den Hof von Maer Alveron, und weiter zu den sturmumwogten Hügeln von Ademre. Schließlich gelangt er in das zwielichtige Reich der Fae, wo er der sagenumwobenen Felurian begegnet, der bisher noch kein Mann widerstehen konnte... Eine Geschichte voller Poesie und Musik, voller Leidenschaft, aber auch voller Intrigen, dunkler Geheimnisse und Magie.",
-   "avgRating": 4.53
+   "avgRating": 4.53,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7386,7 +7608,9 @@
    "id": "patrick-rothfuss-the-name-of-the-wind",
    "color": "#0b1818",
    "description": "Told in Kvothe's own voice, this is the tale of the magically gifted young man who grows to be the most notorious wizard his world has ever seen. The intimate narrative of his childhood in a troupe of traveling players, his years spent as a near-feral orphan in a crime-ridden city, his daringly brazen yet successful bid to enter a legendary school of magic, and his life as a fugitive after the murder of a king form a gripping coming-of-age story unrivaled in recent literature. A high-action story written with a poet's hand, The Name of the Wind is a masterpiece that will transport readers into the body and mind of a wizard.",
-   "avgRating": 4.52
+   "avgRating": 4.52,
+   "finished": "2016-10-30",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7406,7 +7630,9 @@
    "description": "Sequel to the extraordinary THE NAME OF THE WIND, THE WISE MAN'S FEAR is the second instalment of this superb fantasy trilogy from Patrick Rothfuss. This is the most exciting fantasy series since George R. R. Martin's A SONG OF ICE AND FIRE, and a must-read for all fans of HBO's GAME OF THRONES. Picking up the tale of Kvothe Kingkiller once again, we follow him into exile, into political intrigue, courtship, adventure, love and magic . . . and further along the path that has turned Kvothe, the mightiest magician of his age, a legend in his own time, into Kote, the unassuming pub landlord. Packed with as much magic, adventure and home-grown drama as THE NAME OF THE WIND, this is a sequel in every way the equal to its predecessor and a must-read for all fantasy fans. Readable, engaging and gripping THE WISE MAN'S FEAR is the biggest and the best new fantasy novel out there.",
    "id": "patrick-rothfuss-the-wise-man-s-fear",
    "color": "#2d2521",
-   "avgRating": 4.55
+   "avgRating": 4.55,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7425,7 +7651,9 @@
    "description": "An erotic masterpiece of twentieth century fiction - a tale of sensual obsession and bloodlust in eighteenth century Paris 'An astonishing tour de force both in concept and execution' Guardian In eighteenth-century France there lived a man who was one of the most gifted and abominable personages in an era that knew no lack of gifted and abominable personages. His name was Jean-Baptiste Grenouille, and if his name has been forgotten today. It is certainly not because Grenouille fell short of those more famous blackguards when it came to arrogance, misanthropy, immorality, or, more succinctly, wickedness, but because his gifts and his sole ambition were restricted to a domain that leaves no traces in history: to the fleeting realm of scent . . . 'A fantastic tale of murder and twisted eroticism controlled by a disgusted loathing of humanity . .. Clever, stylish, absorbing and well worth …",
    "id": "patrick-sueskind-perfume-the-story-of-a-murderer",
    "color": "#423f3d",
-   "avgRating": 4.03
+   "avgRating": 4.03,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7444,7 +7672,9 @@
    "description": "A special 25th anniversary edition of the extraordinary international bestseller, including a new Foreword by Paulo Coelho. Combining magic, mysticism, wisdom and wonder into an inspiring tale of self-discovery, The Alchemist has become a modern classic, selling millions of copies around the world and transforming the lives of countless readers across generations. Paulo Coelho's masterpiece tells the mystical story of Santiago, an Andalusian shepherd boy who yearns to travel in search of a worldly treasure. His quest will lead him to riches far different—and far more satisfying—than he ever imagined. Santiago's journey teaches us about the essential wisdom of listening to our hearts, of recognizing opportunity and learning to read the omens strewn along life's path, and, most importantly, to follow our dreams.",
    "id": "paulo-coelho-the-alchemist",
    "color": "#dc6825",
-   "avgRating": 3.9
+   "avgRating": 3.9,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "id": "paw-patrol-folgen-374-376-das-schwimmende-wufflantis",
@@ -7544,7 +7774,9 @@
    "id": "peter-v-brett-das-feuer-der-daemonen",
    "color": "#eae4df",
    "description": "Dämonen sind der Schrecken der Nacht. Doch immer wieder gibt es Menschen, die es wagen, sich diesen Kreaturen in den Weg zu stellen. Einer von ihnen ist der junge Kurier Arlen, der auf seinen Missionen lernt, dass es neben Mut auch neue Ideen braucht, um in dieser gefährlichen Welt zu überleben – und der schon bald als der »Tätowierte Mann« den Menschen neue Hoffnung im Kampf gegen die Dämonen gibt. Denn Arlen ist nicht allein. Manchmal an seiner Seite, manchmal aber auch an entlegenen Orten, stehen Menschen auf und fangen an, sich gegen die Bestien der Nacht zu wehren. Menschen, die füreinander und für mehr Gerechtigkeit eintreten, wie die junge Brianne, wie der Waisenjunge Dorn oder wie Selia, die Dorfsprecherin. Menschen mit einzigartigen Schicksalen …In »Das Feuer der Dämonen« sind erstmals alle vier Erzählungen des Bestsellerautors Peter V. Brett aus der Welt von »Das Lied der …",
-   "avgRating": 4.2
+   "avgRating": 4.2,
+   "finished": "2019-10-23",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -7590,7 +7822,9 @@
    "id": "peter-v-brett-das-lied-der-dunkelheit",
    "color": "#efe2cf",
    "description": "„Weit ist die Welt – und dunkel …“… und in der Dunkelheit lauert die Gefahr. Das muss der junge Arlen auf bittere Weise selbst erfahren. Schon seit Jahrhunderten haben Dämonen, die sich des Nachts aus den Schatten erheben, die Menschheit zurückgedrängt. Das einzige Mittel, mit dem die Menschen ihre Angriffe abwehren können, sind die magischen Runenzeichen. Als Arlens Mutter bei solch einem Dämonenangriff umkommt, flieht er aus seinem Heimatdorf. Er will nach Menschen suchen, die den Mut noch nicht aufgegeben und das Geheimnis um die alten Kriegsrunen noch nicht vergessen haben. „Das Lied der Dunkelheit“ ist ein eindringliches, fantastisches Epos voller Magie und Abenteuer. Es erzählt die Geschichte eines Jungen, der einen hohen Preis bezahlt, um ein Held zu werden. Und es erzählt die Geschichte des größten Kampfes der Menschheit – der Kampf gegen die Furcht und die Dämonen der Nacht.",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2015-06-15",
+   "dateEstimated": true
   },
   {
    "id": "peter-v-brett-der-prinz-der-wueste",
@@ -7691,7 +7925,9 @@
    "id": "peter-v-brett-the-desert-spear",
    "color": "#151615",
    "description": "The sun is setting on humanity. The night now belongs to voracious demons that prey upon a dwindling population forced to cower behind half-forgotten symbols of power. Legends tell of a Deliverer: a general who once bound all mankind into a single force that defeated the demons. But is the return of the Deliverer just another myth? Perhaps not. Out of the desert rides Ahmann Jardir, who has forged the desert tribes into a demon-killing army. He has proclaimed himself Shar''''''''''''''''Dama Ka, the Deliverer, and he carries ancient weapons--a spear and a crown--that give credence to his claim. But the Northerners claim their own Deliverer: the Warded Man, a dark, forbidding figure. Once, the Shar''''''''''''''''Dama Ka and the Warded Man were friends. Now they are fierce adversaries. Yet as old allegiances are tested and fresh alliances forged, all are unaware of the appearance of a …",
-   "avgRating": 4.21
+   "avgRating": 4.21,
+   "finished": "2018-09-13",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7895,7 +8131,9 @@
    "id": "rene-goscinny-der-kleine-nick-achtzehn-prima-geschichten",
    "color": "#b4ae93",
    "description": "Der kleine Nick - Achtzehn prima Geschichten vom Asterix Autor - bk1507; Diogenes Verlag; Goscinny & Sempe; pocket_book; 1981",
-   "avgRating": 4.59
+   "avgRating": 4.59,
+   "finished": "2016-10-30",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7915,7 +8153,9 @@
    "description": "Auf der Suche nach Verbündeten im Kampf gegen den zerstörerischen Thalak hat es den Krieger Havald, die Halbelfe Leandra und ihre Gefährten in den Wüstenstaat Bessarein verschlagen. In der sengenden Hitze des exotischen Landes müssen sie zunächst Havalds Geliebte Leandra aus den Fängen skrupelloser Sklavenhändler befreien – und geraten dabei mitten in die Wirren des Thronfolgestreits, der die Hauptstadt Gasalabad erschüttert. Eine entscheidende Rolle spielt dabei ein magisches Artefakt – das Auge von Gasalabad. Wird es den Gefährten gelingen, endlich den Weg ins Reich Askir zu finden?",
    "id": "richard-schwartz-das-auge-der-wueste",
    "color": "#935d30",
-   "avgRating": 4.36
+   "avgRating": 4.36,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7935,7 +8175,9 @@
    "description": "»Die Götterkriege« ist die grandiose Fortführung der High-Fantasy- Saga »Das Geheimnis von Askir«. Richard Schwartz' neuestes Buch »Das blutige Land« bringt den Askir-Fans ihren größten Helden zurück: Havald. Nachdem Leandra von Borons weißer Flamme verschont worden ist und es ihr gelang, die Krone von Illian zu erringen, steht für den wiedergekehrten Havald die nächste Herausforderung an. Seit Jahrhunderten hält die Ostmark in blutigen Kämpfen das Reich gegen die Stämme der Steppe. Doch nun sammeln sie sich unter dem schwarzen Banner des Nekromantenkaisers und drohen, das Alte Reich zu erschüttern. Mit einer Handvoll Getreuen will Havald das Unmögliche wagen: die Stämme zu einen und damit den Einfl uss des toten Gottes zu zerschlagen ...",
    "id": "richard-schwartz-das-blutige-land",
    "color": "#755141",
-   "avgRating": 4.48
+   "avgRating": 4.48,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7955,7 +8197,9 @@
    "description": "Der zweite Band der »Lytar-Chronik« von Bestsellerautor Richard Schwartz: Die Lytarianer haben Belior, den Kanzler von Thyrmantor und seine Helfer, die Priester des dunklen Gottes Darkoth in Alt Lytar zwar geschlagen. Aber sie wissen, dass der Kampf um die Macht und die Krone von Lytar deswegen noch lange nicht gewonnen ist. Um für den nächsten Angriff gerüstet zu sein, brauchen die Lytarianer sowohl Verbündete, als auch Zeit und vor allem die magische Kraft der Krone. Fieberhaft trifft das Dorf seine Vorbereitungen und auch die Freunde Tarlon, Garret, Elyra und Argor machen sich zum ersten Mal mit unterschiedlichen Aufgaben und getrennt voneinander auf den Weg, um das ihre dazu beizutragen. Und Stück für Stück erfährt dabei jeder von ihnen, welches Vergehens sich ihre Vorfahren vor Jahrhunderten wirklich schuldig gemacht haben und dass auch die Geschichte ihres Agressors Belior und die …",
    "id": "richard-schwartz-das-erbe-des-greifens",
    "color": "#766255",
-   "avgRating": 4.39
+   "avgRating": 4.39,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7974,7 +8218,9 @@
    "id": "richard-schwartz-das-erste-horn",
    "color": "#5b6f7d",
    "description": "Ein verschneiter Gasthof im hohen Norden: Havald, ein Krieger aus dem Reich Letasan, kehrt in dem abgeschiedenen Wirtshaus Zum Hammerkopf ein. Auch die undurchsichtige Magierin Leandra verschlägt es hierher. Die beiden ahnen nicht, dass sich unter dem Gasthof uralte Kraftlinien kreuzen. Als der eisige Winter das Gebäude vollständig von der Außenwelt abschneidet, bricht Entsetzen aus: Ein blutiger Mord deutet darauf hin, dass im Verborgenen eine Bestie lauert. Doch wem können Havald und Leandra trauen? Die Spuren führen in das sagenhafte, untergegangene Reich Askir...",
-   "avgRating": 4.14
+   "avgRating": 4.14,
+   "finished": "2017-05-20",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -7993,7 +8239,9 @@
    "id": "richard-schwartz-der-herr-der-puppen",
    "color": "#532613",
    "description": "Der Krieger Havald, die Halbelfe Leandra und ihre Gefährten sind auf der Suche nach einem Weg, um aus der exotischen Stadt Gasalabad nach Askir zu gelangen. Denn dort hoffen sie auf Unterstützung gegen den Tyrannen Thalak, der ihre Heimatlande mit Zerstörung bedroht. Doch Thalaks Macht reicht bis nach Gasalabad. Der finstere Herrscher setzt alles daran, durch Intrigen und Attentate die Gefährten in Gasalabad festzuhalten. Bald wissen sie nicht mehr, wer Freund und wer Feind ist, und geraten von einer tödlichen Gefahr in die nächste.",
-   "avgRating": 4.38
+   "avgRating": 4.38,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8013,7 +8261,9 @@
    "description": "Der gerissene Dieb Wiesel gehört zu den beliebtesten Figuren aus Richard Schwartz' Askir-Saga. Nun erscheint mit \"Der Inquisitor von Askir\" seine Geschichte als eigener Roman: Auf Wunsch von Desina nimmt Wiesel ein äußerst riskantes Amt an - das des Inquisitors von Askir. Die junge Kaiserin weiß, dass sie ihren Ziehbruder damit in Lebensgefahr bringt. Doch sie braucht einen Vertrauten in dieser mächtigen Position, auch wenn Wiesel das ganze Kaiserreich dabei aufs Spiel setzen wird ...",
    "id": "richard-schwartz-der-inquisitor-von-askir",
    "color": "#566477",
-   "avgRating": 4.49
+   "avgRating": 4.49,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8032,7 +8282,9 @@
    "id": "richard-schwartz-der-kronrat",
    "color": "#1c0c09",
    "description": "Met zijn veelgeprezen romans over het geheimzinnige rijk Askir, die de lezer meesleuren in een spannend rollenspelavontuur, wist Richard Schwartz in Europa tienduizenden fantasy-fans aan zich te binden. De avonturen van de halfelfin Leandra en haar reisgenoot Havald, die via een magische poort het legendarische Askir proberen te bereiken, zijn in het buitenland al jarenlang ongekend populair.Het reisgezelschap van de moedige krijger Havald heeft eindelijk zijn bestemming de havenstad Askir. Maandenlang heeft de groep eindeloze woestijnen en onstuimige zeeën moeten trotseren om aan te komen in de stad. Menig vijand is verslagen om Askir te vinden, maar de strijd is nog lang niet ten einde.Door een eeuwenoude profetie leert Havald dat hij degene zal zijn die het startsein zal geven voor de oorlog van de goden, maar ook dat hij het gevecht met zijn allerlaatste tegenstander verliezen …",
-   "avgRating": 4.45
+   "avgRating": 4.45,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8052,7 +8304,9 @@
    "description": "Sein Debüt »Das Erste Horn« eroberte die Herzen der Fantasyfans im Sturm. Seine Romane um »Das Geheimnis von Askir« wurden von Lesern und Presse gefeiert. Seine neue Saga »Die Götterkriege« machte Richard Schwartz zu einem der erfolgreichsten deutschsprachigen Fantasy-Autoren. Mit dem sechsten und abschließenden Band der »Götterkriege« steht nun der Höhepunkt der Serie bevor - Havald, der Engel des Todes, und der Nekromantenkaiser stehen sich in der letzten Schlacht gegenüber. Wird sich die Prophezeiung erfüllen?",
    "id": "richard-schwartz-der-wanderer",
    "color": "#678175",
-   "avgRating": 4.49
+   "avgRating": 4.49,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8072,7 +8326,9 @@
    "description": "Endlich liegt die Saga um \"Die Eule von Askir\" in der ursprünglichen Fassung vor, wie der Autor sie erdacht hatte. In der umfassenden und ungekürzten Form können alle Richard-Schwartz-Fans das Abenteuer ganz neu erleben: Am Hafen der altehrwürdigen Stadt Askir wird ein bestialisch zugerichteter Toter gefunden. Es ist der Botschaftsdiener Jenks, der in diesem zwielichtigen Viertel eigentlich nichts zu suchen hatte. Stabsleutnant Santer wird mit den Ermittlungen betraut, unterstützt durch die faszinierende Magierin Desina. Diese hat die Gabe, die Vergangenheit vor ihren Augen neu erstehen zu lassen. Doch was Desina in der Nacht des Mordes erblickt, bedeutet für ganz Askir eine unberechenbare Bedrohung. Denn der Feind beherrscht schwarze Magie, gegen die alle Mittel Desinas machtlos sind.",
    "id": "richard-schwartz-die-eule-von-askir",
    "color": "#3f797e",
-   "avgRating": 4.43
+   "avgRating": 4.43,
+   "finished": "2017-05-20",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8091,7 +8347,9 @@
    "id": "richard-schwartz-die-eule-von-askir-2",
    "color": "#151b20",
    "description": "Am Hafen der altehrwürdigen Stadt Askir wird ein bestialisch zugerichteter Toter gefunden. Es ist der Botschaftsdiener Jenks, der in diesem zwielichtigen Viertel eigentlich nichts zu suchen hatte. Stabsleutnant Santer wird mit den Ermittlungen betraut, unterstützt durch die faszinierende Magierin Desina. Diese hat die Gabe, die Vergangenheit vor ihren Augen neu erstehen zu lassen. Doch was Desina in der Nacht des Mordes erblickt, bedeutet für ganz Askir eine unberechenbare Bedrohung. Denn der Feind beherrscht schwarze Magie, gegen die alle Mittel Desinas machtlos sind.",
-   "avgRating": 4.43
+   "avgRating": 4.43,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8110,7 +8368,9 @@
    "id": "richard-schwartz-die-festung-der-titanen",
    "color": "#07160c",
    "description": "Endlich setzt Richard Schwartz seine hochgelobte Saga »Die Götterkriege« fort – diesmal sieht sich Havald, der Engel des Todes, seiner dunkelsten Bedrohung gegenüber: Der Feind hat einen raffinierten Plan entworfen, um den vernichtenden Angriff Thalaks auf die sieben Reiche vorzubereiten. An der Festung der Titanen soll ein Wettkampf entscheiden, wer die Krone der Vergessenen gewinnt und damit die Barbaren der Ostmark anführt. Bis dahin herrscht Waffenstillstand, doch während der Nekromantenkaiser nach einem alten Artefakt gräbt und Havalds Verbündete sich gefährlichen Intrigen aussetzen müssen, steht die wahre Bedrohung noch bevor. Denn Havald ahnt nicht, welch schreckliches Verhängnis der letzte Gegner des Wettkampfes für ihn bereithält – und dass ein tiefes Dunkel in seiner eigenen Seele auf den Moment wartet, um auszubrechen …",
-   "avgRating": 4.41
+   "avgRating": 4.41,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8129,7 +8389,9 @@
    "id": "richard-schwartz-die-feuerinseln",
    "color": "#120504",
    "description": "Der Halbelfe Leandra steht eine gefährliche Mission bevor, die keinen weiteren Aufschub duldet. Zusammen mit dem Krieger Havald und ihren Gefährten ist sie auf dem Weg nach Askir, während der Nekromantenkaiser in seinem Versteck auf den Feuerinseln eine grausame Invasion vorbereitet. Es gelingt ihm, Leandra in seine Gewalt zu bringen, und Havald wird als Schiffbrüchiger an die Küste der Feuerinseln gespült. Leandra ist in höchster Wird sie der Beeinflussung der Nekromanten erliegen und zum Feind überlaufen?",
-   "avgRating": 4.36
+   "avgRating": 4.36,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8148,7 +8410,9 @@
    "id": "richard-schwartz-die-krone-von-lytar",
    "color": "#080c0e",
    "description": "Ein Land ohne Herrscher. Eine Krone ohne König. Nur das Banner – ein Greif auf goldenem Grund – und eine Prophezeiung, sind alles was von Lytar übrig geblieben ist. Die einstige Hauptstadt des alten Reiches und seine große magische Macht wurden dem Erdboden gleichgemacht. Nur wenige überlebten und ihre Nachkommen glaubten sich im Laufe der Zeit von der Welt vergessen. Jahrhunderte später werden sie jedoch von ihrer eigenen Vergangenheit eingeholt und ihr Dorf brutal überfallen: Eine fremde Macht ist auf der Suche nach dem magischen Artefakt des alten Reiches, das den Legenden zufolge für dessen eigene Zerstörung verantwortlich war und über unsagbare Macht verfügen soll. Die Krone von Lytar. Auf Geheiß des Ältestenrates ziehen die Freunde Tarlon und Garret, die Halbelfin Elyra und der Zwerg Argor nach Lytar, um die Krone zu suchen. Doch was sie entdecken, verändert alles ... Der erste …",
-   "avgRating": 3.84
+   "avgRating": 3.84,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8167,7 +8431,9 @@
    "id": "richard-schwartz-die-macht-der-alten",
    "color": "#12272c",
    "description": "Nachdem im letzten Band die Gefährten die Festung der Titanen betreten und ihren größten Schatz errungen haben, hat sich Havald von ihnen losgesagt. Nun sehen sich Leandra und ihre Freunde der größten Bedrohung gegenüber: der Konfrontation mit dem Nekromantenkaiser. Havald, der Engel des Todes, hat sich von seinen Freunden getrennt, die nun auf sich gestellt in die Schlacht ziehen müssen. Leandra wie Seraphine kämpfen mit Havalds Entscheidung, denn sie wissen, dass sein Weg ins Dunkel führt. Werden sie die Macht der Alten aktivieren und damit Askir und Illian retten? Oder wird der Nekromantenkaiser ohne Havalds Schutz die Reiche verschlingen?",
-   "avgRating": 4.39
+   "avgRating": 4.39,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8186,7 +8452,9 @@
    "id": "richard-schwartz-die-rose-von-illian",
    "color": "#0f2241",
    "description": "Die kaiserliche Fahne weht wieder über Askir. Desina, Enkelin des ewigen Herrschers Askannon, hat den Thron bestiegen, doch dieses Ereignis wird von einem schrecklichen Mord überschattet: Havald, der Mann, der nicht sterben kann, wurde getötet und sein Bannschwert Seelenreißer gestohlen – nur wenn es zurückerobert wird, kann der Held Askirs aus seinem ewigen Schlaf erwachen. Nun brechen Leandra und ihre Freunde auf, um Havalds Mörder nach Illian zu folgen. Doch die Götter führen ihren eigenen, furchtbaren Krieg … Der erste Teil des Fantasy-Zyklus »Die Götterkriege«!",
-   "avgRating": 4.34
+   "avgRating": 4.34,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8225,7 +8493,9 @@
    "description": "Der zweite Band der »Götterkriege« steht im Zeichen einer uralten Verschwörung: Nach einer abenteuerlichen Reise erreicht die Halbelfe Leandra in Begleitung von Schwertmajor Blix die Kronstadt von Illian. Dort soll sie den Thron über die drei Reiche besteigen und den Menschen der seit Monaten belagerten Stadt neue Hoffnung geben. Doch Kriegsfürst Corvulus hat das Heer des Feindes vor Illian versammelt und ein schreckliches Ultimatum ausgesprochen. Schon lodern in der Kronstadt die Scheiterhaufen der Weißen Flamme, und auch Schurke Wiesel gerät zwischen die Fronten der religiösen Fanatiker. Leandra bleibt nur wenig Zeit, um das Schicksal Illians zu wenden, bevor sie der Ketzerei überführt und hingerichtet werden soll ...",
    "id": "richard-schwartz-die-weisse-flamme",
    "color": "#536987",
-   "avgRating": 4.37
+   "avgRating": 4.37,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8245,7 +8515,9 @@
    "description": "Ein mysteriöser Wanderer aus dem legendären Reich Askir trifft im Gasthof »Zum Hammerkopf« ein. Er unterrichtet den Krieger Havald und die Halbelfe Leandra über die Zersplitterung des sagenhaften Reiches. Leandra, Havald und einige Gefährten machen sich auf zum magischen Portal, um die Bewohner Askirs davor zu warnen, dass der brutale Herrscher Thalak auch sie zu unterjochen droht. Das Portal soll die Gefährten unmittelbar nach Askir führen; doch stattdessen landen sie im gefährlichen Wüstenreich Bessarein ... Der zweite Band des aufregenden Fantasy-Zyklus »Das Geheimnis von Askir« verblüfft erneut mit hochgradiger Spannung und intensiver Atmosphäre. High Fantasy der Superlative!",
    "id": "richard-schwartz-die-zweite-legion",
    "color": "#3f3c2e",
-   "avgRating": 4.31
+   "avgRating": 4.31,
+   "finished": "2016-10-29",
+   "dateEstimated": true
   },
   {
    "id": "richard-schwartz-fluchbrecher",
@@ -8369,7 +8641,9 @@
    "description": "In dem abgeschiedenen Dorf Emondsfelde erzählt man sich noch immer die alten Geschichten um den Dunklen König und die Magierinnen der Aes Sedai, die das Rad der Zeit drehen. Niemand ahnt, auch der junge Bauernsohn Rand al'Thor nicht, wie viel Wahrheit in diesen Legenden steckt. Dann jedoch überfallen blutrünstige Trollocs, die Häscher des Dunklen Königs, das Dorf und brennen den Bauernhof von Rands Familie nieder. Die Magierin Moiraine verhilft dem Jungen in letzter Minute zur Flucht. Eine phantastische Reise beginnt, während der Rand in sein Schicksal hineinwachsen wird, der Wiedergeborene Drache und der Retter der Welt zu sein ...",
    "id": "robert-jordan-die-suche-nach-dem-auge-der-welt",
    "color": "#4d605e",
-   "avgRating": 4.19
+   "avgRating": 4.19,
+   "finished": "2020-02-02",
+   "dateEstimated": true
   },
   {
    "type": "audiobook",
@@ -8459,7 +8733,9 @@
    "cover": "https://covers.openlibrary.org/b/isbn/9783946349761-L.jpg?default=false",
    "id": "robin-hobb-der-blinde-krieger",
    "color": "#fbfbfb",
-   "avgRating": 4.33
+   "avgRating": 4.33,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8477,7 +8753,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1450006944i/17235112.jpg",
    "color": "#0f0706",
    "description": "Ephron Vestrit hinterlässt seiner Familie das Schiff Viviace. Es ist aus Hexenholz gebaut und kann fühlen und denken. Die Witwe übergibt die Viviace an ihren Schwiegersohn Kyle Haven, obwohl ihre jüngere Tochter Althea nach dem Willen des Vaters das Schiff übernehmen sollte. Althea flieht, während der neue Kapitän bald sein wahres Gesicht zeigt ...",
-   "avgRating": 4.2
+   "avgRating": 4.2,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8593,7 +8871,9 @@
    "description": "Anne McCaffrey: A Life with Dragons is the biography of a writer who vividly depicted alien creatures and new worlds. As the author of the Dragonriders of Pern series, McCaffrey (1926–2011) was one of the most significant writers of science fiction and fantasy. She was the first woman to win the Hugo and Nebula awards, and her 1978 novel The White Dragon was the first science-fiction novel to appear on the New York Times hardcover bestseller list. This biography reveals a fascinating and complex figure, one who created and re-created her fiction by drawing on life experiences. At various stages, McCaffrey was a beautiful young girl who refused to fit into traditional gender roles in high school, a restless young mother who wanted to write, an American expatriate who became an Irish citizen, an animal lover who dreamed of fantasy worlds with perfect relationships between humans and …",
    "id": "robin-roberts-anne-mccaffrey-a-life-with-dragons",
    "color": "#6f8998",
-   "avgRating": 4.43
+   "avgRating": 4.43,
+   "finished": "2021-08-05",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8834,7 +9114,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1429721869i/22838012.jpg",
    "color": "#ebe4d0",
    "description": "Sie ist von allen bösen Geistern verlassen. Anstatt dem Prinzen die Kehle durchzuschneiden, ließ sie ihn einfach laufen. Und nun soll sie auch noch im Thronsaal vor König Tedore das Knie beugen. Nicht mit ihr. Niemals. Lieber stehend töten, als kniend leben. Im Spätherbst seines Lebens, weit weg von der Heimat, geflohen vor seiner Schuld. Ein verstorbener Sohn, eine verlorene Tochter, ein verwirkter title. Was blieb war am Strand zu sitzen und die Wellen zu zählen. Doch dann erhebt sich der alte Schwertmeister und macht sich auf seine letzte große Reise. Der Schwertmeister - der zweite Band der Krosann-Saga:Furchtbare Ereignisse führen zu furchtbaren Verlusten. Der Krieg zwischen Fürst Schohtar und König Tedore Marein spaltet das Reich. In einer Welt, deren tiefe Schatten wenig Raum für Licht lassen, beginnt der Überlebenskampf für Karek und seine Kameraden.",
-   "avgRating": 4.34
+   "avgRating": 4.34,
+   "finished": "2016-11-09",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8853,7 +9135,9 @@
    "description": "H�nderingend sucht der Totengr�bersohn nach einer M�glichkeit, seinen Herrn Emicho zu retten. Hierzu f�hrt ihn eine dringliche Mission �ber das h�chste und unwegsamste Gebirge des Weltenreiches ins geheimnisvolle Sumpfland. Doch die wahre Gefahr der Mission lauert im Verrat, im Misstrauen und in der Verzweiflung. Der Totengr�bersohn *Buch 3*. Kann der Knappe seinen Herrn vor sich selbst retten? In einer fremden Welt, ganz auf sich allein gestellt, muss Aross ihr Geheimnis bewahren. Sie erschrickt vor ihrer fragw�rdigen Vergangenheit und unheilvollen Zukunft. Mehr Fantasy von Sam Feuerbach:Die Krosann-Saga in sechs B�nden Band 1: Die Auftragsm�rderin Band 2: Der Schwertmeister Band 3: Die Sanduhr Band 4: Die Myrneng�ttin Band 5: Der Seelenspeer Band 6: Der Verr�ter",
    "id": "sam-feuerbach-der-totengraebersohn",
    "color": "#13220d",
-   "avgRating": 4.48
+   "avgRating": 4.48,
+   "finished": "2018-05-17",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8871,7 +9155,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1497543903i/35440993.jpg",
    "color": "#244656",
    "description": "Die Saga geht weiter (Kindle Storyteller Finalist 2017). Den Totengräbersohn ereilen traurige Nachrichten. Farin reist in sein Heimatdorf zurück, um seinen Vater zu beerdigen. Bei der Gelegenheit trifft er seine große Liebe, die für ihn jedoch in immer weitere Ferne rückt. Zurück in der Burg von Ritter Emicho konzentriert er sich darauf, ein guter Knappe zu werden. Beim bedeutendsten Ritterturnier des Weltenreiches übernimmt er Verantwortung und darf deshalb seinen Herrn auf einen Eroberungszug ins Weltenreich begleiten. Mit von der Partie ist sein stets unberechenbares, geheimes Anhängsel. Von der Stadtwache in Nabenstein gejagt, steigt die Kopfprämie für das geflohene Waisenmädchen Aross Woche für Woche. Im Hafen freundet sie sich mit dem Künstler Ki an, der sie künftig auf ihren Abenteuern begleitet. In der Kathedrale kommt es zum entscheidenden Kampf der Unterwelt und Aross steckt …",
-   "avgRating": 4.45
+   "avgRating": 4.45,
+   "finished": "2018-05-17",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8890,7 +9176,9 @@
    "id": "sam-feuerbach-der-totengraebersohn-3",
    "color": "#6c0e0e",
    "description": "Sein Geheimnis behält er für sich - es würde ohnehin niemand glauben.Der Einstieg in die abgeschlossene Bestseller Saga. Gewinner ''''''''''''''''Deutscher Phantastik Preis'''''''''''''''' 2018 für das beste deutschsprachige Hörbuch.Im mittelalterlichen Dorf Haufen lebt der 18-jährige Farin. Der Junge ist ein Außenseiter, denn als Sohn des Totengräbers wird er von den anderen Dorfbewohnern geächtet und geprügelt. Dennoch hat er keine andere Wahl, als den Beruf des Vaters zu übernehmen, der zunehmend dem Alkohol verfällt. Die Dinge ändern sich für Farin schlagartig, als die Dorfhexe stirbt und er die Giftmischerin für die Beerdigung vorbereitet. Denn die Hexe trägt ein geheimnisvolles Amulett um den Hals, und Farin kann nicht widerstehen, das Schmuckstück anzulegen ...Mehr von Sam FeuerbachMit 200.000 begeisterten Käuferrezensionen (Amazon/Audible) erweist sich Sam Feuerbach als einer …",
-   "avgRating": 4.2
+   "avgRating": 4.2,
+   "finished": "2018-05-17",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8909,7 +9197,9 @@
    "id": "sam-feuerbach-die-auftragsmoerderin",
    "color": "#baad96",
    "description": "Wie viel Hass passt in ein Leben? Sie ist ohne Namen, ohne Kindheit, ohne Skrupel. Während andere zaudern, noch überlegen, was gut, was schlecht oder was richtig, was falsch ist, handelt sie bereits. Meistens schlecht und falsch. Eine verlorene Herkunft, tief in ihr brodelnd, sucht sich seinen Weg an die Oberfläche. Im Königreich Toladar greifen viele Hände begierig nach der Krone. Den jugendlichen Thronfolger, Prinz Karek, kümmern die Intrigen wenig, bis er über das Erbe längst verlorener Götter stolpert. Unverhofft muss er sich in einer Welt beweisen, in welcher sein Talent die richtigen Fragen zu stellen, lebensgefährliche Antworten liefert",
-   "avgRating": 4.26
+   "avgRating": 4.26,
+   "finished": "2016-11-09",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -8927,7 +9217,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1429249476i/25374390.jpg",
    "color": "#0b0d0a",
    "description": "Die große Fantasy-Saga geht weiter (4/6) Die Auftragsmörderin sehnt sich zurück nach Freiheit und Unabhängigkeit. Doch die Schatten der Vergangenheit, die Begegnungen der Gegenwart und die Aufgaben der Zukunft sind tödlicher denn je. Nicht nur ein alter Feind, ein kleines Mädchen und ein ganzes Volk zehren an ihren Kräften … Auf Burg Felsbach findet Karek keine Ruhe. Der König kämpft gegen eine tödliche Krankheit, der schwelende Bürgerkrieg und die Unruhe am Hof sind kaum noch beherrschbar und dann machen seine Kameraden auch noch eine fürchterliche Entdeckung.Die MyrnengöttinKaum wieder zuhause auf Burg Felsbach ruft eine unbekannte Welt nach Karek. Gibt es die verschwundene Insel wirklich? Mit dieser Reise verlangt Karek seinen Kameraden mehr ab, als Freundschaft und Treue zu geben vermögen.Mehr von Sam FeuerbachMit 200.000 begeisterten Käuferrezensionen (Amazon/Audible) erweist sich …",
-   "avgRating": 4.35
+   "avgRating": 4.35,
+   "finished": "2016-11-09",
+   "dateEstimated": true
   },
   {
    "id": "sam-feuerbach-die-pruefung",
@@ -8976,7 +9268,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1414311210i/23449510.jpg",
    "color": "#d4c5b0",
    "description": "Wie ist es dazu gekommen? Fünf Milchbärte kleben ihr an den Hacken wie Pferdemist. Auf einem Schiff mit einem Kapitän, dem nicht zu trauen ist. Auf einer Reise mitten ins Feindesland, in dem es von Halsabschneidern nur so wimmelt. Auf der Suche nach einer verlorenen Legende, die sich jeden Augenblick in Luft auflösen kann, wie ein Kamelfurz.   Die Sanduhr - der dritte Band der Krosann-Saga:  Die Zeit schreit nach Veränderungen. Ein geheimnisvolles Pergament führt Karek und seine Gefährten endlich ans Ziel. Doch was sie dort vorfinden, kennt keine Gesetze, keinen Glauben, keine Gnade.",
-   "avgRating": 4.36
+   "avgRating": 4.36,
+   "finished": "2016-11-09",
+   "dateEstimated": true
   },
   {
    "id": "sam-feuerbach-die-suche",
@@ -9576,7 +9870,9 @@
    "id": "stephen-king-cujo",
    "color": "#70564d",
    "description": "Librarian''''''''''''''''s Note: The ISBN 9783404130351 for this book was also used by Cujo Cujo, ein zwei Zentner schwerer Bernhardiner, ist der Liebling von ganz Castle Rock, einer verträumten Kleinstadt im amerikanischen Bundesstaat Maine. Eines Tages jagt Cujo ein Wildkaninchen, das sich in einem versteckten Erdloch in Sicherheit bringt. In blindem Jagdeifer will der Hund seine Beute verfolgen und scheucht dabei ein namenloses Übel auf, das die Idylle von Castle Rock nach und nach in eine Hölle verwandelt, die von einem vierbeinigen, mordgierigen Ungeheuer beherrscht wird.",
-   "avgRating": 3.77
+   "avgRating": 3.77,
+   "finished": "2017-01-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -9630,7 +9926,9 @@
    "id": "stephen-king-es",
    "color": "#d70f1d",
    "description": "1957 hatte alles begonnen. Der kleine Georgie war das erste Opfer. Und dann brach es über die Stadt Derry herein.Über 25 Jahre später: Mike Hanlon ruft sechs Freunde zusammen und erinnert sie an den Schwur, den sie geleistet haben. Sollte es, das namenlose Böse, noch einmal auftauchen, wollen sie sich wieder in Derry treffen. Damals sind die Freunde in Abwasserschächte gestiegen, als Kinder haben sie es gejagt und zu töten versucht. Aber es wurde nur verletzt. Einer der Freunde kann zum Treffen nicht mehr kommen. Er liegt blutverschmiert in seiner Badewanne. Offensichtlich Selbstmord ...",
-   "avgRating": 4.25
+   "avgRating": 4.25,
+   "finished": "2017-01-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -9666,7 +9964,9 @@
    "id": "steve-hagen-buddhism-plain-and-simple-the-practice-of-being-",
    "color": "#fefefd",
    "description": "“This is the clearest and most precise exposition of Buddhism I have ever read. If you’re looking for enlightenment rather than just scholarly knowledge, you’d better read this.”—Robert M. Pirsig, author of  Zen and the Art of Motorcycle MaintenanceThis is a book about awareness. It’s about being “awake” and in touch with what is going on here and now. Practical and down-to-earth, it deals exclusively with the present, not with speculation, theory, or belief in some far off time and place. The teachings of the Buddha are plain and straightforward, and because they remain focused on the moment, they are just as relevant now as they have ever been. Buddhism Plain and  The Practice of Being Aware, Right Now, Every Day is the book for anyone wanting to discover, or rediscover, the essence of Buddhism.",
-   "avgRating": 4.04
+   "avgRating": 4.04,
+   "finished": "2016-10-30",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -9723,7 +10023,9 @@
    "description": "#1 NATIONAL BESTSELLER • The thrilling first book in the Millennium series featuring Lisbeth Salander: “Combine the chilly Swedish backdrop and moody psychodrama of a Bergman movie with the grisly pyrotechnics of a serial-killer thriller, then add an angry punk heroine and a down-on-his-luck investigative journalist, and you have the ingredients of Stieg Larsson’s first novel” (The New York Times). Harriet Vanger, a scion of one of Sweden's wealthiest families disappeared over forty years ago. All these years later, her aged uncle continues to seek the truth. He hires Mikael Blomkvist, a crusading journalist recently trapped by a libel conviction, to investigate. He is aided by the pierced and tattooed punk prodigy Lisbeth Salander. Together they tap into a vein of unfathomable iniquity and astonishing corruption.",
    "id": "stieg-larsson-the-girl-with-the-dragon-tattoo",
    "color": "#c8b44d",
-   "avgRating": 4.16
+   "avgRating": 4.16,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -9740,7 +10042,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1743119988i/14201.jpg",
    "color": "#010101",
    "description": "The year is 1806. England is beleaguered by the long war with Napoleon, and centuries have passed since practical magicians faded into the nation''''''''''''''''s past. But scholars of this glorious history discover that one remains: the reclusive Mr Norrell, whose displays of magic send a thrill through the country. Proceeding to London, he raises a beautiful woman from the dead and summons an army of ghostly ships to terrify the French. Yet the cautious, fussy Norrell is challenged by the emergence of another magician: the brilliant novice Jonathan Strange. Young, handsome and daring, Strange is the very antithesis of Norrell. So begins a dangerous battle between these two great men which overwhelms that between England and France. And their own obsessions and secret dabblings with the dark arts are going to cause more trouble than they can imagine.",
-   "avgRating": 3.85
+   "avgRating": 3.85,
+   "finished": "2016-10-30",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -9763,7 +10067,9 @@
    ],
    "id": "suzanne-collins-the-hunger-games",
    "color": "#020101",
-   "avgRating": 4.33
+   "avgRating": 4.33,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -9989,7 +10295,9 @@
    "description": "In the eleventh Discworld novel, Death is missing – presumed . . . er . . . gone. Which leads to the kind of chaos you always get when an important public service is withdrawn. Meanwhile, on a little farm far, far away, a tall dark stranger is turning out to be really good with a scythe. There’s a harvest to be gathered in.",
    "id": "terry-pratchett-going-postal",
    "color": "#e61e25",
-   "avgRating": 4.5
+   "avgRating": 4.5,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10006,7 +10314,9 @@
    "cover": "https://covers.openlibrary.org/b/isbn/9780061020643-L.jpg?default=false",
    "id": "terry-pratchett-guards-guards",
    "color": "#0aa16e",
-   "avgRating": 4.5
+   "avgRating": 4.5,
+   "finished": "2015-08-22",
+   "dateEstimated": true
   },
   {
    "id": "terry-pratchett-heisse-huepfer",
@@ -10046,7 +10356,9 @@
    "cover": "https://covers.openlibrary.org/b/isbn/9780552154307-L.jpg?default=false",
    "id": "terry-pratchett-night-watch",
    "color": "#070511",
-   "avgRating": 4.5
+   "avgRating": 4.5,
+   "finished": "2017-01-22",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10064,7 +10376,9 @@
    "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1593241110i/28877.jpg",
    "color": "#e30d05",
    "description": "A second family has been massacred by the terrifying serial killer the press has christened The Tooth Fairy. Special Agent Jack Crawford turns to the one man who can help restart a failed investigation: Will Graham. Graham is the greatest profiler the FBI ever had, but the physical and mental scars of capturing Hannibal Lecter have caused Graham to go into early retirement. Now, Graham must turn to Lecter for help.",
-   "avgRating": 4.05
+   "avgRating": 4.05,
+   "finished": "2015-05-23",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10590,7 +10904,9 @@
    "id": "trudi-canavan-die-heilerin",
    "color": "#bdc7cc",
    "description": "Lorkin, der Sohn der schwarzen Magierin Sonea, wurde in Sachaka entführt. Seine Häscher hoffen, von ihm die Kunst der Heilung durch Magie zu erlernen, die in Sachaka unbekannt ist. Lorkin weiß jedoch, dass diese Fähigkeit im Falle eines Krieges einen enormen Vorteil birgt. Er ist fest entschlossen, das Geheimnis zu wahren. Aber dann lernt er Tyvara kennen – und verliebt sich in sie...Währenddessen verfolgt seine Mutter Sonea in ihrer Heimat Kyralia einen abtrünnigen Magier, der seine Dienste an die Diebesgilde verkauft hat. Doch ein Mord, begangen mit schwarzer Magie, lenkt sie von ihrer Aufgabe ab. Denn es gibt nur zwei Magier, die dazu fähig sind: der Schwarze Magier Kallen, der ein wasserdichtes Alibi hat – und Sonea selbst! Sonea muss alles daran setzen, das Vertrauen der Magiergilde zurückzuerlangen. Denn ohne sie ist Kyralia einem Angriff der Schwarzen Magier von Sachaka hilflos …",
-   "avgRating": 4.04
+   "avgRating": 4.04,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10610,7 +10926,9 @@
    "description": "Die Rückkehr der schwarzen Magierin Trudi Canavan kehrt dorthin zurück, wo ihr Aufsehen erregender Erfolg begann – zu Sonea und der Gilde der Schwarzen Magier! Zwanzig Jahre sind seit den Ereignissen in der Trilogie „Die Gilde der Schwarzen Magier” vergangen. Auf Wunsch der Gilde hat Sonea nur einem einzigen Magier das Geheimnis der Schwarzen Magie offenbart. Doch sie ist nicht glücklich mit der Wahl, die die Gilde dafür getroffen hat. Kallen ist zwar ein ehrenhafter, aber auch ein harter und zu schnell urteilender Mann. Vielmehr sorgt Sonea sich allerdings um ihren Sohn. Lorkin hat gerade die Abschlussprüfung hinter sich gebracht und brennt jetzt darauf, sich zu beweisen. Daher begleitet er den Botschafter der Gilde nach Sachaka, wo den Magiern Kyralias immer noch unzählige Gefahren drohen. Und tatsächlich verschwindet Lorkin eines Tages ohne ein Wort der Erklärung. Sonea ist …",
    "id": "trudi-canavan-die-hueterin",
    "color": "#cfbcbb",
-   "avgRating": 3.93
+   "avgRating": 3.93,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10630,7 +10948,9 @@
    "description": "Yes, we Canavan! Sonea, die Schwarze Magierin von Kyralia, ist überglücklich, als ihr Sohn Lorkin von den Sachakanischen Rebellen freigelassen wird. Endlich wird er nach Hause zurückkehren. Aber zuvor verlangt der König von Sachaka, dass der junge Mann alle Informationen preisgibt, die er über die Verräterinnen hat. Doch Lorkin hat sich in eine der Rebellinnen verliebt und ist nicht bereit, sie auszuliefern. Der Sachakanische König droht, Lorkin sein Wissen mit Gewalt zu entreißen. Da bricht Sonea das oberste Gesetz für Schwarze Magier und verlässt Kyralia. Sie wird ihren Sohn nicht im Stich lassen – und hofft, dass ihr Eingreifen keinen Krieg auslöst ...",
    "id": "trudi-canavan-die-koenigin",
    "color": "#d0c4bf",
-   "avgRating": 4.03
+   "avgRating": 4.03,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10649,7 +10969,9 @@
    "description": "In 1327, Brother William of Baskerville is sent to investigate charges of heresy against Franciscan monks at a wealthy Italian abbey but finds his mission overshadowed by seven bizarre murders.",
    "id": "umberto-eco-the-name-of-the-rose",
    "color": "#3b2d2c",
-   "avgRating": 4.13
+   "avgRating": 4.13,
+   "finished": "2020-10-02",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10752,7 +11074,9 @@
    ],
    "id": "ursula-poznanski-erebos",
    "color": "#9a3b3d",
-   "avgRating": 4.09
+   "avgRating": 4.09,
+   "finished": "2020-01-17",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10889,7 +11213,9 @@
    "description": "Selbst die größten Helden haben klein angefangen Rumo, der junge Wolpertinger aus »Die 13 1⁄2 Leben des Käpt'n Blaubär«, macht sich selbstständig und geht seinen eignen Weg durch den gefährlichen Kontinent Zamonien. Er folgt dem Silbernen Faden, einer Geruchsspur, die nur er wittern kann und an deren Ende Rumo das Glück vermutet. Auf seiner abenteuerlichen Reise durch zwei höchst unterschiedliche Welten begegnet er Teufelszyklopen und Mondlichtschatten, den Kupfernen Kerlen und den Toten Yetis. Rumo lernt das Kämpfen, die Liebe, die Freundschaft und das Böse kennen, es verschlägt ihn in den geheimnisvollen Nurnenwald, in die legendären Untenwelt und in das Theater der Schönen Tode; er erfährt von den Unvorhandenen Winzlingen, von den Belagerungen der Lindwurmfeste, von Professor Dr. Abdul Nachtigaller und seinem Schubladenorakel – und Rumo findet endlich zu Rala, die ihm die Wunder im …",
    "id": "walter-moers-rumo-die-wunder-im-dunkeln",
    "color": "#5d2726",
-   "avgRating": 4.5
+   "avgRating": 4.5,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "id": "walter-moers-rumo-und-die-wunder-im-dunkeln-zamonien-3",
@@ -10923,7 +11249,9 @@
    "description": "The dystopian classic, introduced by Stephen King. W hen a group of schoolboys are stranded on a desert island, what could go wrong? ONE OF THE BBC'S '100 NOVELS THAT SHAPED OUR WORLD' 'The first book with hands - strong ones that reached out of the pages and seized me by the throat. It said to me, 'This is not just entertainment; it's life or death.' ... I've been thinking about it ever since, for fifty years and more.' Stephen King 'One of my favorite books - I read it every couple of years.' Suzanne Collins, author of The Hunger Games What are we? Humans? Or animals? Or savages? What's grown-ups going to think? Going off-hunting pigs-letting fires out-and now! A plane crashes on a desert island. The only survivors are a group of schoolboys. By day, they explore the dazzling beaches, gorging fruit, seeking shelter, and ripping off their uniforms to swim in the lagoon. At night, in the …",
    "id": "william-golding-lord-of-the-flies",
    "color": "#489697",
-   "avgRating": 3.69
+   "avgRating": 3.69,
+   "finished": "2019-11-03",
+   "dateEstimated": true
   },
   {
    "type": "book",
@@ -10960,7 +11288,9 @@
    "description": "Zwei Jungs. Ein geknackter Lada. Eine Reise voller Umwege durch ein unbekanntes Deutschland. Mutter in der Entzugsklinik, Vater mit Assistentin auf Geschäftsreise: Maik Klingenberg wird die großen Ferien allein am Pool der elterlichen Villa verbringen. Doch dann kreuzt Tschick auf. Tschick, eigentlich Andrej Tschichatschow, kommt aus einem der Asi-Hochhäuser in Hellersdorf, hat es von der Förderschule irgendwie bis aufs Gymnasium geschafft und wirkt doch nicht gerade wie das Musterbeispiel der Integration. Außerdem hat er einen geklauten Wagen zur Hand. Und damit beginnt eine unvergessliche Reise ohne Karte und Kompass durch die sommerglühende deutsche Provinz. «Auch in fünfzig Jahren wird dies noch ein Roman sein, den wir lesen wollen. Aber besser, man fängt gleich damit an.» (Felicitas von Lovenberg, Frankfurter Allgemeine Zeitung).",
    "id": "wolfgang-herrndorf-tschick",
    "color": "#b4c5bf",
-   "avgRating": 3.59
+   "avgRating": 3.59,
+   "finished": "2020-01-14",
+   "dateEstimated": true
   },
   {
    "type": "book",
