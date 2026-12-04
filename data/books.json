@@ -8164,6 +8164,50 @@
       "added": "1986-09-01"
     },
     {
+      "id": "philip-k-dick-und-jenseits-das-wobb",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Und jenseits – das Wobb",
+      "author": "Philip K. Dick",
+      "series": "Sämtliche SF-Geschichten #1",
+      "finished": "2000-03-01",
+      "published": "1998",
+      "publisher": "Haffmans",
+      "description": "Erster Band der gesammelten Science-Fiction-Erzählungen von Philip K. Dick mit seinen frühesten Kurzgeschichten aus den 1950er Jahren, darunter die titelgebende Geschichte über ein seltsames Marswesen, das sich an Bord eines Raumschiffs als klüger erweist als die Besatzung. (Original: „Beyond Lies the Wub“)",
+      "added": "2000-03-01",
+      "log": [
+        {
+          "date": "2000-03-01",
+          "note": "Ausgabe vermutet: Haffmans-Gesamtausgabe der SF-Erzählungen (Sämtliche 118 SF-Geschichten). Titel nicht erinnert, gelesen ca. 2000 als dicker Paperback-Band."
+        }
+      ]
+    },
+    {
+      "id": "philip-k-dick-variante-zwei",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Variante zwei",
+      "author": "Philip K. Dick",
+      "series": "Sämtliche SF-Geschichten #2",
+      "finished": "2000-09-01",
+      "published": "1995",
+      "publisher": "Haffmans",
+      "description": "Zweiter Band der gesammelten Science-Fiction-Erzählungen von Philip K. Dick. Die Titelgeschichte spielt nach einem Atomkrieg, in dem selbstreplizierende Kampfmaschinen beginnen, sich als Menschen zu tarnen. (Original: „Second Variety“)",
+      "added": "2000-09-01",
+      "log": [
+        {
+          "date": "2000-09-01",
+          "note": "Ausgabe vermutet: Haffmans-Gesamtausgabe der SF-Erzählungen (Sämtliche 118 SF-Geschichten). Titel nicht erinnert, gelesen ca. 2000 als dicker Paperback-Band."
+        }
+      ]
+    },
+    {
       "type": "book",
       "title": "La Belle Sauvage",
       "author": "Philip Pullman",
