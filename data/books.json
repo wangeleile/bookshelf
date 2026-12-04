@@ -1873,6 +1873,176 @@
       "dateEstimated": true
     },
     {
+      "id": "colleen-mccullough-caesars-frauen-1-der-aufbruch",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Caesars Frauen 1 – Der Aufbruch",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #5",
+      "finished": "1996-03-01",
+      "published": "1996",
+      "description": "Caesar steigt in Rom auf, gestützt und bedroht von den Frauen um ihn: Mutter, Ehefrauen, Geliebte und die Tochter Julia. Gegenspieler sind Cato und Cicero. (Original: „Caesar's Women, Teil 1“)",
+      "added": "1996-03-01",
+      "log": [
+        {
+          "date": "1996-03-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ]
+    },
+    {
+      "id": "colleen-mccullough-caesars-frauen-2-die-morgengabe",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Caesars Frauen 2 – Die Morgengabe",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #6",
+      "finished": "1996-09-01",
+      "published": "1996",
+      "description": "Die Catilinarische Verschwörung, der Skandal um Clodius und Caesars Bündnis mit Pompeius und Crassus ebnen ihm den Weg zum Konsulat. (Original: „Caesar's Women, Teil 2“)",
+      "added": "1996-09-01",
+      "log": [
+        {
+          "date": "1996-09-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ]
+    },
+    {
+      "id": "colleen-mccullough-das-erbe-caesars",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Das Erbe Caesars",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #8",
+      "finished": "2002-06-01",
+      "published": "2002",
+      "description": "Caesar auf dem Höhepunkt seiner Macht: Ägypten und Kleopatra, der Sieg im Bürgerkrieg und schließlich die Iden des März. Danach kämpfen Antonius und der junge Octavian um sein Erbe. (Original: „The October Horse“)",
+      "added": "2002-06-01",
+      "log": [
+        {
+          "date": "2002-06-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ]
+    },
+    {
+      "id": "colleen-mccullough-die-macht-und-die-liebe",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Die Macht und die Liebe",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #1",
+      "finished": "1990-06-01",
+      "published": "1990",
+      "description": "Rom um 110 v. Chr.: Der Aufsteiger Gaius Marius und der verarmte Patrizier Lucius Cornelius Sulla kämpfen sich in einer von Korruption und Adelsstolz geprägten Republik nach oben, während germanische Stämme Italien bedrohen. (Original: „The First Man in Rome“)",
+      "added": "1990-06-01",
+      "log": [
+        {
+          "date": "1990-06-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ]
+    },
+    {
+      "id": "colleen-mccullough-eine-krone-aus-gras",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Eine Krone aus Gras",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #2",
+      "finished": "1991-06-01",
+      "published": "1991",
+      "description": "Marius altert, Sulla greift nach der Macht. Der Bundesgenossenkrieg und der Konflikt mit Mithridates stürzen Rom in Bürgerkrieg und Terror. (Original: „The Grass Crown“)",
+      "added": "1991-06-01",
+      "log": [
+        {
+          "date": "1991-06-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ],
+      "publisher": "C. Bertelsmann",
+      "isbn": "9783570083222"
+    },
+    {
+      "id": "colleen-mccullough-guenstlinge-der-goetter-1-die-weggefaehrten",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Günstlinge der Götter 1 – Die Weggefährten",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #3",
+      "finished": "1993-03-01",
+      "published": "1993",
+      "description": "Sulla wird Diktator und räumt mit seinen Gegnern auf. Zugleich beginnen die Karrieren des jungen Pompeius, des reichen Crassus und des ehrgeizigen Gaius Julius Caesar. (Original: „Fortune's Favorites, Teil 1“)",
+      "added": "1993-03-01",
+      "log": [
+        {
+          "date": "1993-03-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ]
+    },
+    {
+      "id": "colleen-mccullough-guenstlinge-der-goetter-2-die-todfeinde",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Günstlinge der Götter 2 – Die Todfeinde",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #4",
+      "finished": "1993-09-01",
+      "published": "1993",
+      "description": "Nach Sullas Tod ringen Pompeius, Crassus und Caesar um Einfluss. Spartacus' Sklavenaufstand erschüttert Italien. (Original: „Fortune's Favorites, Teil 2“)",
+      "added": "1993-09-01",
+      "log": [
+        {
+          "date": "1993-09-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ]
+    },
+    {
+      "id": "colleen-mccullough-rubikon",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Rubikon",
+      "author": "Colleen McCullough",
+      "series": "Die Herren Roms #7",
+      "finished": "1997-06-01",
+      "published": "1997",
+      "description": "Caesar erobert Gallien, doch in Rom formieren sich seine Feinde. Als der Senat ihn ächtet, überschreitet er den Rubikon und entfesselt den Bürgerkrieg gegen Pompeius. (Original: „Caesar“)",
+      "added": "1997-06-01",
+      "log": [
+        {
+          "date": "1997-06-01",
+          "note": "Erscheinungs- und Lesejahr geschätzt nach deutscher Erstausgabe (Quellen: buechertreff.de, de.wikipedia.org/wiki/Masters_of_Rome)."
+        }
+      ]
+    },
+    {
       "type": "book",
       "title": "The Da Vinci Code",
       "author": "Dan Brown",
@@ -8866,6 +9036,20 @@
       ],
       "finished": "2026-10-25",
       "dateEstimated": true
+    },
+    {
+      "id": "robert-graves-ich-claudius-kaiser-und-gott",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Ich, Claudius, Kaiser und Gott",
+      "author": "Robert Graves",
+      "finished": "1990-09-01",
+      "published": "1934",
+      "description": "Der stotternde, von seiner Familie verachtete Claudius erzählt die Geschichte des julisch-claudischen Kaiserhauses: Augustus und Livia, Tiberius und der wahnsinnige Caligula, bis er selbst überraschend Kaiser wird. (Original: „I, Claudius“)",
+      "added": "1990-09-01"
     },
     {
       "id": "robert-jordan-das-auge-der-welt",
