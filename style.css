@@ -279,6 +279,8 @@ details.blurb p { margin: 6px 0 0; color: #444; }
 #cover-pop.touch { cursor: pointer; }
 
 /* Jahres-Trenner im Regal: kleines Holzschild mit Jahreszahl */
+.shelf.from-bottom { flex-direction: row-reverse; flex-wrap: wrap-reverse; align-items: flex-start; justify-content: flex-start; align-content: flex-start; }
+.shelf.from-bottom { background-position: 0 100%, 0 0, 0 0; }
 .shelf-divider {
   position: relative; height: var(--row-h); padding-bottom: var(--plank); margin: 0 3px;
   display: flex; align-items: flex-end; font-weight: 400; text-decoration: none;

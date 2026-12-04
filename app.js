@@ -189,9 +189,12 @@ function spineHtml(b) {
   </a>`;
 }
 // Einträge sind Bücher oder fertiges HTML (z. B. Jahres-Trenner)
-function shelfHtml(list) {
+// fromBottom: Regal füllt sich von unten rechts nach oben, die Lücke bleibt oben links.
+// Leserichtung bleibt gleich (oben links = neuestes), daher DOM umdrehen + Flex rückwärts.
+function shelfHtml(list, fromBottom = false) {
+  if (fromBottom) list = [...list].reverse();
   return `<div class="shelf-unit"><div class="shelf-top"></div><div class="shelf-body"><div class="shelf-side"></div>
-    <div class="shelf">${list.map((x) => (typeof x === 'string' ? x : spineHtml(x))).join('')}</div><div class="shelf-side"></div></div><div class="shelf-bottom"></div></div>`;
+    <div class="shelf${fromBottom ? ' from-bottom' : ''}">${list.map((x) => (typeof x === 'string' ? x : spineHtml(x))).join('')}</div><div class="shelf-side"></div></div><div class="shelf-bottom"></div></div>`;
 }
 function coverHtml(b) {
   const c = spineColor(b);
@@ -278,7 +281,7 @@ function renderHome() {
     ${readingAlert()}
     <h1>Willkommen im Bücherregal!</h1>
     <div class="filters">${btn('all', 'alles')}${btn('book', 'Bücher')}${btn('audiobook', 'Hörbücher')}</div>
-    ${books.length ? shelfHtml(groups) : `<div class="empty">Das Regal ist noch leer.${canEdit() ? ' <a href="#/add">Ersten Titel eintragen</a>' : ''}</div>`}
+    ${books.length ? shelfHtml(groups, true) : `<div class="empty">Das Regal ist noch leer.${canEdit() ? ' <a href="#/add">Ersten Titel eintragen</a>' : ''}</div>`}
     <div class="shelf-legend"><span>${STAR_SVG.replace('class="spine-star"', '')}Lieblingsbuch</span><span>${AUDIO_SVG('#777').replace('class="spine-audio"', '')}Hörbuch</span><span>Breite = Länge</span></div>`;
   app.querySelectorAll('[data-type]').forEach((el) => el.addEventListener('click', () => { shelfType = el.dataset.type; renderHome(); }));
 }

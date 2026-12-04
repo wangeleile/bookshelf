@@ -2833,6 +2833,20 @@
       "dateEstimated": true
     },
     {
+      "id": "george-orwell-1984",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "1984",
+      "author": "George Orwell",
+      "finished": "1984-08-01",
+      "published": "1949",
+      "description": "Ozeanien, ein totalitärer Überwachungsstaat unter dem Großen Bruder: Winston Smith fälscht im Wahrheitsministerium die Vergangenheit und beginnt heimlich, gegen die Partei aufzubegehren – bis die Gedankenpolizei zuschlägt. (Original: „Nineteen Eighty-Four“)",
+      "added": "1984-08-01"
+    },
+    {
       "type": "book",
       "title": "A Dance with Dragons",
       "author": "George R.R. Martin",
@@ -3205,6 +3219,48 @@
       "published": "1983",
       "description": "Lauscher erhält von seinem Großvater einen magischen Stein und später eine silberne Flöte, deren Spiel Menschen und Tiere seinem Willen unterwirft. Auf seiner lebenslangen Wanderschaft muss er lernen, mit diesen Gaben verantwortungsvoll umzugehen. Ein großer deutscher Fantasy-Roman über Liebe, Macht und das Erwachsenwerden.",
       "added": "1990-06-01"
+    },
+    {
+      "id": "hans-dominik-atomgewicht-500",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Atomgewicht 500",
+      "author": "Hans Dominik",
+      "finished": "1984-03-01",
+      "published": "1935",
+      "description": "Ein deutscher Chemiker entdeckt ein Verfahren, künstliche Elemente mit enormem Atomgewicht herzustellen, deren Zerfall gewaltige Energie freisetzt. Industriekonzerne und Geheimdienste beginnen einen Wettlauf um die neue Energiequelle.",
+      "added": "1984-03-01",
+      "publisher": "Heyne",
+      "log": [
+        {
+          "date": "1984-03-01",
+          "note": "Verlag vermutet (Heyne-Taschenbuch der 1980er), nicht verifiziert."
+        }
+      ]
+    },
+    {
+      "id": "hans-dominik-die-macht-der-drei",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Die Macht der Drei",
+      "author": "Hans Dominik",
+      "finished": "1984-05-01",
+      "published": "1922",
+      "description": "Drei Ingenieure besitzen eine Erfindung, mit der sie Energie über beliebige Entfernungen übertragen und zerstörerisch einsetzen können. Mit dieser Macht greifen sie in einen drohenden Weltkrieg zwischen England und den Vereinigten Staaten ein.",
+      "added": "1984-05-01",
+      "publisher": "Heyne",
+      "log": [
+        {
+          "date": "1984-05-01",
+          "note": "Verlag vermutet (Heyne-Taschenbuch der 1980er), nicht verifiziert."
+        }
+      ]
     },
     {
       "type": "book",
