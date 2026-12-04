@@ -9546,13 +9546,13 @@
       "id": "seishi-yokomizo-die-raetselhaften-honjin-morde",
       "title": "Die rätselhaften Honjin-Morde",
       "author": "Seishi Yokomizo",
-      "status": "reading",
+      "status": "read",
       "source": "audible",
       "type": "audiobook",
       "asin": "B0BBS59SHQ",
       "total": 280,
       "narrator": "Denis Moschitto",
-      "progress": 20,
+      "progress": 280,
       "series": "Kosuke Kindaichi #1",
       "cover": "https://m.media-amazon.com/images/I/51iH8EFxPiL._SL500_.jpg",
       "audibleRating": 4.2,
@@ -9561,6 +9561,14 @@
       "description": "Es ist der Winter 1937, und der Ort Okamura befindet sich in heller Aufruhr: schon bald wird die renommierte Ichiyanagi-Famile ihren Sohn vermählen. Aber unter den Tratsch über das anstehende Fest mischt sich ein besorgniserregendes Gerücht: ein maskierter Mann streift durch das Städtchen und fragt die Leute zu den Ichiyanagis aus. In der Hochzeitsnacht dann erwacht die Familie durch einen furchtbaren Schrei, auf den eine unheimliche Melodie folgt. Ja, der Tod ist nach Okamura gekommen und hat keine weitere Spur als ein blutiges Samurai-Schwert hinterlassen, das im reinen Schnee im Hof des Hauses steckt. Der Mord am frisch vermählten Paar gibt Rätsel auf, war doch das Schlafzimmer von innen verschlossen. Doch der private Ermittler Kosuke Kindaichi will den Fall unbedingt lösen.\n Ausgezeichnet mit Japans wichtigstem Preis für Kriminalliteratur. Für alle, die es lieben, beim Lesen …",
       "tags": [
         "krimi"
+      ],
+      "finished": "2026-12-04",
+      "started": "2026-12-04",
+      "log": [
+        {
+          "date": "2026-12-04",
+          "note": "Fertig"
+        }
       ]
     },
     {
