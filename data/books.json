@@ -844,6 +844,20 @@
       "avgRating": 4.15
     },
     {
+      "id": "arthur-hailey-airport",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Airport",
+      "author": "Arthur Hailey",
+      "finished": "1984-09-01",
+      "published": "1968",
+      "added": "1984-09-01",
+      "description": "Eine Winternacht auf dem Lincoln International Airport: Ein Schneesturm legt den Flughafen fast lahm, eine Landebahn ist blockiert, und an Bord einer Maschine nach Rom sitzt ein Passagier mit einer Bombe. Flughafenmanager Mel Bakersfeld muss die Krise bewältigen. (Original: „Airport“)"
+    },
+    {
       "id": "astrid-lindgren-karlsson-vom-dach-1",
       "title": "Karlsson vom Dach 1",
       "author": "Astrid Lindgren",
@@ -6591,6 +6605,21 @@
       "published": "1969",
       "added": "2026-12-04",
       "description": "New York nach dem Zweiten Weltkrieg: Don Vito Corleone führt eine der mächtigsten Mafiafamilien. Als er sich weigert, ins Drogengeschäft einzusteigen, beginnt ein blutiger Krieg, in dem sein jüngster Sohn Michael, der eigentlich nichts mit den Geschäften der Familie zu tun haben wollte, zum neuen Paten wird. (Original: „The Godfather“)"
+    },
+    {
+      "id": "marion-zimmer-bradley-die-nebel-von-avalon",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Die Nebel von Avalon",
+      "author": "Marion Zimmer Bradley",
+      "finished": "1984-06-01",
+      "published": "1982",
+      "publisher": "Wolfgang Krüger",
+      "added": "1984-06-01",
+      "description": "Die Artussage aus der Sicht der Frauen: Morgaine, Halbschwester des Königs und Priesterin der Großen Göttin auf Avalon, erzählt vom Kampf zwischen dem alten Glauben und dem aufstrebenden Christentum, von Gwenhwyfar, Viviane und dem Untergang Camelots. (Original: „The Mists of Avalon“)"
     },
     {
       "type": "book",
