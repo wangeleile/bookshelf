@@ -296,3 +296,7 @@ details.blurb p { margin: 6px 0 0; color: #444; }
 .shelf-divider.now span { background: linear-gradient(90deg, #2f6f6f, #4f9a9a 45%, #2f6f6f); color: #fff; text-shadow: none; border-color: #1f4f4f; }
 .shelf-divider.dropped span { background: linear-gradient(90deg, #7d2e2e, #a44a3f 45%, #7d2e2e); color: #fff; text-shadow: none; border-color: #5a1f1f; height: 96px; }
 .shelf-divider:hover span { filter: brightness(1.08); }
+
+.shop-line { margin-top: 6px; font-size: 1rem; }
+a.shop { font-weight: 400; }
+a.btn.shop { font-weight: 400; }

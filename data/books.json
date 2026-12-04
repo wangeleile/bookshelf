@@ -821,7 +821,8 @@
       "audibleRating": 4.6,
       "publisher": "Oetinger Media",
       "published": "2012",
-      "description": "Karlsson ist einmalig. Er wohnt auf dem Dach und fliegt mithilfe des kleinen Motors auf seinem Rücken durch die Luft. Er liebt Bonbons und Fleischklößchen, ist unglaublich eingebildet und der allerbeste Freund von Lillebror. Seit Karlsson regelmäßig an dessen Kinderzimmerfenster klopft, ist es mit der Langeweile ein für alle Mal vorbei! Neue Lesung des Lindgren-Klassikers - kongenial, witzig und originell von dem Comedian Dirk Bach."
+      "description": "Karlsson ist einmalig. Er wohnt auf dem Dach und fliegt mithilfe des kleinen Motors auf seinem Rücken durch die Luft. Er liebt Bonbons und Fleischklößchen, ist unglaublich eingebildet und der allerbeste Freund von Lillebror. Seit Karlsson regelmäßig an dessen Kinderzimmerfenster klopft, ist es mit der Langeweile ein für alle Mal vorbei! Neue Lesung des Lindgren-Klassikers - kongenial, witzig und originell von dem Comedian Dirk Bach.",
+      "hidden": true
     },
     {
       "id": "astrid-lindgren-karlsson-vom-dach-2-karlsson-fliegt-wieder-h",
@@ -843,7 +844,8 @@
       "tags": [
         "hörspiel",
         "kinder"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "astrid-lindgren-pippi-langstrumpf-das-hoerspiel",
@@ -856,7 +858,8 @@
       "narrator": "Laura Maire, Peter Fricke, Lea Sprick",
       "cover": "https://m.media-amazon.com/images/I/51dISlG3wuL._SL500_.jpg",
       "added": "2024-12-14",
-      "description": "Ewig jung: Pippi Langstrumpf ist das mutige, freie, selbstbestimmte Kind, dem niemand etwas zu sagen hat..."
+      "description": "Ewig jung: Pippi Langstrumpf ist das mutige, freie, selbstbestimmte Kind, dem niemand etwas zu sagen hat...",
+      "hidden": true
     },
     {
       "type": "book",
@@ -1497,7 +1500,8 @@
           "note": "Abgebrochen (Datum geschätzt)"
         }
       ],
-      "dateEstimated": true
+      "dateEstimated": true,
+      "hidden": true
     },
     {
       "type": "book",
@@ -2409,7 +2413,8 @@
       "tags": [
         "hörspiel",
         "kinder"
-      ]
+      ],
+      "hidden": true
     },
     {
       "type": "book",
@@ -6737,7 +6742,8 @@
       "tags": [
         "hörspiel",
         "kinder"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "n-n-tierisch-gute-freunde",
@@ -6760,7 +6766,8 @@
       "tags": [
         "hörspiel",
         "kinder"
-      ]
+      ],
+      "hidden": true
     },
     {
       "type": "audiobook",
@@ -7398,7 +7405,8 @@
           "note": "Abgebrochen (Datum geschätzt)"
         }
       ],
-      "dateEstimated": true
+      "dateEstimated": true,
+      "hidden": true
     },
     {
       "type": "book",
@@ -7485,7 +7493,8 @@
           "note": "Abgebrochen (Datum geschätzt)"
         }
       ],
-      "dateEstimated": true
+      "dateEstimated": true,
+      "hidden": true
     },
     {
       "type": "book",
@@ -7694,7 +7703,8 @@
       "description": "PAW Patrol: Das sind Chase, Marshall, Rocky, Zuma, Rubble und Skye. Mit ihren speziellen Fähigkeiten und coolen Fahrzeugen schaffen sie es, jede Mission zu bewältigen! Als der freche Meerfellfreund Moby versucht, Wufflantis an die Oberfläche zu bringen, müssen die PAW Patrol und ihr neuestes Mitglied Coral die Stadt retten und ihn aufhalten. Außerdem klaut Bürgermeister Besserwisser eine Jukebox und ein hungriger Adler stört Bürgermeisterin Gutherz' Seiltanzstunde. Doch für die PAW Patrol gilt: Kein Einsatz zu groß, keine Pfote zu klein!",
       "tags": [
         "kinder"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "paw-patrol-folgen-381-383-das-wufflantis-abenteuerbucht-renn",
@@ -7715,7 +7725,8 @@
       "description": "PAW Patrol: Das sind Chase, Marshall, Rocky, Zuma, Rubble und Skye. Mit ihren speziellen Fähigkeiten und coolen Fahrzeugen schaffen sie es, jede Mission zu bewältigen! Skye, Käpt'n Tollpatsch und Bürgermeisterin Gutherz nehmen am \"Wufflantis-Abenteuerbucht-Freundschaftsrennen\" teil. Moby will gewinnen und die Siegesparty absagen. Die PAW Patrol muss ihn stoppen. Außerdem stiehlt Bürgermeister Besserwisser eine Perle aus der Zaubermuschel von Wufflantis. Und in einem weiteren Abenteuer müssen Ryder und die Fellfreunde ihren Wal-Patroller retten. Doch für die PAW Patrol gilt: Kein Einsatz zu groß, keine Pfote zu klein!",
       "tags": [
         "kinder"
-      ]
+      ],
+      "hidden": true
     },
     {
       "type": "book",

@@ -17,7 +17,9 @@ const STATUS = {
 const MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
 
 const app = document.getElementById('app');
-let books = [];
+let allBooks = [];
+let books = []; // ohne ausgeblendete Titel (z. B. Kinderhörbücher)
+const setBooks = (list) => { allBooks = list; books = list.filter((b) => !b.hidden); };
 let authors = {};
 let shelfType = 'all';
 
@@ -37,7 +39,7 @@ function slugify(s) {
 }
 function uniqueId(base) {
   let id = slugify(base), n = 2;
-  while (books.some((b) => b.id === id)) id = `${slugify(base)}-${n++}`;
+  while (allBooks.some((b) => b.id === id)) id = `${slugify(base)}-${n++}`;
   return id;
 }
 function fmtMinutes(m) {
@@ -148,7 +150,7 @@ async function save(mutate, message) {
       headers: ghHeaders({ Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }),
       body: JSON.stringify({ message, content: toBase64(serialize(next)), branch: CONFIG.branch, ...(remote.sha ? { sha: remote.sha } : {}) }),
     });
-    if (res.ok) { books = next; return; }
+    if (res.ok) { setBooks(next); return; }
     if (res.status !== 409 && res.status !== 422) throw new Error(`Speichern fehlgeschlagen (GitHub ${res.status})`);
   }
   throw new Error('Speichern fehlgeschlagen: Konflikt, bitte neu laden.');
@@ -157,10 +159,10 @@ async function save(mutate, message) {
 async function load() {
   fetch(`data/authors.json?t=${Date.now()}`).then((r) => (r.ok ? r.json() : {})).then((a) => (authors = a)).catch(() => {});
   if (canEdit()) {
-    try { books = (await fetchRemote()).books; return; } catch (e) { console.warn(e); }
+    try { setBooks((await fetchRemote()).books); return; } catch (e) { console.warn(e); }
   }
   const r = await fetch(`${CONFIG.path}?t=${Date.now()}`, { cache: 'no-store' });
-  books = r.ok ? (await r.json()).books || [] : [];
+  setBooks(r.ok ? (await r.json()).books || [] : []);
 }
 
 // ---------- Bausteine ----------
@@ -201,6 +203,26 @@ function excerpt(text, n = 170) {
   const t = text.replace(/\s+/g, ' ').trim();
   return t.length > n ? t.slice(0, n).replace(/\s\S*$/, '') + ' …' : t;
 }
+// Kauf-/Preislinks: Hörbuch → Audible, Buch → Amazon
+function isbn10(isbn) {
+  const d = String(isbn || '').replace(/[^0-9X]/gi, '');
+  if (d.length === 10) return d.toUpperCase();
+  if (d.length !== 13 || !d.startsWith('978')) return '';
+  const core = d.slice(3, 12);
+  const sum = [...core].reduce((s, c, i) => s + Number(c) * (10 - i), 0);
+  const check = (11 - (sum % 11)) % 11;
+  return core + (check === 10 ? 'X' : String(check));
+}
+function shopLink(b) {
+  const q = encodeURIComponent(`${b.title} ${b.author || ''}`.trim());
+  if (isAudio(b)) {
+    return { label: 'Audible', url: b.asin ? `https://www.audible.de/pd/${encodeURIComponent(b.asin)}` : `https://www.audible.de/search?keywords=${q}` };
+  }
+  const i10 = isbn10(b.isbn);
+  return { label: 'Amazon', url: i10 ? `https://www.amazon.de/dp/${i10}` : `https://www.amazon.de/s?k=${q}&i=stripbooks` };
+}
+const shopHtml = (b, text) => { const s = shopLink(b); return `<a class="shop" href="${esc(s.url)}" target="_blank" rel="noopener">${text || `Bei ${s.label} ansehen`} ↗</a>`; };
+
 function cardHtml(b) {
   const by = [b.author ? `von ${esc(b.author)}` : '', b.narrator ? `gelesen von ${esc(b.narrator)}` : '', b.published ? `erschienen ${esc(b.published)}` : '', b.finished ? `fertig ${fmtDate(b.finished)}` : b.started ? `seit ${fmtDate(b.started)}` : ''].filter(Boolean).join(' · ');
   return `<div class="book-card">
@@ -211,6 +233,7 @@ function cardHtml(b) {
       <div class="byline">${by}</div>
       ${stars(b.rating)}
       ${b.review ? `<p class="excerpt">${esc(excerpt(b.review))}</p>` : ''}
+      ${b.status === 'want' ? `<div class="shop-line">${shopHtml(b)}</div>` : ''}
     </div>
   </div>`;
 }
@@ -316,7 +339,7 @@ function renderDetail(id) {
           ${row('Sprache', esc(b.language))}
           ${row('Verlag', esc(b.publisher))}
           ${row('ISBN', esc(b.isbn))}
-          ${row('Links', [b.goodreads ? `<a href="https://www.goodreads.com/book/show/${encodeURIComponent(b.goodreads)}" target="_blank" rel="noopener">Goodreads</a>` : '', b.asin ? `<a href="https://www.audible.de/pd/${encodeURIComponent(b.asin)}" target="_blank" rel="noopener">Audible</a>` : '', b.isbn ? `<a href="https://openlibrary.org/isbn/${encodeURIComponent(b.isbn)}" target="_blank" rel="noopener">Open Library</a>` : ''].filter(Boolean).join(' · '))}
+          ${row('Links', [b.goodreads ? `<a href="https://www.goodreads.com/book/show/${encodeURIComponent(b.goodreads)}" target="_blank" rel="noopener">Goodreads</a>` : '', `<a href="${esc(shopLink(b).url)}" target="_blank" rel="noopener">${shopLink(b).label}</a>`, b.isbn ? `<a href="https://openlibrary.org/isbn/${encodeURIComponent(b.isbn)}" target="_blank" rel="noopener">Open Library</a>` : ''].filter(Boolean).join(' · '))}
           ${row('Bewertung', stars(b.rating) + (b.favorite ? ' · Lieblingsbuch' : ''))}
           ${row('Ø Goodreads', b.avgRating ? String(b.avgRating).replace('.', ',') : '')}
           ${row('Ø Audible', b.audibleRating ? String(b.audibleRating).replace('.', ',') : '')}
@@ -324,6 +347,7 @@ function renderDetail(id) {
       </div>
       ${coverHtml(b)}
     </div>
+    ${b.status === 'want' ? `<div class="actions">${shopHtml(b, isAudio(b) ? 'Preis bei Audible ansehen' : 'Preis bei Amazon ansehen').replace('class="shop"', 'class="btn shop"')}</div>` : ''}
     ${canEdit() ? quickTrackHtml(b) : ''}
     ${sections.length > 1 ? `<div class="toc"><h3 style="margin-top:0">Inhalt</h3><ul>${sections.map(([a, l]) => `<li><a href="javascript:void(0)" data-jump="${a}">${l}</a></li>`).join('')}</ul></div>` : ''}
     ${b.description ? `<details class="blurb"><summary>Klappentext</summary><p>${esc(b.description)}</p></details>` : ''}
@@ -434,6 +458,7 @@ function renderForm(id) {
         <label class="field"><span>ISBN</span><input name="isbn" value="${esc(b.isbn)}" inputmode="numeric"></label>
       </div>
       <label class="field"><span>Cover-URL</span><input name="cover" type="url" value="${esc(b.cover)}"></label>
+      <label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" name="hidden" ${b.hidden ? 'checked' : ''} style="width:auto;min-height:0"> Ausblenden (z. B. Kinderhörbuch, erscheint nirgends auf der Seite)</label>
       <label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" name="favorite" ${b.favorite ? 'checked' : ''} style="width:auto;min-height:0"> Lieblingsbuch (Stern am Buchrücken)</label>
       <div class="row">
         <label class="field"><span>Farbe des Buchrückens</span><input name="color" type="color" value="${esc(spineColor(b).length === 7 ? spineColor(b) : '#8c2f23')}"></label>
@@ -475,6 +500,7 @@ function renderForm(id) {
       published: fd.get('published').trim(), isbn: fd.get('isbn').trim(), cover: fd.get('cover').trim(),
       color: fd.get('autocolor') ? '' : fd.get('color'),
       favorite: !!fd.get('favorite'),
+      hidden: !!fd.get('hidden'),
     };
     if (data.status === 'read' && !data.finished) data.finished = today();
     if (data.status === 'reading' && !data.started) data.started = today();
@@ -487,14 +513,14 @@ function renderForm(id) {
         const i = list.findIndex((x) => x.id === newId);
         if (i >= 0) {
           // Felder, die das Formular nicht kennt (Goodreads-ID, Klappentext, Verlauf …), bleiben erhalten
-          const FORM = ['type', 'title', 'author', 'narrator', 'total', 'series', 'status', 'started', 'finished', 'rating', 'review', 'quotes', 'tags', 'published', 'isbn', 'cover', 'color', 'favorite'];
+          const FORM = ['type', 'title', 'author', 'narrator', 'total', 'series', 'status', 'started', 'finished', 'rating', 'review', 'quotes', 'tags', 'published', 'isbn', 'cover', 'color', 'favorite', 'hidden'];
           const keep = Object.fromEntries(Object.entries(list[i]).filter(([k]) => !FORM.includes(k)));
           list[i] = { ...keep, ...data };
         } else list.push({ id: newId, added: today(), ...data });
         return list;
       }, `${existing ? 'Aktualisiert' : 'Neu'}: ${data.title}`);
       toast('Gespeichert');
-      location.hash = `#/b/${encodeURIComponent(newId)}`;
+      location.hash = data.hidden ? "#/" : `#/b/${encodeURIComponent(newId)}`;
     } catch (err) { toast(err.message, 5000); form.querySelector('[type=submit]').disabled = false; }
   });
 
