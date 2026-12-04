@@ -11525,6 +11525,22 @@
       "description": "Rumo, der Wolpertinger aus Walter Moers' Bestseller \"Die 13 1/2 Leben des Käpt'n Blaubär\", macht sich selbständig und geht seinen Weg: Wie er kämpfen und lieben lernt, Feinde besiegt, Freunde gewinnt und das Böse kennenlernt, und wie er schließlich auszieht, um das größte Abenteuer..."
     },
     {
+      "id": "william-gibson-neuromancer",
+      "type": "book",
+      "title": "Neuromancer",
+      "author": "William Gibson",
+      "status": "read",
+      "finished": "1987-07-01",
+      "added": "1987-07-01",
+      "dateEstimated": true,
+      "published": "1984",
+      "publisher": "Heyne Verlag",
+      "language": "Deutsch",
+      "source": "manuell",
+      "series": "Neuromancer-Trilogie #1",
+      "description": "Case war einer der besten Datencowboys im Cyberspace, bis er seine Auftraggeber bestahl und sie zur Strafe sein Nervensystem schädigten. Nun bietet ihm ein geheimnisvoller Auftraggeber Heilung an, für einen letzten, unmöglichen Einbruch. Der Roman, der den Cyberpunk begründete."
+    },
+    {
       "type": "book",
       "title": "Lord of the Flies",
       "author": "William Golding",
