@@ -300,3 +300,11 @@ details.blurb p { margin: 6px 0 0; color: #444; }
 .shop-line { margin-top: 6px; font-size: 1rem; }
 a.shop { font-weight: 400; }
 a.btn.shop { font-weight: 400; }
+
+/* Suche */
+.nav a.nav-search { display: inline-flex; align-items: center; gap: 5px; }
+.nav a.nav-search svg { position: relative; top: 1px; }
+.search-form { margin: 8px 0 18px; }
+.search-form input { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid #c9c2b5; background: #fff; border-radius: 0; font-size: 1.15rem; -webkit-appearance: none; appearance: none; }
+.search-form input:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+.foot .inspired a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

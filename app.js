@@ -383,6 +383,45 @@ function renderSeries(name) {
     ${list.length ? shelfHtml(list) : '<div class="empty">Keine Titel in dieser Serie.</div>'}<div class="cards">${list.map(cardHtml).join('')}</div>`;
 }
 
+// Suche über Titel, Autor:in, Sprecher:in, Serie, Tags, Verlag, ISBN
+const fold = (x) => String(x || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
+function searchBooks(q) {
+  const words = fold(q).split(/\s+/).filter(Boolean);
+  if (!words.length) return [];
+  return books.filter((b) => {
+    const hay = fold([b.title, b.author, b.narrator, b.series, (b.tags || []).join(' '), b.publisher, b.isbn, b.asin].join(' '));
+    return words.every((w) => hay.includes(w));
+  }).sort((a, b) => {
+    const ta = fold(a.title).startsWith(fold(q)) ? 0 : 1, tb = fold(b.title).startsWith(fold(q)) ? 0 : 1;
+    return ta - tb || (b.finished || b.added || '').localeCompare(a.finished || a.added || '');
+  });
+}
+function renderSearch(q = '') {
+  app.innerHTML = `<h1>Suche</h1>
+    <form class="search-form" role="search" onsubmit="return false">
+      <input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Titel, Autor:in, Serie, Sprecher:in …" value="${esc(q)}" aria-label="Suche">
+    </form>
+    <div id="search-results"></div>`;
+  const input = document.getElementById('q');
+  const out = document.getElementById('search-results');
+  const show = () => {
+    const v = input.value.trim();
+    const hit = searchBooks(v);
+    history.replaceState(null, '', v ? `#/suche/${encodeURIComponent(v)}` : '#/suche');
+    route._last = location.hash.slice(1);
+    if (!v) { out.innerHTML = '<p class="muted">Mindestens ein Suchwort eingeben. Mehrere Wörter müssen alle vorkommen.</p>'; return; }
+    if (!hit.length) { out.innerHTML = `<p class="muted">Nichts gefunden für „${esc(v)}“.</p>`; return; }
+    const shown = hit.slice(0, 60);
+    out.innerHTML = `<p class="muted" style="margin:0">${hit.length} Treffer${hit.length > shown.length ? `, die ersten ${shown.length} angezeigt` : ''}</p>
+      ${shelfHtml(shown)}<div class="cards">${shown.map(cardHtml).join('')}</div>`;
+    colorizeSpines();
+  };
+  let t;
+  input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(show, 150); });
+  show();
+  if (!q || matchMedia('(hover: hover)').matches) input.focus();
+}
+
 function renderFiltered(kind, value) {
   const list = books.filter((b) => (kind === 'a' ? b.author === value : (b.tags || []).includes(value))).sort((a, b) => (b.finished || b.added || '').localeCompare(a.finished || a.added || ''));
   const au = kind === 'a' ? authors[value] : null;
@@ -789,6 +828,7 @@ function route() {
   else if (p0 === 'queue') renderQueue();
   else if (p0 === 'a' || p0 === 't') renderFiltered(p0, p1);
   else if (p0 === 's') renderSeries(parts.slice(1).join('/'));
+  else if (p0 === 'suche') renderSearch(parts.slice(1).join('/'));
   else if (p0 === 'add') renderForm(null);
   else if (p0 === 'edit') renderForm(parts.slice(1).join('/'));
   else if (p0 === 'stats') renderStats();
