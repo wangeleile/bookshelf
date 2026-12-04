@@ -175,14 +175,13 @@ function spineHtml(b) {
   const bands = (h >> 9) % 4; // 0: keine, 1: oben, 2: oben+unten, 3: gold
   const fav = Number(b.rating) === 5;
   const style = `--spine:${spineColor(b)};background-color:var(--spine);width:${width}px;height:${height}px`;
-  return `<a class="spine-wrapper" href="${link(b)}" title="${esc(b.title)}${b.author ? ' – ' + esc(b.author) : ''}${isAudio(b) ? ' (Hörbuch)' : ''}" aria-label="${esc(b.title)}">
+  return `<a class="spine-wrapper" data-id="${esc(b.id)}" href="${link(b)}" data-title="${esc(b.title)}${b.author ? ' – ' + esc(b.author) : ''}${isAudio(b) ? ' (Hörbuch)' : ''}" aria-label="${esc(b.title)}">
     <div class="spine tex-${tex}" style="${style}" ${b.cover && !b.color ? `data-cover="${esc(b.cover)}"` : ''}>
       ${fav ? STAR_SVG : ''}
       ${bands === 1 || bands === 2 ? '<div class="band"></div>' : bands === 3 ? '<div class="band gold"></div>' : ''}
       ${bands === 2 ? '<div class="band low"></div>' : ''}
       ${isAudio(b) ? AUDIO_SVG() : ''}
     </div>
-    <div class="spine-pop ${b.cover ? 'has-img' : ''}">${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : ''}</div>
   </a>`;
 }
 function shelfHtml(list) {
@@ -621,6 +620,80 @@ function renderLogin() {
     await load(); updateChrome(); toast('Freigeschaltet'); location.hash = '#/';
   });
 }
+
+// ---------- Cover-Pop-up über den Buchrücken ----------
+// Maus: beim Überfahren. Handy: lange drücken (Antippen öffnet weiterhin die Detailseite).
+const pop = document.createElement('div');
+pop.id = 'cover-pop';
+pop.hidden = true;
+document.body.appendChild(pop);
+let popFor = null, pressTimer = null, suppressClick = false;
+
+function showPop(wrapper, touch) {
+  const b = books.find((x) => x.id === wrapper.dataset.id);
+  if (!b) return;
+  popFor = wrapper;
+  const c = spineColor(b);
+  pop.innerHTML = `
+    <div class="pop-cover ${isAudio(b) ? 'audio' : ''}" style="--spine:${c}">
+      <div class="c-fallback"><span>${esc(b.title)}</span><small>${esc(b.author)}</small></div>
+      ${b.cover ? `<img src="${esc(b.cover)}" alt="" onerror="this.remove()">` : ''}
+    </div>
+    <div class="pop-cap">
+      <b>${esc(b.title)}</b>
+      <span>${esc(b.author || '')}${isAudio(b) ? ' · Hörbuch' : ''}</span>
+      ${stars(b.rating)}
+      ${touch ? '<small>Antippen für Details</small>' : ''}
+    </div>`;
+  pop.hidden = false;
+  pop.classList.toggle('touch', !!touch);
+  const r = wrapper.querySelector('.spine').getBoundingClientRect();
+  const pw = pop.offsetWidth, ph = pop.offsetHeight, m = 10;
+  let left, top;
+  if (touch) {
+    left = Math.min(Math.max(m, r.left + r.width / 2 - pw / 2), innerWidth - pw - m);
+    top = r.top - ph - m;
+    if (top < m) top = Math.min(r.bottom + m, innerHeight - ph - m);
+  } else {
+    left = r.right + m;
+    if (left + pw > innerWidth - m) left = r.left - pw - m;
+    top = Math.min(Math.max(m, r.bottom - ph), innerHeight - ph - m);
+  }
+  pop.style.left = `${Math.max(m, left)}px`;
+  pop.style.top = `${Math.max(m, top)}px`;
+}
+function hidePop() { pop.hidden = true; popFor = null; }
+
+app.addEventListener('pointerover', (e) => {
+  if (e.pointerType !== 'mouse') return;
+  const w = e.target.closest('.spine-wrapper');
+  if (w && w !== popFor) showPop(w, false);
+});
+app.addEventListener('pointerout', (e) => {
+  if (e.pointerType !== 'mouse' || !popFor) return;
+  if (!popFor.contains(e.relatedTarget)) hidePop();
+});
+app.addEventListener('pointerdown', (e) => {
+  if (e.pointerType === 'mouse') return;
+  const w = e.target.closest('.spine-wrapper');
+  suppressClick = false;
+  if (!w) { hidePop(); return; }
+  clearTimeout(pressTimer);
+  pressTimer = setTimeout(() => { suppressClick = true; showPop(w, true); navigator.vibrate?.(10); }, 420);
+});
+['pointerup', 'pointercancel', 'pointermove'].forEach((t) => app.addEventListener(t, (e) => {
+  if (e.pointerType === 'mouse') return;
+  if (t === 'pointermove' && Math.abs(e.movementX) + Math.abs(e.movementY) < 6) return;
+  clearTimeout(pressTimer);
+}));
+app.addEventListener('click', (e) => {
+  if (suppressClick && e.target.closest('.spine-wrapper')) { e.preventDefault(); suppressClick = false; }
+}, true);
+app.addEventListener('contextmenu', (e) => { if (e.target.closest('.spine-wrapper')) e.preventDefault(); });
+document.addEventListener('pointerdown', (e) => { if (!pop.hidden && e.pointerType !== 'mouse' && !e.target.closest('.spine-wrapper, #cover-pop')) hidePop(); });
+addEventListener('scroll', () => { if (!pop.hidden && !pop.classList.contains('touch')) hidePop(); }, { passive: true });
+addEventListener('hashchange', hidePop);
+pop.addEventListener('click', () => { if (popFor) { const h = popFor.getAttribute('href'); hidePop(); location.hash = h; } });
 
 // ---------- Router ----------
 function updateChrome() {

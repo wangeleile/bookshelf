@@ -122,12 +122,6 @@ main { background: var(--paper); min-height: 83vh; padding: 14px 22px 40px; over
 .spine-star { width: 10px; height: 10px; margin-top: 6px; flex: none; }
 .spine-audio { width: 9px; height: 9px; margin: auto 0 6px; flex: none; opacity: .85; }
 .band.low + .spine-audio, .spine-audio + .band.low { margin-top: 6px; }
-.spine-pop {
-  display: none; position: absolute; z-index: 30; left: 100%; bottom: var(--plank); width: 96px; pointer-events: none;
-  box-shadow: 0 4px 12px rgba(0,0,0,.45);
-}
-.spine-pop img { display: block; width: 100%; }
-@media (hover: hover) { .spine-wrapper:hover .spine-pop.has-img { display: block; } }
 .shelf-legend { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; font-size: .95rem; color: var(--muted); margin-top: 6px; }
 .shelf-legend svg { width: 12px; height: 12px; vertical-align: -1px; margin-right: 4px; }
 .filters { display: flex; justify-content: center; gap: 6px 18px; flex-wrap: wrap; font-size: 1.05rem; margin: 4px 0; }
@@ -261,3 +255,25 @@ details.blurb p { margin: 6px 0 0; color: #444; }
   .pair b { font-size: 1.35rem; }
 }
 .cover .c-fallback small { font-size: .8em; }
+
+/* Cover-Pop-up */
+.spine-wrapper { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+#cover-pop {
+  position: fixed; z-index: 80; width: 210px; pointer-events: none;
+  background: #fff; padding: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.45); border: 1px solid #d9d2c5;
+  animation: pop-in .12s ease-out;
+}
+#cover-pop.touch { pointer-events: auto; }
+@keyframes pop-in { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+.pop-cover { position: relative; aspect-ratio: 2 / 3; background: var(--spine); overflow: hidden; container-type: inline-size; }
+.pop-cover.audio { aspect-ratio: 1 / 1; }
+.pop-cover img { position: relative; display: block; width: 100%; height: 100%; object-fit: cover; }
+.pop-cover .c-fallback { position: absolute; inset: 0; padding: 12px; color: #fff; font-size: 1.05rem; line-height: 1.15; display: flex; flex-direction: column; justify-content: space-between; text-shadow: 0 1px 2px rgba(0,0,0,.4); }
+.pop-cover .c-fallback small { font-size: .8em; }
+.pop-cap { display: grid; gap: 1px; margin-top: 8px; font-size: .95rem; line-height: 1.25; }
+.pop-cap b { color: var(--red); font-variant-caps: small-caps; letter-spacing: .02em; font-weight: 600; }
+.pop-cap span { color: #555; }
+.pop-cap small { color: var(--muted); font-size: .78rem; margin-top: 2px; }
+@media (max-width: 520px) { #cover-pop { width: 180px; } }
+.pop-cap .stars { color: var(--star); }
+#cover-pop.touch { cursor: pointer; }
