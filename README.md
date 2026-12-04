@@ -45,3 +45,11 @@ python3 tools/import_goodreads.py enriched_books.csv [Meine_Buchliste.csv] [auto
 ```
 
 Aktualisiert vorhandene Einträge anhand der Goodreads-ID; Verlauf, Fortschritt und eigene Kommentare bleiben erhalten.
+
+## Ergänzen aus der Lookshelf-App
+
+```
+python3 tools/merge_lookshelf.py mybookshelf-YYYY-MM-DD.json
+```
+
+Füllt nur Lücken (Cover, Rückenfarbe, Lesedatum, Klappentext, Goodreads-Durchschnitt, Favoriten) und fügt neue Titel hinzu. Eigene Bewertungen werden nicht überschrieben.

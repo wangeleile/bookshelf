@@ -173,7 +173,7 @@ function spineHtml(b) {
   const height = 72 + (h % 34); // 72–105 px
   const tex = (h >> 5) % 4;
   const bands = (h >> 9) % 4; // 0: keine, 1: oben, 2: oben+unten, 3: gold
-  const fav = Number(b.rating) === 5;
+  const fav = Number(b.rating) === 5 || b.favorite;
   const style = `--spine:${spineColor(b)};background-color:var(--spine);width:${width}px;height:${height}px`;
   return `<a class="spine-wrapper" data-id="${esc(b.id)}" href="${link(b)}" data-title="${esc(b.title)}${b.author ? ' – ' + esc(b.author) : ''}${isAudio(b) ? ' (Hörbuch)' : ''}" aria-label="${esc(b.title)}">
     <div class="spine tex-${tex}" style="${style}" ${b.cover && !b.color ? `data-cover="${esc(b.cover)}"` : ''}>
@@ -299,7 +299,8 @@ function renderDetail(id) {
           ${row('Verlag', esc(b.publisher))}
           ${row('ISBN', esc(b.isbn))}
           ${row('Links', [b.goodreads ? `<a href="https://www.goodreads.com/book/show/${encodeURIComponent(b.goodreads)}" target="_blank" rel="noopener">Goodreads</a>` : '', b.isbn ? `<a href="https://openlibrary.org/isbn/${encodeURIComponent(b.isbn)}" target="_blank" rel="noopener">Open Library</a>` : ''].filter(Boolean).join(' · '))}
-          ${row('Bewertung', stars(b.rating))}
+          ${row('Bewertung', stars(b.rating) + (b.favorite ? ' · Lieblingsbuch' : ''))}
+          ${row('Ø Goodreads', b.avgRating ? String(b.avgRating).replace('.', ',') : '')}
         </table>
       </div>
       ${coverHtml(b)}
@@ -414,6 +415,7 @@ function renderForm(id) {
         <label class="field"><span>ISBN</span><input name="isbn" value="${esc(b.isbn)}" inputmode="numeric"></label>
       </div>
       <label class="field"><span>Cover-URL</span><input name="cover" type="url" value="${esc(b.cover)}"></label>
+      <label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" name="favorite" ${b.favorite ? 'checked' : ''} style="width:auto;min-height:0"> Lieblingsbuch (Stern am Buchrücken)</label>
       <div class="row">
         <label class="field"><span>Farbe des Buchrückens</span><input name="color" type="color" value="${esc(spineColor(b).length === 7 ? spineColor(b) : '#8c2f23')}"></label>
         <label class="field"><span>&nbsp;</span><label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" name="autocolor" ${b.color ? '' : 'checked'} style="width:auto;min-height:0"> automatisch aus Cover</label></label>
@@ -453,19 +455,21 @@ function renderForm(id) {
       tags: fd.get('tags').split(',').map((t) => t.trim().toLowerCase()).filter(Boolean),
       published: fd.get('published').trim(), isbn: fd.get('isbn').trim(), cover: fd.get('cover').trim(),
       color: fd.get('autocolor') ? '' : fd.get('color'),
+      favorite: !!fd.get('favorite'),
     };
     if (data.status === 'read' && !data.finished) data.finished = today();
     if (data.status === 'reading' && !data.started) data.started = today();
     if (!data.color && data.cover) data.color = (await coverColor(data.cover)) || '';
-    for (const k of Object.keys(data)) if (data[k] === '' || data[k] == null || (Array.isArray(data[k]) && !data[k].length) || (k === 'rating' && !data[k])) delete data[k];
+    for (const k of Object.keys(data)) if (data[k] === '' || data[k] == null || (Array.isArray(data[k]) && !data[k].length) || (k === 'rating' && !data[k]) || data[k] === false) delete data[k];
     const newId = existing ? existing.id : uniqueId(`${data.author || ''} ${data.title}`);
     form.querySelector('[type=submit]').disabled = true;
     try {
       await save((list) => {
         const i = list.findIndex((x) => x.id === newId);
         if (i >= 0) {
-          const keep = { id: list[i].id, added: list[i].added, progress: list[i].progress, log: list[i].log, source: list[i].source, asin: list[i].asin };
-          for (const k of Object.keys(keep)) if (keep[k] === undefined) delete keep[k];
+          // Felder, die das Formular nicht kennt (Goodreads-ID, Klappentext, Verlauf …), bleiben erhalten
+          const FORM = ['type', 'title', 'author', 'narrator', 'total', 'series', 'status', 'started', 'finished', 'rating', 'review', 'quotes', 'tags', 'published', 'isbn', 'cover', 'color', 'favorite'];
+          const keep = Object.fromEntries(Object.entries(list[i]).filter(([k]) => !FORM.includes(k)));
           list[i] = { ...keep, ...data };
         } else list.push({ id: newId, added: today(), ...data });
         return list;
