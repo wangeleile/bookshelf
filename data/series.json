@@ -1,107 +1,1548 @@
 {
   "_hinweis": "Fehlende Bände je Serie (Schlüssel = Serienname wie im Regal). Nur Bände, die nicht im Regal stehen. Sobald ein Titel im Regal auftaucht, blendet die Seite ihn hier automatisch aus. Zusammengestellt 2026-12 ohne Verlagsdatenbank, bitte bei Fehlern korrigieren.",
-  "Peter Grant": {"author": "Ben Aaronovitch", "more": [
-    {"no": 7, "title": "Die Glocke von Whitechapel"},
-    {"no": 8, "title": "Ein weißer Schwan in Tabernacle Street"},
-    {"no": 9, "title": "Die Silberkammer in der Chancery Lane"}]},
-  "Die dunklen Fälle des Harry Dresden": {"author": "Jim Butcher", "more": [
-    {"no": 14, "title": "Cold Days"}, {"no": 16, "title": "Peace Talks"}, {"no": 17, "title": "Battle Ground"}, {"no": 18, "title": "Twelve Months"}]},
-  "Temeraire": {"author": "Naomi Novik", "more": [{"no": 9, "title": "League of Dragons"}]},
-  "The Lost Fleet": {"author": "Jack Campbell", "more": [
-    {"no": 9, "title": "Guardian"}, {"no": 10, "title": "Steadfast"}, {"no": 11, "title": "Leviathan"},
-    {"no": 12, "title": "Boundless"}, {"no": 13, "title": "Resolute"}, {"no": 14, "title": "Implacable"}]},
-  "Die Chronik des eisernen Druiden": {"author": "Kevin Hearne", "more": [
-    {"no": 6, "title": "Hunted"}, {"no": 7, "title": "Shattered"}, {"no": 8, "title": "Staked"}, {"no": 9, "title": "Scourged"}]},
-  "Monster Hunter International": {"author": "Larry Correia", "more": [
-    {"no": 6, "title": "Monster Hunter Siege"}, {"no": 7, "title": "Monster Hunter Guardian"}, {"no": 8, "title": "Monster Hunter Bloodlines"}]},
-  "Die Königsmörder-Chronik": {"author": "Patrick Rothfuss", "more": [{"no": 2.5, "title": "Die Musik der Stille"}]},
-  "Riyria": {"author": "Michael J. Sullivan", "more": [{"no": 4, "title": "The Disappearance of Winter's Daughter"}]},
-  "Rabenklinge": {"author": "Anthony Ryan", "more": [{"no": 2, "title": "The Black Song"}]},
-  "Der stählerne Bund": {"author": "Anthony Ryan", "more": [{"no": 3, "title": "The Traitor"}]},
-  "The Draconis Memoria": {"author": "Anthony Ryan", "more": [{"no": 2, "title": "The Legion of Flame"}, {"no": 3, "title": "The Empire of Ashes"}]},
-  "Mistborn": {"author": "Brandon Sanderson", "more": [
-    {"no": 2, "title": "The Well of Ascension"}, {"no": 3, "title": "The Hero of Ages"}, {"no": 4, "title": "The Alloy of Law"},
-    {"no": 5, "title": "Shadows of Self"}, {"no": 6, "title": "The Bands of Mourning"}, {"no": 7, "title": "The Lost Metal"}]},
-  "Skyward": {"author": "Brandon Sanderson", "more": [{"no": 2, "title": "Starsight"}, {"no": 3, "title": "Cytonic"}, {"no": 4, "title": "Defiant"}]},
-  "Die Sturmlicht-Chroniken": {"author": "Brandon Sanderson", "more": [{"no": 4, "title": "Rhythm of War"}, {"no": 5, "title": "Wind and Truth"}]},
-  "Dungeon Crawler Carl": {"author": "Matt Dinniman", "more": [{"no": 6, "title": "The Eye of the Bedlam Bride"}, {"no": 7, "title": "This Inevitable Ruin"}]},
-  "He Who Fights with Monsters": {"author": "Shirtaloon", "more": [
-    {"no": 6, "title": "He Who Fights with Monsters 6"}, {"no": 7, "title": "He Who Fights with Monsters 7"}, {"no": 8, "title": "He Who Fights with Monsters 8"},
-    {"no": 9, "title": "He Who Fights with Monsters 9"}, {"no": 10, "title": "He Who Fights with Monsters 10"}, {"no": 11, "title": "He Who Fights with Monsters 11"}]},
-  "Lockwood & Co.": {"author": "Jonathan Stroud", "more": [{"no": 2, "title": "Der wispernde Schädel"}]},
-  "Metro": {"author": "Dmitry Glukhovsky", "more": [{"no": 3, "title": "Metro 2035"}]},
-  "Mercy Thompson": {"author": "Patricia Briggs", "more": [
-    {"no": 2, "title": "Blood Bound"}, {"no": 3, "title": "Iron Kissed"}, {"no": 4, "title": "Bone Crossed"}, {"no": 5, "title": "Silver Borne"},
-    {"no": 6, "title": "River Marked"}, {"no": 7, "title": "Frost Burned"}, {"no": 8, "title": "Night Broken"}, {"no": 10, "title": "Silence Fallen"},
-    {"no": 11, "title": "Storm Cursed"}, {"no": 12, "title": "Smoke Bitten"}, {"no": 13, "title": "Soul Taken"}]},
-  "Night Angel": {"author": "Brent Weeks", "more": [{"no": 3, "title": "Jenseits der Schatten"}, {"no": 4, "title": "The Night Angel Nemesis"}]},
-  "Lightbringer": {"author": "Brent Weeks", "more": [
-    {"no": 1, "title": "The Black Prism"}, {"no": 2, "title": "The Blinding Knife"}, {"no": 3, "title": "The Broken Eye"}, {"no": 4, "title": "The Blood Mirror"}]},
-  "The Hunger Games": {"author": "Suzanne Collins", "more": [
-    {"no": 2, "title": "Catching Fire"}, {"no": 3, "title": "Mockingjay"}, {"no": 0, "title": "The Ballad of Songbirds and Snakes"}, {"no": 0.5, "title": "Sunrise on the Reaping"}]},
-  "Divergent": {"author": "Veronica Roth", "more": [{"no": 2, "title": "Insurgent"}, {"no": 3, "title": "Allegiant"}]},
-  "Dune": {"author": "Frank Herbert", "more": [
-    {"no": 3, "title": "Die Kinder des Wüstenplaneten"}, {"no": 4, "title": "Der Gottkaiser des Wüstenplaneten"},
-    {"no": 5, "title": "Die Ketzer des Wüstenplaneten"}, {"no": 6, "title": "Die Ordensburg des Wüstenplaneten"}]},
-  "Pern": {"author": "Anne McCaffrey", "more": [
-    {"no": 2, "title": "Die Suche der Drachen"}, {"no": 5, "title": "Drachensinger"}, {"no": 7, "title": "Moreta – Die Drachenherrin von Pern"},
-    {"no": 8, "title": "Nerilkas Abenteuer"}, {"no": 10, "title": "Die Renegaten von Pern"}, {"no": 11, "title": "Die Weyr von Pern"}]},
-  "A Song of Ice and Fire": {"author": "George R. R. Martin", "more": [
-    {"no": 2, "title": "A Clash of Kings"}, {"no": 3, "title": "A Storm of Swords"}, {"no": 4, "title": "A Feast for Crows"}]},
-  "The Murderbot Diaries": {"author": "Martha Wells", "more": [
-    {"no": 1, "title": "All Systems Red"}, {"no": 2, "title": "Artificial Condition"}, {"no": 3, "title": "Rogue Protocol"}, {"no": 4, "title": "Exit Strategy"},
-    {"no": 5, "title": "Network Effect"}, {"no": 6, "title": "Fugitive Telemetry"}, {"no": 7, "title": "System Collapse"}]},
-  "Crescent City": {"author": "Sarah J. Maas", "more": [{"no": 2, "title": "House of Sky and Breath"}, {"no": 3, "title": "House of Flame and Shadow"}]},
-  "Shades of Magic": {"author": "V. E. Schwab", "more": [{"no": 1, "title": "A Darker Shade of Magic"}, {"no": 3, "title": "A Conjuring of Light"}]},
-  "The Folk of the Air": {"author": "Holly Black", "more": [{"no": 2, "title": "The Wicked King"}, {"no": 3, "title": "The Queen of Nothing"}]},
-  "Red Rising Trilogy": {"author": "Pierce Brown", "more": [{"no": 2, "title": "Golden Son"}, {"no": 3, "title": "Morning Star"}]},
-  "The Scholomance": {"author": "Naomi Novik", "more": [{"no": 2, "title": "The Last Graduate"}, {"no": 3, "title": "The Golden Enclaves"}]},
-  "The Winternight Trilogy": {"author": "Katherine Arden", "more": [{"no": 2, "title": "The Girl in the Tower"}, {"no": 3, "title": "The Winter of the Witch"}]},
-  "Empirium": {"author": "Claire Legrand", "more": [{"no": 2, "title": "Kingsbane"}, {"no": 3, "title": "Lightbringer"}]},
-  "Sands of Arawiya": {"author": "Hafsah Faizal", "more": [{"no": 2, "title": "We Free the Stars"}]},
-  "The Book of Dust": {"author": "Philip Pullman", "more": [{"no": 2, "title": "The Secret Commonwealth"}, {"no": 3, "title": "The Rose Field"}]},
-  "Legacy of Orïsha": {"author": "Tomi Adeyemi", "more": [{"no": 2, "title": "Children of Virtue and Vengeance"}]},
-  "Realm Breaker": {"author": "Victoria Aveyard", "more": [{"no": 2, "title": "Blade Breaker"}, {"no": 3, "title": "Fate Breaker"}]},
-  "Renegades": {"author": "Marissa Meyer", "more": [{"no": 2, "title": "Archenemies"}, {"no": 3, "title": "Supernova"}]},
-  "Iron Age": {"author": "Angus Watson", "more": [{"no": 2, "title": "Clash of Iron"}, {"no": 3, "title": "Reign of Iron"}]},
-  "Grimnoir Chronicles": {"author": "Larry Correia", "more": [{"no": 2, "title": "Spellbound"}, {"no": 3, "title": "Warbound"}]},
-  "Great Cities": {"author": "N. K. Jemisin", "more": [{"no": 2, "title": "The World We Make"}]},
-  "Imperial Radch": {"author": "Ann Leckie", "more": [{"no": 1, "title": "Die Maschinen"}, {"no": 2, "title": "Das Schwert"}]},
-  "Erebos": {"author": "Ursula Poznanski", "more": [{"no": 2, "title": "Erebos 2"}]},
-  "Alex Stern": {"author": "Leigh Bardugo", "more": [{"no": 2, "title": "Hell Bent"}]},
-  "The Giver": {"author": "Lois Lowry", "more": [{"no": 2, "title": "Gathering Blue"}, {"no": 3, "title": "Messenger"}, {"no": 4, "title": "Son"}]},
-  "Millennium": {"author": "Stieg Larsson", "more": [{"no": 2, "title": "The Girl Who Played with Fire"}, {"no": 3, "title": "The Girl Who Kicked the Hornet's Nest"}]},
-  "The Hitchhiker's Guide to the Galaxy": {"author": "Douglas Adams", "more": [
-    {"no": 2, "title": "The Restaurant at the End of the Universe"}, {"no": 3, "title": "Life, the Universe and Everything"},
-    {"no": 4, "title": "So Long, and Thanks for All the Fish"}, {"no": 5, "title": "Mostly Harmless"}]},
-  "Artemis Fowl": {"author": "Eoin Colfer", "more": [
-    {"no": 1, "title": "Artemis Fowl"}, {"no": 3, "title": "The Eternity Code"}, {"no": 4, "title": "The Opal Deception"}, {"no": 5, "title": "The Lost Colony"},
-    {"no": 6, "title": "The Time Paradox"}, {"no": 7, "title": "The Atlantis Complex"}, {"no": 8, "title": "The Last Guardian"}]},
-  "Robert Langdon": {"author": "Dan Brown", "more": [
-    {"no": 1, "title": "Angels & Demons"}, {"no": 3, "title": "The Lost Symbol"}, {"no": 4, "title": "Inferno"}, {"no": 5, "title": "Origin"}, {"no": 6, "title": "The Secret of Secrets"}]},
-  "Magician": {"author": "Raymond E. Feist", "more": [{"no": 2, "title": "Magician: Master"}, {"no": 3, "title": "Silverthorn"}, {"no": 4, "title": "A Darkness at Sethanon"}]},
-  "Eragon": {"author": "Christopher Paolini", "more": [{"no": 2, "title": "Eragon – Der Auftrag des Ältesten"}, {"no": 3, "title": "Eragon – Die Weisheit des Feuers"}, {"no": 5, "title": "Murtagh"}]},
-  "The Licanius Trilogy": {"author": "James Islington", "more": [{"no": 2, "title": "An Echo of Things to Come"}, {"no": 3, "title": "The Light of All That Falls"}]},
-  "Gereon Rath": {"author": "Volker Kutscher", "more": [
-    {"no": 2, "title": "Der stumme Tod"}, {"no": 3, "title": "Goldstein"}, {"no": 4, "title": "Die Akte Vaterland"}, {"no": 5, "title": "Märzgefallene"},
-    {"no": 6, "title": "Lunapark"}, {"no": 7, "title": "Marlow"}, {"no": 8, "title": "Olympia"}, {"no": 9, "title": "Transatlantik"}, {"no": 10, "title": "Rath"}]},
-  "Cormoran Strike": {"author": "Robert Galbraith", "more": [
-    {"no": 2, "title": "Der Seidenspinner"}, {"no": 3, "title": "Die Ernte des Bösen"}, {"no": 4, "title": "Weißer Tod"}, {"no": 5, "title": "Böses Blut"}, {"no": 6, "title": "Das tiefschwarze Herz"}]},
-  "David Hunter": {"author": "Simon Beckett", "more": [{"no": 3, "title": "Leichenblässe"}, {"no": 5, "title": "Totenfang"}, {"no": 6, "title": "Die Stimme der Toten"}]},
-  "Bill Hodges Trilogy": {"author": "Stephen King", "more": [{"no": 2, "title": "Finders Keepers"}, {"no": 3, "title": "End of Watch"}]},
-  "Der dunkle Turm": {"author": "Stephen King", "more": [
-    {"no": 2, "title": "Der dunkle Turm – Drei"}, {"no": 3, "title": "Der dunkle Turm – tot."}, {"no": 4, "title": "Der dunkle Turm – Glas"},
-    {"no": 5, "title": "Der dunkle Turm – Wolfsmond"}, {"no": 6, "title": "Der dunkle Turm – Susannah"}, {"no": 7, "title": "Der dunkle Turm – Der Turm"}]},
-  "Alex Verus": {"author": "Benedict Jacka", "more": [
-    {"no": 2, "title": "Cursed"}, {"no": 3, "title": "Taken"}, {"no": 4, "title": "Chosen"}, {"no": 5, "title": "Hidden"}, {"no": 6, "title": "Veiled"},
-    {"no": 7, "title": "Burned"}, {"no": 8, "title": "Bound"}, {"no": 9, "title": "Marked"}, {"no": 10, "title": "Fallen"}, {"no": 11, "title": "Forged"}, {"no": 12, "title": "Risen"}]},
-  "The Interdependency": {"author": "John Scalzi", "more": [{"no": 2, "title": "The Consuming Fire"}, {"no": 3, "title": "The Last Emperox"}]},
-  "Krieg der Klone": {"author": "John Scalzi", "more": [{"no": 2, "title": "Geisterbrigaden"}, {"no": 3, "title": "Die letzte Kolonie"}, {"no": 4, "title": "Zoes Geschichte"}]},
-  "Chtorr": {"author": "David Gerrold", "more": [{"no": 3, "title": "A Rage for Revenge"}, {"no": 4, "title": "A Season for Slaughter"}]},
-  "Erdsee Zyklus": {"author": "Ursula K. Le Guin", "more": [
-    {"no": 2, "title": "The Tombs of Atuan"}, {"no": 3, "title": "The Farthest Shore"}, {"no": 4, "title": "Tehanu"}, {"no": 5, "title": "Tales from Earthsea"}, {"no": 6, "title": "The Other Wind"}]},
-  "Die Spiegelreisenden": {"author": "Christelle Dabos", "more": [
-    {"no": 2, "title": "Die Verschwundenen vom Mondscheinpalast"}, {"no": 3, "title": "Das Gedächtnis von Babel"}, {"no": 4, "title": "Im Sturm der Echos"}]},
-  "Die Chroniken von Hara": {"author": "Alexey Pehov", "more": [{"no": 2, "title": "Blitz"}, {"no": 3, "title": "Donner"}, {"no": 4, "title": "Sturm"}]},
-  "Die Chroniken von Siala": {"author": "Alexey Pehov", "more": [{"no": 2, "title": "Schattenstürmer"}, {"no": 3, "title": "Schattentänzer"}]}
+  "Peter Grant": {
+    "author": "Ben Aaronovitch",
+    "more": [
+      {
+        "no": 7,
+        "title": "Die Glocke von Whitechapel"
+      },
+      {
+        "no": 8,
+        "title": "Ein weißer Schwan in Tabernacle Street"
+      },
+      {
+        "no": 9,
+        "title": "Die Silberkammer in der Chancery Lane"
+      }
+    ]
+  },
+  "Die dunklen Fälle des Harry Dresden": {
+    "author": "Jim Butcher",
+    "more": [
+      {
+        "no": 14,
+        "title": "Cold Days"
+      },
+      {
+        "no": 16,
+        "title": "Peace Talks"
+      },
+      {
+        "no": 17,
+        "title": "Battle Ground"
+      },
+      {
+        "no": 18,
+        "title": "Twelve Months"
+      }
+    ]
+  },
+  "Temeraire": {
+    "author": "Naomi Novik",
+    "more": [
+      {
+        "no": 9,
+        "title": "League of Dragons"
+      }
+    ]
+  },
+  "The Lost Fleet": {
+    "author": "Jack Campbell",
+    "more": [
+      {
+        "no": 9,
+        "title": "Guardian"
+      },
+      {
+        "no": 10,
+        "title": "Steadfast"
+      },
+      {
+        "no": 11,
+        "title": "Leviathan"
+      },
+      {
+        "no": 12,
+        "title": "Boundless"
+      },
+      {
+        "no": 13,
+        "title": "Resolute"
+      },
+      {
+        "no": 14,
+        "title": "Implacable"
+      }
+    ]
+  },
+  "Die Chronik des eisernen Druiden": {
+    "author": "Kevin Hearne",
+    "more": [
+      {
+        "no": 6,
+        "title": "Hunted"
+      },
+      {
+        "no": 7,
+        "title": "Shattered"
+      },
+      {
+        "no": 8,
+        "title": "Staked"
+      },
+      {
+        "no": 9,
+        "title": "Scourged"
+      }
+    ]
+  },
+  "Monster Hunter International": {
+    "author": "Larry Correia",
+    "more": [
+      {
+        "no": 6,
+        "title": "Monster Hunter Siege"
+      },
+      {
+        "no": 7,
+        "title": "Monster Hunter Guardian"
+      },
+      {
+        "no": 8,
+        "title": "Monster Hunter Bloodlines"
+      }
+    ]
+  },
+  "Die Königsmörder-Chronik": {
+    "author": "Patrick Rothfuss",
+    "more": [
+      {
+        "no": 2.5,
+        "title": "Die Musik der Stille"
+      }
+    ]
+  },
+  "Riyria": {
+    "author": "Michael J. Sullivan",
+    "more": [
+      {
+        "no": 4,
+        "title": "The Disappearance of Winter's Daughter"
+      }
+    ]
+  },
+  "Rabenklinge": {
+    "author": "Anthony Ryan",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Black Song"
+      }
+    ]
+  },
+  "Der stählerne Bund": {
+    "author": "Anthony Ryan",
+    "more": [
+      {
+        "no": 3,
+        "title": "The Traitor"
+      }
+    ]
+  },
+  "The Draconis Memoria": {
+    "author": "Anthony Ryan",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Legion of Flame"
+      },
+      {
+        "no": 3,
+        "title": "The Empire of Ashes"
+      }
+    ]
+  },
+  "Mistborn": {
+    "author": "Brandon Sanderson",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Well of Ascension"
+      },
+      {
+        "no": 3,
+        "title": "The Hero of Ages"
+      },
+      {
+        "no": 4,
+        "title": "The Alloy of Law"
+      },
+      {
+        "no": 5,
+        "title": "Shadows of Self"
+      },
+      {
+        "no": 6,
+        "title": "The Bands of Mourning"
+      },
+      {
+        "no": 7,
+        "title": "The Lost Metal"
+      }
+    ]
+  },
+  "Skyward": {
+    "author": "Brandon Sanderson",
+    "more": [
+      {
+        "no": 2,
+        "title": "Starsight"
+      },
+      {
+        "no": 3,
+        "title": "Cytonic"
+      },
+      {
+        "no": 4,
+        "title": "Defiant"
+      }
+    ]
+  },
+  "Die Sturmlicht-Chroniken": {
+    "author": "Brandon Sanderson",
+    "more": [
+      {
+        "no": 4,
+        "title": "Rhythm of War"
+      },
+      {
+        "no": 5,
+        "title": "Wind and Truth"
+      }
+    ]
+  },
+  "Dungeon Crawler Carl": {
+    "author": "Matt Dinniman",
+    "more": [
+      {
+        "no": 6,
+        "title": "The Eye of the Bedlam Bride"
+      },
+      {
+        "no": 7,
+        "title": "This Inevitable Ruin"
+      }
+    ]
+  },
+  "He Who Fights with Monsters": {
+    "author": "Shirtaloon",
+    "more": [
+      {
+        "no": 6,
+        "title": "He Who Fights with Monsters 6"
+      },
+      {
+        "no": 7,
+        "title": "He Who Fights with Monsters 7"
+      },
+      {
+        "no": 8,
+        "title": "He Who Fights with Monsters 8"
+      },
+      {
+        "no": 9,
+        "title": "He Who Fights with Monsters 9"
+      },
+      {
+        "no": 10,
+        "title": "He Who Fights with Monsters 10"
+      },
+      {
+        "no": 11,
+        "title": "He Who Fights with Monsters 11"
+      }
+    ]
+  },
+  "Lockwood & Co.": {
+    "author": "Jonathan Stroud",
+    "more": [
+      {
+        "no": 2,
+        "title": "Der wispernde Schädel"
+      }
+    ]
+  },
+  "Metro": {
+    "author": "Dmitry Glukhovsky",
+    "more": [
+      {
+        "no": 3,
+        "title": "Metro 2035"
+      }
+    ]
+  },
+  "Mercy Thompson": {
+    "author": "Patricia Briggs",
+    "more": [
+      {
+        "no": 2,
+        "title": "Blood Bound"
+      },
+      {
+        "no": 3,
+        "title": "Iron Kissed"
+      },
+      {
+        "no": 4,
+        "title": "Bone Crossed"
+      },
+      {
+        "no": 5,
+        "title": "Silver Borne"
+      },
+      {
+        "no": 6,
+        "title": "River Marked"
+      },
+      {
+        "no": 7,
+        "title": "Frost Burned"
+      },
+      {
+        "no": 8,
+        "title": "Night Broken"
+      },
+      {
+        "no": 10,
+        "title": "Silence Fallen"
+      },
+      {
+        "no": 11,
+        "title": "Storm Cursed"
+      },
+      {
+        "no": 12,
+        "title": "Smoke Bitten"
+      },
+      {
+        "no": 13,
+        "title": "Soul Taken"
+      }
+    ]
+  },
+  "Night Angel": {
+    "author": "Brent Weeks",
+    "more": [
+      {
+        "no": 3,
+        "title": "Jenseits der Schatten"
+      },
+      {
+        "no": 4,
+        "title": "The Night Angel Nemesis"
+      }
+    ]
+  },
+  "Lightbringer": {
+    "author": "Brent Weeks",
+    "more": [
+      {
+        "no": 1,
+        "title": "The Black Prism"
+      },
+      {
+        "no": 2,
+        "title": "The Blinding Knife"
+      },
+      {
+        "no": 3,
+        "title": "The Broken Eye"
+      },
+      {
+        "no": 4,
+        "title": "The Blood Mirror"
+      }
+    ]
+  },
+  "The Hunger Games": {
+    "author": "Suzanne Collins",
+    "more": [
+      {
+        "no": 2,
+        "title": "Catching Fire"
+      },
+      {
+        "no": 3,
+        "title": "Mockingjay"
+      },
+      {
+        "no": 0,
+        "title": "The Ballad of Songbirds and Snakes"
+      },
+      {
+        "no": 0.5,
+        "title": "Sunrise on the Reaping"
+      }
+    ]
+  },
+  "Divergent": {
+    "author": "Veronica Roth",
+    "more": [
+      {
+        "no": 2,
+        "title": "Insurgent"
+      },
+      {
+        "no": 3,
+        "title": "Allegiant"
+      }
+    ]
+  },
+  "Dune": {
+    "author": "Frank Herbert",
+    "more": [
+      {
+        "no": 3,
+        "title": "Die Kinder des Wüstenplaneten"
+      },
+      {
+        "no": 4,
+        "title": "Der Gottkaiser des Wüstenplaneten"
+      },
+      {
+        "no": 5,
+        "title": "Die Ketzer des Wüstenplaneten"
+      },
+      {
+        "no": 6,
+        "title": "Die Ordensburg des Wüstenplaneten"
+      }
+    ]
+  },
+  "Pern": {
+    "author": "Anne McCaffrey",
+    "more": [
+      {
+        "no": 2,
+        "title": "Die Suche der Drachen"
+      },
+      {
+        "no": 5,
+        "title": "Drachensinger"
+      },
+      {
+        "no": 7,
+        "title": "Moreta – Die Drachenherrin von Pern"
+      },
+      {
+        "no": 8,
+        "title": "Nerilkas Abenteuer"
+      },
+      {
+        "no": 10,
+        "title": "Die Renegaten von Pern"
+      },
+      {
+        "no": 11,
+        "title": "Die Weyr von Pern"
+      }
+    ]
+  },
+  "A Song of Ice and Fire": {
+    "author": "George R. R. Martin",
+    "more": [
+      {
+        "no": 2,
+        "title": "A Clash of Kings"
+      },
+      {
+        "no": 3,
+        "title": "A Storm of Swords"
+      },
+      {
+        "no": 4,
+        "title": "A Feast for Crows"
+      }
+    ]
+  },
+  "The Murderbot Diaries": {
+    "author": "Martha Wells",
+    "more": [
+      {
+        "no": 1,
+        "title": "All Systems Red"
+      },
+      {
+        "no": 2,
+        "title": "Artificial Condition"
+      },
+      {
+        "no": 3,
+        "title": "Rogue Protocol"
+      },
+      {
+        "no": 4,
+        "title": "Exit Strategy"
+      },
+      {
+        "no": 5,
+        "title": "Network Effect"
+      },
+      {
+        "no": 6,
+        "title": "Fugitive Telemetry"
+      },
+      {
+        "no": 7,
+        "title": "System Collapse"
+      }
+    ]
+  },
+  "Crescent City": {
+    "author": "Sarah J. Maas",
+    "more": [
+      {
+        "no": 2,
+        "title": "House of Sky and Breath"
+      },
+      {
+        "no": 3,
+        "title": "House of Flame and Shadow"
+      }
+    ]
+  },
+  "Shades of Magic": {
+    "author": "V. E. Schwab",
+    "more": [
+      {
+        "no": 1,
+        "title": "A Darker Shade of Magic"
+      },
+      {
+        "no": 3,
+        "title": "A Conjuring of Light"
+      }
+    ]
+  },
+  "The Folk of the Air": {
+    "author": "Holly Black",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Wicked King"
+      },
+      {
+        "no": 3,
+        "title": "The Queen of Nothing"
+      }
+    ]
+  },
+  "Red Rising Trilogy": {
+    "author": "Pierce Brown",
+    "more": [
+      {
+        "no": 2,
+        "title": "Golden Son"
+      },
+      {
+        "no": 3,
+        "title": "Morning Star"
+      }
+    ]
+  },
+  "The Scholomance": {
+    "author": "Naomi Novik",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Last Graduate"
+      },
+      {
+        "no": 3,
+        "title": "The Golden Enclaves"
+      }
+    ]
+  },
+  "The Winternight Trilogy": {
+    "author": "Katherine Arden",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Girl in the Tower"
+      },
+      {
+        "no": 3,
+        "title": "The Winter of the Witch"
+      }
+    ]
+  },
+  "Empirium": {
+    "author": "Claire Legrand",
+    "more": [
+      {
+        "no": 2,
+        "title": "Kingsbane"
+      },
+      {
+        "no": 3,
+        "title": "Lightbringer"
+      }
+    ]
+  },
+  "Sands of Arawiya": {
+    "author": "Hafsah Faizal",
+    "more": [
+      {
+        "no": 2,
+        "title": "We Free the Stars"
+      }
+    ]
+  },
+  "The Book of Dust": {
+    "author": "Philip Pullman",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Secret Commonwealth"
+      },
+      {
+        "no": 3,
+        "title": "The Rose Field"
+      }
+    ]
+  },
+  "Legacy of Orïsha": {
+    "author": "Tomi Adeyemi",
+    "more": [
+      {
+        "no": 2,
+        "title": "Children of Virtue and Vengeance"
+      }
+    ]
+  },
+  "Realm Breaker": {
+    "author": "Victoria Aveyard",
+    "more": [
+      {
+        "no": 2,
+        "title": "Blade Breaker"
+      },
+      {
+        "no": 3,
+        "title": "Fate Breaker"
+      }
+    ]
+  },
+  "Renegades": {
+    "author": "Marissa Meyer",
+    "more": [
+      {
+        "no": 2,
+        "title": "Archenemies"
+      },
+      {
+        "no": 3,
+        "title": "Supernova"
+      }
+    ]
+  },
+  "Iron Age": {
+    "author": "Angus Watson",
+    "more": [
+      {
+        "no": 2,
+        "title": "Clash of Iron"
+      },
+      {
+        "no": 3,
+        "title": "Reign of Iron"
+      }
+    ]
+  },
+  "Grimnoir Chronicles": {
+    "author": "Larry Correia",
+    "more": [
+      {
+        "no": 2,
+        "title": "Spellbound"
+      },
+      {
+        "no": 3,
+        "title": "Warbound"
+      }
+    ]
+  },
+  "Great Cities": {
+    "author": "N. K. Jemisin",
+    "more": [
+      {
+        "no": 2,
+        "title": "The World We Make"
+      }
+    ]
+  },
+  "Imperial Radch": {
+    "author": "Ann Leckie",
+    "more": [
+      {
+        "no": 1,
+        "title": "Die Maschinen"
+      },
+      {
+        "no": 2,
+        "title": "Das Schwert"
+      }
+    ]
+  },
+  "Erebos": {
+    "author": "Ursula Poznanski",
+    "more": [
+      {
+        "no": 2,
+        "title": "Erebos 2"
+      }
+    ]
+  },
+  "Alex Stern": {
+    "author": "Leigh Bardugo",
+    "more": [
+      {
+        "no": 2,
+        "title": "Hell Bent"
+      }
+    ]
+  },
+  "The Giver": {
+    "author": "Lois Lowry",
+    "more": [
+      {
+        "no": 2,
+        "title": "Gathering Blue"
+      },
+      {
+        "no": 3,
+        "title": "Messenger"
+      },
+      {
+        "no": 4,
+        "title": "Son"
+      }
+    ]
+  },
+  "Millennium": {
+    "author": "Stieg Larsson",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Girl Who Played with Fire"
+      },
+      {
+        "no": 3,
+        "title": "The Girl Who Kicked the Hornet's Nest"
+      }
+    ]
+  },
+  "The Hitchhiker's Guide to the Galaxy": {
+    "author": "Douglas Adams",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Restaurant at the End of the Universe"
+      },
+      {
+        "no": 3,
+        "title": "Life, the Universe and Everything"
+      },
+      {
+        "no": 4,
+        "title": "So Long, and Thanks for All the Fish"
+      },
+      {
+        "no": 5,
+        "title": "Mostly Harmless"
+      }
+    ]
+  },
+  "Artemis Fowl": {
+    "author": "Eoin Colfer",
+    "more": [
+      {
+        "no": 1,
+        "title": "Artemis Fowl"
+      },
+      {
+        "no": 3,
+        "title": "The Eternity Code"
+      },
+      {
+        "no": 4,
+        "title": "The Opal Deception"
+      },
+      {
+        "no": 5,
+        "title": "The Lost Colony"
+      },
+      {
+        "no": 6,
+        "title": "The Time Paradox"
+      },
+      {
+        "no": 7,
+        "title": "The Atlantis Complex"
+      },
+      {
+        "no": 8,
+        "title": "The Last Guardian"
+      }
+    ]
+  },
+  "Robert Langdon": {
+    "author": "Dan Brown",
+    "more": [
+      {
+        "no": 1,
+        "title": "Angels & Demons"
+      },
+      {
+        "no": 3,
+        "title": "The Lost Symbol"
+      },
+      {
+        "no": 4,
+        "title": "Inferno"
+      },
+      {
+        "no": 5,
+        "title": "Origin"
+      },
+      {
+        "no": 6,
+        "title": "The Secret of Secrets"
+      }
+    ]
+  },
+  "Magician": {
+    "author": "Raymond E. Feist",
+    "more": [
+      {
+        "no": 2,
+        "title": "Magician: Master"
+      },
+      {
+        "no": 3,
+        "title": "Silverthorn"
+      },
+      {
+        "no": 4,
+        "title": "A Darkness at Sethanon"
+      }
+    ]
+  },
+  "Eragon": {
+    "author": "Christopher Paolini",
+    "more": [
+      {
+        "no": 2,
+        "title": "Eragon – Der Auftrag des Ältesten"
+      },
+      {
+        "no": 3,
+        "title": "Eragon – Die Weisheit des Feuers"
+      },
+      {
+        "no": 5,
+        "title": "Murtagh"
+      }
+    ]
+  },
+  "The Licanius Trilogy": {
+    "author": "James Islington",
+    "more": [
+      {
+        "no": 2,
+        "title": "An Echo of Things to Come"
+      },
+      {
+        "no": 3,
+        "title": "The Light of All That Falls"
+      }
+    ]
+  },
+  "Gereon Rath": {
+    "author": "Volker Kutscher",
+    "more": [
+      {
+        "no": 2,
+        "title": "Der stumme Tod"
+      },
+      {
+        "no": 3,
+        "title": "Goldstein"
+      },
+      {
+        "no": 4,
+        "title": "Die Akte Vaterland"
+      },
+      {
+        "no": 5,
+        "title": "Märzgefallene"
+      },
+      {
+        "no": 6,
+        "title": "Lunapark"
+      },
+      {
+        "no": 7,
+        "title": "Marlow"
+      },
+      {
+        "no": 8,
+        "title": "Olympia"
+      },
+      {
+        "no": 9,
+        "title": "Transatlantik"
+      },
+      {
+        "no": 10,
+        "title": "Rath"
+      }
+    ]
+  },
+  "Cormoran Strike": {
+    "author": "Robert Galbraith",
+    "more": [
+      {
+        "no": 2,
+        "title": "Der Seidenspinner"
+      },
+      {
+        "no": 3,
+        "title": "Die Ernte des Bösen"
+      },
+      {
+        "no": 4,
+        "title": "Weißer Tod"
+      },
+      {
+        "no": 5,
+        "title": "Böses Blut"
+      },
+      {
+        "no": 6,
+        "title": "Das tiefschwarze Herz"
+      }
+    ]
+  },
+  "David Hunter": {
+    "author": "Simon Beckett",
+    "more": [
+      {
+        "no": 3,
+        "title": "Leichenblässe"
+      },
+      {
+        "no": 5,
+        "title": "Totenfang"
+      },
+      {
+        "no": 6,
+        "title": "Die Stimme der Toten"
+      }
+    ]
+  },
+  "Bill Hodges Trilogy": {
+    "author": "Stephen King",
+    "more": [
+      {
+        "no": 2,
+        "title": "Finders Keepers"
+      },
+      {
+        "no": 3,
+        "title": "End of Watch"
+      }
+    ]
+  },
+  "Der dunkle Turm": {
+    "author": "Stephen King",
+    "more": [
+      {
+        "no": 2,
+        "title": "Der dunkle Turm – Drei"
+      },
+      {
+        "no": 3,
+        "title": "Der dunkle Turm – tot."
+      },
+      {
+        "no": 4,
+        "title": "Der dunkle Turm – Glas"
+      },
+      {
+        "no": 5,
+        "title": "Der dunkle Turm – Wolfsmond"
+      },
+      {
+        "no": 6,
+        "title": "Der dunkle Turm – Susannah"
+      },
+      {
+        "no": 7,
+        "title": "Der dunkle Turm – Der Turm"
+      }
+    ]
+  },
+  "Alex Verus": {
+    "author": "Benedict Jacka",
+    "more": [
+      {
+        "no": 2,
+        "title": "Cursed"
+      },
+      {
+        "no": 3,
+        "title": "Taken"
+      },
+      {
+        "no": 4,
+        "title": "Chosen"
+      },
+      {
+        "no": 5,
+        "title": "Hidden"
+      },
+      {
+        "no": 6,
+        "title": "Veiled"
+      },
+      {
+        "no": 7,
+        "title": "Burned"
+      },
+      {
+        "no": 8,
+        "title": "Bound"
+      },
+      {
+        "no": 9,
+        "title": "Marked"
+      },
+      {
+        "no": 10,
+        "title": "Fallen"
+      },
+      {
+        "no": 11,
+        "title": "Forged"
+      },
+      {
+        "no": 12,
+        "title": "Risen"
+      }
+    ]
+  },
+  "The Interdependency": {
+    "author": "John Scalzi",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Consuming Fire"
+      },
+      {
+        "no": 3,
+        "title": "The Last Emperox"
+      }
+    ]
+  },
+  "Krieg der Klone": {
+    "author": "John Scalzi",
+    "more": [
+      {
+        "no": 2,
+        "title": "Geisterbrigaden"
+      },
+      {
+        "no": 3,
+        "title": "Die letzte Kolonie"
+      },
+      {
+        "no": 4,
+        "title": "Zoes Geschichte"
+      }
+    ]
+  },
+  "Chtorr": {
+    "author": "David Gerrold",
+    "more": [
+      {
+        "no": 3,
+        "title": "A Rage for Revenge"
+      },
+      {
+        "no": 4,
+        "title": "A Season for Slaughter"
+      }
+    ]
+  },
+  "Erdsee Zyklus": {
+    "author": "Ursula K. Le Guin",
+    "more": [
+      {
+        "no": 2,
+        "title": "The Tombs of Atuan"
+      },
+      {
+        "no": 3,
+        "title": "The Farthest Shore"
+      },
+      {
+        "no": 4,
+        "title": "Tehanu"
+      },
+      {
+        "no": 5,
+        "title": "Tales from Earthsea"
+      },
+      {
+        "no": 6,
+        "title": "The Other Wind"
+      }
+    ]
+  },
+  "Die Spiegelreisenden": {
+    "author": "Christelle Dabos",
+    "more": [
+      {
+        "no": 2,
+        "title": "Die Verschwundenen vom Mondscheinpalast"
+      },
+      {
+        "no": 3,
+        "title": "Das Gedächtnis von Babel"
+      },
+      {
+        "no": 4,
+        "title": "Im Sturm der Echos"
+      }
+    ]
+  },
+  "Die Chroniken von Hara": {
+    "author": "Alexey Pehov",
+    "more": [
+      {
+        "no": 2,
+        "title": "Blitz"
+      },
+      {
+        "no": 3,
+        "title": "Donner"
+      },
+      {
+        "no": 4,
+        "title": "Sturm"
+      }
+    ]
+  },
+  "Die Chroniken von Siala": {
+    "author": "Alexey Pehov",
+    "more": [
+      {
+        "no": 2,
+        "title": "Schattenstürmer"
+      },
+      {
+        "no": 3,
+        "title": "Schattentänzer"
+      }
+    ]
+  },
+  "Scheibenwelt": {
+    "author": "Terry Pratchett",
+    "quelle": "kino.de, Scheibenwelt-Reihenfolge (2024)",
+    "more": [
+      {
+        "no": 1,
+        "title": "Die Farben der Magie"
+      },
+      {
+        "no": 2,
+        "title": "Das Licht der Fantasie",
+        "alt": [
+          "Das Licht der Phantasie"
+        ]
+      },
+      {
+        "no": 3,
+        "title": "Das Erbe des Zauberers"
+      },
+      {
+        "no": 4,
+        "title": "Gevatter Tod"
+      },
+      {
+        "no": 5,
+        "title": "Der Zauberhut"
+      },
+      {
+        "no": 6,
+        "title": "MacBest"
+      },
+      {
+        "no": 7,
+        "title": "Pyramiden"
+      },
+      {
+        "no": 8,
+        "title": "Wachen! Wachen!",
+        "alt": [
+          "Guards! Guards!"
+        ]
+      },
+      {
+        "no": 9,
+        "title": "Eric"
+      },
+      {
+        "no": 10,
+        "title": "Voll im Bilde"
+      },
+      {
+        "no": 11,
+        "title": "Alles Sense"
+      },
+      {
+        "no": 12,
+        "title": "Total verhext"
+      },
+      {
+        "no": 13,
+        "title": "Einfach göttlich"
+      },
+      {
+        "no": 14,
+        "title": "Lords und Ladies"
+      },
+      {
+        "no": 15,
+        "title": "Helle Barden"
+      },
+      {
+        "no": 16,
+        "title": "Rollende Steine"
+      },
+      {
+        "no": 17,
+        "title": "Echt zauberhaft"
+      },
+      {
+        "no": 18,
+        "title": "Mummenschanz"
+      },
+      {
+        "no": 19,
+        "title": "Hohle Köpfe"
+      },
+      {
+        "no": 20,
+        "title": "Schweinsgalopp"
+      },
+      {
+        "no": 21,
+        "title": "Fliegende Fetzen"
+      },
+      {
+        "no": 22,
+        "title": "Heiße Hüpfer"
+      },
+      {
+        "no": 23,
+        "title": "Ruhig Blut!"
+      },
+      {
+        "no": 24,
+        "title": "Der fünfte Elefant"
+      },
+      {
+        "no": 25,
+        "title": "Die volle Wahrheit"
+      },
+      {
+        "no": 26,
+        "title": "Der Zeitdieb"
+      },
+      {
+        "no": 27,
+        "title": "Wahre Helden"
+      },
+      {
+        "no": 28,
+        "title": "Maurice, der Kater"
+      },
+      {
+        "no": 29,
+        "title": "Die Nachtwächter",
+        "alt": [
+          "Night Watch"
+        ]
+      },
+      {
+        "no": 30,
+        "title": "Kleine freie Männer"
+      },
+      {
+        "no": 31,
+        "title": "Weiberregiment"
+      },
+      {
+        "no": 32,
+        "title": "Ein Hut voller Sterne"
+      },
+      {
+        "no": 33,
+        "title": "Ab die Post",
+        "alt": [
+          "Going Postal"
+        ]
+      },
+      {
+        "no": 34,
+        "title": "Klonk!"
+      },
+      {
+        "no": 35,
+        "title": "Der Winterschmied"
+      },
+      {
+        "no": 36,
+        "title": "Schöne Scheine"
+      },
+      {
+        "no": 37,
+        "title": "Der Club der unsichtbaren Gelehrten"
+      },
+      {
+        "no": 38,
+        "title": "Das Mitternachtskleid"
+      },
+      {
+        "no": 39,
+        "title": "Steife Prise"
+      },
+      {
+        "no": 40,
+        "title": "Toller Dampf voraus"
+      },
+      {
+        "no": 41,
+        "title": "Die Krone des Schäfers"
+      }
+    ]
+  },
+  "Vorkosigan Saga": {
+    "author": "Lois McMaster Bujold",
+    "quelle": "buechertreff.de Barrayar-Reihenfolge; Bände 15–17 nicht auf Deutsch",
+    "more": [
+      {
+        "no": 1,
+        "title": "Die Quaddies von Cay Habitat"
+      },
+      {
+        "no": 2,
+        "title": "Die Scherben der Ehre",
+        "alt": [
+          "Scherben der Ehre",
+          "Cordelias Ehre"
+        ]
+      },
+      {
+        "no": 3,
+        "title": "Barrayar",
+        "alt": [
+          "Cordelias Ehre"
+        ]
+      },
+      {
+        "no": 4,
+        "title": "Der Kadett"
+      },
+      {
+        "no": 5,
+        "title": "Der Prinz und der Söldner"
+      },
+      {
+        "no": 6,
+        "title": "Cetaganda"
+      },
+      {
+        "no": 7,
+        "title": "Ethan von Athos"
+      },
+      {
+        "no": 8,
+        "title": "Grenzen der Unendlichkeit"
+      },
+      {
+        "no": 9,
+        "title": "Waffenbrüder"
+      },
+      {
+        "no": 10,
+        "title": "Spiegeltanz"
+      },
+      {
+        "no": 11,
+        "title": "Viren des Vergessens"
+      },
+      {
+        "no": 12,
+        "title": "Komarr"
+      },
+      {
+        "no": 13,
+        "title": "Botschafter des Imperiums",
+        "alt": [
+          "Barrayar: Der Botschafter"
+        ]
+      },
+      {
+        "no": 14,
+        "title": "Diplomatische Verwicklungen",
+        "alt": [
+          "Barrayar: Der Botschafter"
+        ]
+      },
+      {
+        "no": 15,
+        "title": "Captain Vorpatril's Alliance"
+      },
+      {
+        "no": 16,
+        "title": "CryoBurn"
+      },
+      {
+        "no": 17,
+        "title": "Gentleman Jole and the Red Queen"
+      }
+    ]
+  },
+  "Der dreizehnte Paladin": {
+    "author": "Torsten Weitze",
+    "quelle": "buechertreff.de",
+    "more": [
+      {
+        "no": 1,
+        "title": "Ahren",
+        "year": 2017
+      },
+      {
+        "no": 2,
+        "title": "Die Ernennung",
+        "year": 2017
+      },
+      {
+        "no": 3,
+        "title": "Die Eherne Stadt",
+        "year": 2017
+      },
+      {
+        "no": 4,
+        "title": "Die Schlafende Mutter",
+        "year": 2018
+      },
+      {
+        "no": 5,
+        "title": "Die Inseln der Klingensee",
+        "year": 2018
+      },
+      {
+        "no": 6,
+        "title": "Der Kampf um Hjalgar",
+        "year": 2019
+      },
+      {
+        "no": 7,
+        "title": "Im Ewigen Reich",
+        "year": 2019
+      },
+      {
+        "no": 8,
+        "title": "Der Vater des Berges",
+        "year": 2020
+      },
+      {
+        "no": 9,
+        "title": "Im Herzen des Wutwaldes",
+        "year": 2020
+      },
+      {
+        "no": 10,
+        "title": "Das grüne Meer",
+        "year": 2021
+      },
+      {
+        "no": 11,
+        "title": "Die Stadt der Schurken",
+        "year": 2021
+      },
+      {
+        "no": 12,
+        "title": "Die Ewigkeit des Eises",
+        "year": 2022
+      },
+      {
+        "no": 13,
+        "title": "Widersacher",
+        "year": 2023
+      }
+    ]
+  },
+  "Nebula Convicto": {
+    "author": "Torsten Weitze",
+    "quelle": "buechertreff.de",
+    "more": [
+      {
+        "no": 0,
+        "title": "Miss O'Shea und der Löwe von Boston",
+        "year": 2023
+      },
+      {
+        "no": 0,
+        "title": "Miss O'Shea und der Zorn der Banshee",
+        "year": 2023
+      },
+      {
+        "no": 0,
+        "title": "Miss O'Shea und die Drachen von Hongkong",
+        "year": 2024
+      },
+      {
+        "no": 0,
+        "title": "Miss O'Shea und der Sohn des Meeres",
+        "year": 2024
+      }
+    ]
+  },
+  "Sturmfels-Akademie": {
+    "author": "Torsten Weitze",
+    "quelle": "buechertreff.de (Die streitenden Götter: Prinz von Staub und Schatten)",
+    "more": [
+      {
+        "no": 6,
+        "title": "Heimkehr",
+        "year": 2026
+      },
+      {
+        "no": 7,
+        "title": "Widerstand",
+        "year": 2026
+      },
+      {
+        "no": 8,
+        "title": "Hoffnung",
+        "year": 2026
+      }
+    ]
+  }
 }

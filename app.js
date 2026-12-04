@@ -390,7 +390,8 @@ function missingSeriesHtml(name, list) {
   const info = seriesInfo[name];
   if (!info?.more?.length) return '';
   const own = allBooks.filter((b) => seriesName(b) === name).map((b) => fold(b.title));
-  const more = info.more.filter((v) => !own.some((t) => t === fold(v.title) || t.startsWith(fold(v.title) + ':')))
+  const names = (v) => [v.title, ...(v.alt || [])].map(fold);
+  const more = info.more.filter((v) => !own.some((t) => names(v).some((n) => t === n || t.startsWith(n + ':') || t.split(' / ').includes(n))))
     .sort((a, b) => (a.no ?? 999) - (b.no ?? 999));
   if (!more.length) return '';
   const author = info.author || list[0]?.author || '';
