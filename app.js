@@ -326,7 +326,7 @@ function renderDetail(id) {
           ${row('Typ', isAudio(b) ? 'Hörbuch' : 'Buch')}
           ${row('Autor:in', b.author ? `<a href="#/a/${encodeURIComponent(b.author)}">${esc(b.author)}</a>${b.published ? ` (${esc(b.published)})` : ''}` : '')}
           ${row('Gelesen von', esc(b.narrator))}
-          ${row('Serie', esc(b.series))}
+          ${row('Serie', seriesRow(b))}
           ${row('Status', STATUS[b.status]?.long)}
           ${row('Hinzugefügt', yearLink(b.added))}
           ${row('Angefangen', yearLink(b.started))}
@@ -358,6 +358,29 @@ function renderDetail(id) {
     </div>`;
   app.querySelectorAll('[data-jump]').forEach((a) => a.addEventListener('click', () => document.getElementById(a.dataset.jump)?.scrollIntoView({ behavior: 'smooth' })));
   if (canEdit()) bindQuickTrack(b);
+}
+
+// Serien: "Name #3" → Name + Bandnummer; Ausgabe-Zusätze ignorieren
+function seriesName(b) {
+  return String(b.series || '').replace(/\s*#[\d.]+(\s*[-–]\s*[\d.]+)?\s*$/, '').replace(/\s*[([](German|Deutsche) Edition[)\]]/i, '').trim();
+}
+function seriesNo(b) {
+  const m = String(b.series || '').match(/#([\d.]+)/);
+  return m ? parseFloat(m[1]) : null;
+}
+function seriesRow(b) {
+  const name = seriesName(b);
+  if (!name) return '';
+  const n = books.filter((x) => seriesName(x) === name).length;
+  const no = seriesNo(b);
+  return `<a href="#/s/${encodeURIComponent(name)}">${esc(name)}</a>${no != null ? `, Band ${esc(String(no).replace('.', ','))}` : ''} <span class="muted">· ${n} Titel im Regal</span>`;
+}
+function renderSeries(name) {
+  const list = books.filter((b) => seriesName(b) === name).sort((a, b) => (seriesNo(a) ?? 999) - (seriesNo(b) ?? 999) || (a.finished || a.added || '').localeCompare(b.finished || b.added || '') || a.title.localeCompare(b.title));
+  const done = list.filter((b) => b.status === 'read').length;
+  app.innerHTML = `<h1>Serie: ${esc(name)}</h1>
+    <p class="muted" style="margin:0">${list.length} Titel · ${done} fertig · nach Band sortiert · <a href="#/">Filter aufheben, ganzes Regal</a></p>
+    ${list.length ? shelfHtml(list) : '<div class="empty">Keine Titel in dieser Serie.</div>'}<div class="cards">${list.map(cardHtml).join('')}</div>`;
 }
 
 function renderFiltered(kind, value) {
@@ -765,6 +788,7 @@ function route() {
   else if (p0 === 'log') renderLog(p1);
   else if (p0 === 'queue') renderQueue();
   else if (p0 === 'a' || p0 === 't') renderFiltered(p0, p1);
+  else if (p0 === 's') renderSeries(parts.slice(1).join('/'));
   else if (p0 === 'add') renderForm(null);
   else if (p0 === 'edit') renderForm(parts.slice(1).join('/'));
   else if (p0 === 'stats') renderStats();
