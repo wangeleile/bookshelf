@@ -22,6 +22,7 @@ let books = []; // ohne ausgeblendete Titel (z. B. Kinderhörbücher)
 const setBooks = (list) => { allBooks = list; books = list.filter((b) => !b.hidden); };
 let authors = {};
 let seriesInfo = {};
+let newsInfo = null;
 let shelfType = 'all';
 
 // ---------- Helpers ----------
@@ -406,6 +407,61 @@ function missingSeriesHtml(name, list) {
       <span class="more-title">${esc(v.title)}${v.year ? ` <span class="muted">(${esc(v.year)})</span>` : ''}</span>
       <span class="more-links"><a class="shop" href="https://www.audible.de/search?keywords=${q(v)}" target="_blank" rel="noopener">Audible</a>
       <a class="shop" href="https://www.amazon.de/s?k=${q(v)}&i=stripbooks" target="_blank" rel="noopener">Amazon</a></span></li>`).join('')}</ul>`;
+}
+
+// ---------- News: neue und angekündigte Bände zu Serien im Regal (data/news.json) ----------
+const NEWS_KIND = { hinweis: 'Hinweis', neu: 'Neuer Band', angekuendigt: 'Angekündigt', nachfolge: 'Nachfolgeserie', spinoff: 'Spin-off', deutsch: 'Deutsche Ausgabe', autor: 'Neues vom Autor' };
+function newsDate(n) {
+  if (n.dateText) return n.dateText;
+  if (!n.date) return 'ohne Termin';
+  const [y, m, d] = n.date.split('-');
+  return d ? fmtDate(n.date) : m ? `${MONTHS[+m - 1]} ${y}` : y;
+}
+function newsItemHtml(n) {
+  const name = n.series || '';
+  const own = name ? books.filter((b) => seriesName(b) === name) : [];
+  const read = own.filter((b) => b.status === 'read').length;
+  const titles = [n.title, n.titleDe, ...(n.alt || [])].filter(Boolean).map(fold);
+  const have = allBooks.find((b) => titles.includes(fold(b.title)));
+  const missingOld = (seriesInfo[name]?.more || []).filter((v) => !allBooks.some((b) => fold(b.title) === fold(v.title))).length;
+  const shopTitle = n.shopTitle || n.titleDe || n.title;
+  const q = encodeURIComponent(`${shopTitle} ${n.author || ''}`.trim());
+  const audible = n.audible || `https://www.audible.de/search?keywords=${q}`;
+  const amazon = n.amazon || `https://www.amazon.de/s?k=${q}&i=stripbooks`;
+  const future = n.date && n.date > today().slice(0, n.date.length);
+  return `<li class="news-item${have ? ' have' : ''}">
+    <div class="news-head">
+      <span class="news-kind ${esc(n.kind)}">${esc(NEWS_KIND[n.kind] || n.kind)}</span>
+      <span class="news-date${future ? ' future' : ''}">${future && !n.dateText ? 'erscheint ' : ''}${esc(newsDate(n))}${n.uncertain ? ' <span class="muted">(unsicher)</span>' : ''}</span>
+    </div>
+    <div class="news-title">${esc(n.titleDe || n.title)}${n.no != null ? ` <span class="muted">· Band ${esc(String(n.no).replace('.', ','))}</span>` : ''}</div>
+    ${n.titleDe && n.title !== n.titleDe ? `<div class="muted news-orig">Original: ${esc(n.title)}</div>` : ''}
+    <div class="news-by">${esc(n.author || '')}${name ? ` · ${own.length ? `<a href="#/s/${encodeURIComponent(name)}">${esc(n.seriesLabel || name)}</a>` : esc(n.seriesLabel || name)}` : ''}${own.length ? ` <span class="muted">(${read} von ${own.length} im Regal gelesen)</span>` : ''}</div>
+    ${n.note ? `<p class="news-note">${esc(n.note)}</p>` : ''}
+    ${have ? `<p class="news-note">Steht schon im Regal: <a href="${link(have)}">${esc(have.title)}</a></p>` : ''}
+    ${missingOld ? `<p class="news-note muted">Dir fehlen außerdem noch <a href="#/s/${encodeURIComponent(name)}#fehlend">${missingOld} ältere ${missingOld === 1 ? 'Band' : 'Bände'}</a>.</p>` : ''}
+    <div class="news-links">
+      ${have || n.noShop ? '' : `<a class="shop" href="${esc(audible)}" target="_blank" rel="noopener">Audible</a> <a class="shop" href="${esc(amazon)}" target="_blank" rel="noopener">Amazon</a> · `}
+      <span class="muted">Quelle:</span> ${(n.sources || []).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(', ')}
+    </div>
+  </li>`;
+}
+function renderNews() {
+  if (!newsInfo) {
+    app.innerHTML = '<div class="empty">Lade News …</div>';
+    fetch(`data/news.json?t=${Date.now()}`).then((r) => (r.ok ? r.json() : { items: [] })).then((a) => { newsInfo = a; if (location.hash.startsWith('#/news')) route(); })
+      .catch(() => { newsInfo = { items: [] }; route(); });
+    return;
+  }
+  const items = newsInfo.items || [];
+  const sort = (a, b) => (b.date || '0000').localeCompare(a.date || '0000');
+  const group = (title, intro, list) => (list.length ? `<h2>${title}</h2><p class="muted news-intro">${intro}</p><ul class="news-list">${list.sort(sort).map(newsItemHtml).join('')}</ul>` : '');
+  app.innerHTML = `<h1>News</h1>
+    <p class="muted" style="margin:0">Neue und angekündigte Bücher zu Serien und Autor:innen aus deinem Regal · Stand ${esc(fmtDate(newsInfo.stand))}</p>
+    ${group('Serien, die du komplett gelesen hast', 'Hier gibt es einen neuen Band, eine Fortsetzung oder eine Nachfolgeserie.', items.filter((n) => n.prio === 1))}
+    ${group('Weitere Serien und Autor:innen', 'Neuerscheinungen zu Serien, die du angefangen hast, und zu Autor:innen, die du viel liest.', items.filter((n) => n.prio !== 1))}
+    ${items.length ? '' : '<div class="empty">Noch keine News.</div>'}
+    ${newsInfo._hinweis ? `<p class="muted news-foot">${esc(newsInfo._hinweis)}</p>` : ''}`;
 }
 
 // Suche über Titel, Autor:in, Sprecher:in, Serie, Tags, Verlag, ISBN
@@ -857,6 +913,7 @@ function route() {
   else if (p0 === 'add') renderForm(null);
   else if (p0 === 'edit') renderForm(parts.slice(1).join('/'));
   else if (p0 === 'stats') renderStats();
+  else if (p0 === 'news') renderNews();
   else if (p0 === 'login') renderLogin();
   else renderHome();
   colorizeSpines();

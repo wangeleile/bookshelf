@@ -1,0 +1,513 @@
+{
+  "_hinweis": "Recherchiert am 4. 12. 2026 aus Verlags-, Autoren- und Datenbankseiten (jeweils verlinkt). Termine in der Zukunft können sich verschieben; „unsicher“ heißt: nur eine Quelle oder widersprüchliche Angaben. Deutsche Ausgaben sind angegeben, wo es eine gibt; sonst führen die Kauf-Links zur Suche.",
+  "stand": "2026-12-04",
+  "items": [
+    {
+      "prio": 1,
+      "kind": "nachfolge",
+      "series": "Osten Ard",
+      "seriesLabel": "Osten Ard",
+      "author": "Tad Williams",
+      "title": "The Last King of Osten Ard",
+      "shopTitle": "Der letzte König von Osten Ard",
+      "date": "2025-12-24",
+      "note": "Die Nachfolgeserie zu deinen vier Osten-Ard-Bänden spielt rund 30 Jahre später mit Simon und Miriamele (deutsch u. a. „Die Hexenholzkrone“, „Das Reich der Grasländer“). Der Abschluss „Die Kinder des Seefahrers 1 + 2“ erschien bei Klett-Cotta (Buch 1: 18. 10. 2025) und als Hörbuch beim Hörverlag, gelesen von Andreas Fröhlich (18. 11. und 24. 12. 2025). Die Serie ist damit komplett.",
+      "sources": [
+        {
+          "label": "Hörverlag Teil 1",
+          "url": "https://www.penguin.de/buecher/tad-williams-die-kinder-des-seefahrers-1/hoerbuch-download/9783844554892"
+        },
+        {
+          "label": "Hörverlag Teil 2",
+          "url": "https://www.penguin.de/buecher/tad-williams-die-kinder-des-seefahrers-2/hoerbuch-download/9783844554908"
+        },
+        {
+          "label": "jpc (Buch)",
+          "url": "https://www.jpc.de/jpcng/books/detail/-/art/tad-williams-die-kinder-des-seefahrers-1/hnum/12263479"
+        },
+        {
+          "label": "Hachette UK (Original)",
+          "url": "https://www.hachette.co.uk/titles/tad-williams-6/the-navigators-children/9781473603325/"
+        }
+      ],
+      "titleDe": "Der letzte König von Osten Ard"
+    },
+    {
+      "prio": 1,
+      "kind": "neu",
+      "series": "Osten Ard",
+      "author": "Tad Williams",
+      "title": "The Splintered Sun",
+      "date": "2026-10-06",
+      "note": "Neuer Einzelroman aus Osten Ard, 300 Jahre vor „Der Drachenbeinthron“: der Bandit Flann begleitet den Thronerben von Hernystir. Deutsche Ausgabe noch nicht angekündigt.",
+      "sources": [
+        {
+          "label": "Penguin Random House",
+          "url": "https://www.penguinrandomhouse.com/books/742672/the-splintered-sun-by-tad-williams/9780756419066"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "neu",
+      "series": "Nightfall Saga",
+      "author": "Peter V. Brett",
+      "title": "The Hidden Queen",
+      "no": 2,
+      "date": "2024-03-14",
+      "note": "Band 2 der Nachfolgeserie zum Demon-Zyklus (nach „Der Prinz der Wüste“). Ob und wann eine deutsche Ausgabe kommt, habe ich nicht gefunden.",
+      "sources": [
+        {
+          "label": "Harper Voyager",
+          "url": "https://harpervoyagerbooks.co.uk/products/the-hidden-queen-the-nightfall-saga-book-2-peter-v-brett-9780008309831/"
+        },
+        {
+          "label": "petervbrett.com",
+          "url": "https://www.petervbrett.com/creations/the-hidden-queen/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "neu",
+      "series": "Bobiverse",
+      "author": "Dennis E. Taylor",
+      "title": "The Infinite Extent",
+      "no": 6,
+      "date": "2026-09-10",
+      "dateText": "10. 9. 2026 oder 5. 1. 2027",
+      "uncertain": true,
+      "note": "Band 6 nach „Wir sind verschollen“. Die Quellen widersprechen sich beim Termin (Hörbuch/E-Book vs. Hardcover). Ein Band 7 ist für 2027 angekündigt, noch ohne Titel. Deutsche Ausgabe noch nicht angekündigt.",
+      "sources": [
+        {
+          "label": "Rising Shadow",
+          "url": "https://www.risingshadow.net/book/73538-the-infinite-extent"
+        },
+        {
+          "label": "Barnes & Noble",
+          "url": "https://www.barnesandnoble.com/w/the-infinite-extent-dennis-e-taylor/1151461360"
+        },
+        {
+          "label": "Band 7",
+          "url": "https://risingshadow.net/book/94281-bobiverse-book-7"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "angekuendigt",
+      "series": "The Stranger Times",
+      "author": "C. K. McDonnell",
+      "title": "Titel noch offen",
+      "no": 6,
+      "shopTitle": "Stranger Times McDonnell",
+      "date": "2026",
+      "dateText": "erwartet 2026, noch ohne Termin",
+      "uncertain": true,
+      "note": "Du hast alle fünf Bände gehört. Band 6 ist angekündigt, Titel und Termin stehen noch nicht fest.",
+      "sources": [
+        {
+          "label": "Rising Shadow",
+          "url": "https://www.risingshadow.net/book/79063-stranger-times-book-6"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "angekuendigt",
+      "series": "The Devils",
+      "author": "Joe Abercrombie",
+      "title": "The Heretics",
+      "no": 2,
+      "date": "2027-05-04",
+      "note": "Fortsetzung von „The Devils“. UK 4. 5. 2027, USA 11. 5. 2027 (US-Termin nur aus einer Quelle). Vorbestellbar.",
+      "sources": [
+        {
+          "label": "Hachette Australia",
+          "url": "https://www.hachette.com.au/book/the-heretics-the-devils-book-two"
+        },
+        {
+          "label": "Books of Brilliance",
+          "url": "https://booksofbrilliance.com/2026/10/24/the-devils-book-2-joe-abercrombie-sequel/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "angekuendigt",
+      "series": "Hierarchy Reihe",
+      "author": "James Islington",
+      "title": "The Justice of One",
+      "no": 3,
+      "date": "2028",
+      "dateText": "ohne Termin, frühestens Ende 2027",
+      "uncertain": true,
+      "note": "Abschluss der Hierarchy-Trilogie. Islington gibt das Manuskript laut eigener Seite nicht vor 2027 ab; der Termin ist eine Schätzung.",
+      "sources": [
+        {
+          "label": "jamesislington.com",
+          "url": "https://jamesislington.com/updates.html"
+        },
+        {
+          "label": "Books of Brilliance",
+          "url": "https://booksofbrilliance.com/2026/08/11/the-will-of-the-many-book-3-release-date-the-justice-of-one/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "spinoff",
+      "series": "Scythe",
+      "author": "Neal Shusterman",
+      "title": "Rising Thunder",
+      "date": "2026-12-01",
+      "note": "Auftakt der Prequel-Trilogie „First Blades“: die Zeit, bevor der Thunderhead entsteht. Am 1. 12. 2026 erschienen (laut Termin, Bestätigung nach Erscheinen nicht geprüft). Deutsche Ausgabe noch nicht angekündigt.",
+      "sources": [
+        {
+          "label": "Kirkus",
+          "url": "https://www.kirkusreviews.com/book-reviews/neal-shusterman/rising-thunder/"
+        },
+        {
+          "label": "Reactor",
+          "url": "https://reactormag.com/cover-reveal-and-excerpt-rising-thunder-by-neal-shusterman/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "angekuendigt",
+      "series": "Gentleman Bastard",
+      "author": "Scott Lynch",
+      "title": "The Thorn of Emberlain",
+      "no": 4,
+      "dateText": "ohne Termin",
+      "uncertain": true,
+      "note": "Lynch schrieb im Juli 2026, es fehlten noch 20.000 bis 25.000 Wörter. Ein Händlertermin 31. 12. 2026 ist unbestätigt; realistisch eher 2027 oder später.",
+      "sources": [
+        {
+          "label": "Books of Brilliance",
+          "url": "https://booksofbrilliance.com/2026/08/24/the-thorn-of-emberlain-release-date-gentleman-bastard-book-4/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "neu",
+      "series": "Die Eisraben-Chroniken",
+      "author": "Richard Schwartz",
+      "title": "Invasion",
+      "no": 3,
+      "date": "2024",
+      "uncertain": true,
+      "note": "Band 3 der Eisraben-Chroniken (Piper, ISBN 978-3-492-70544-8). Jahr laut Wikipedia, genaues Datum nicht gefunden.",
+      "sources": [
+        {
+          "label": "Piper",
+          "url": "https://www.piper.de/richard-schwartz-reihenfolge"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Richard_Schwartz_(Schriftsteller)"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "autor",
+      "series": "Das Geheimnis von Askir",
+      "seriesLabel": "Askir-Autor",
+      "author": "Richard Schwartz",
+      "title": "Schwarze Wacht",
+      "date": "2025-08-29",
+      "note": "Neuer Einzelroman (historische Fantasy) vom Askir-Autor, Piper, ISBN 978-3-492-70363-5.",
+      "sources": [
+        {
+          "label": "Piper",
+          "url": "https://www.piper.de/buecher/schwarze-wacht-isbn-978-3-492-70363-5"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "neu",
+      "series": "Minen der Macht",
+      "author": "Bernhard Hennen",
+      "title": "Der Blutsturm",
+      "no": 4,
+      "shopTitle": "Minen der Macht Der Blutsturm",
+      "date": "2025-03-12",
+      "note": "Vierter und letzter Band (Hennen, Feuerbach, Valentin, Walters, Weitze). Prüf kurz, ob dein Eintrag „Minen der Macht“ von 2024 Band 3 „Der Grauzorn“ ist; dann fehlt nur dieser.",
+      "sources": [
+        {
+          "label": "LovelyBooks",
+          "url": "https://www.lovelybooks.de/autor/Bernhard-Hennen/reihe/Minen-der-Macht-in-Reihenfolge-16941494276/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "hinweis",
+      "series": "Das Reich der blauen Flamme",
+      "author": "Alexey Pehov",
+      "title": "Keine weiteren deutschen Bände",
+      "date": "2025-05-26",
+      "note": "Piper hat Leserinnen und Lesern geantwortet, dass die weiteren Bände von „Das Reich der blauen Flamme“ nicht übersetzt werden und keine weiteren Pehov-Bücher geplant sind. Die Reihe bleibt auf Deutsch also bei Band 2.",
+      "sources": [
+        {
+          "label": "Piper (Kommentare)",
+          "url": "https://www.piper.de/autoren/alexey-pehov-2217"
+        }
+      ],
+      "noShop": true
+    },
+    {
+      "prio": 2,
+      "kind": "angekuendigt",
+      "series": "Die dunklen Fälle des Harry Dresden",
+      "author": "Jim Butcher",
+      "title": "Mirror Mirror",
+      "no": 19,
+      "date": "2027",
+      "dateText": "erwartet 2027, ohne Termin",
+      "uncertain": true,
+      "note": "Band 19. Davor ist „Twelve Months“ (Band 18) am 20. 1. 2026 erschienen.",
+      "sources": [
+        {
+          "label": "Rising Shadow",
+          "url": "https://risingshadow.net/book/63064-mirror-mirror"
+        },
+        {
+          "label": "Books of Brilliance",
+          "url": "https://booksofbrilliance.com/2026/08/12/dresden-files-book-19-mirror-mirror-release-date/"
+        },
+        {
+          "label": "Twelve Months",
+          "url": "https://www.risingshadow.net/book/62288-twelve-months"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "angekuendigt",
+      "series": "Codex Alera",
+      "seriesLabel": "Cinder Spires (vom Codex-Alera-Autor)",
+      "author": "Jim Butcher",
+      "title": "The Cinder Spires, Band 3",
+      "no": 3,
+      "shopTitle": "Cinder Spires Butcher",
+      "date": "2027",
+      "dateText": "erwartet 2027",
+      "uncertain": true,
+      "note": "Dritter Band der Steampunk-Reihe nach „The Aeronaut’s Windlass“ und „The Olympian Affair“; Titel noch Platzhalter.",
+      "sources": [
+        {
+          "label": "Rising Shadow",
+          "url": "https://www.risingshadow.net/book/63794-the-cinder-spires-book-3"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Dungeon Crawler Carl",
+      "author": "Matt Dinniman",
+      "title": "A Parade of Horribles",
+      "no": 8,
+      "date": "2026-05-12",
+      "note": "Band 8; Hörbuch wieder mit Jeff Hays. Termin aus Vorab-Quellen, Erscheinen nicht separat bestätigt. Dir fehlen noch Band 6 und 7.",
+      "sources": [
+        {
+          "label": "LitRPG Critic",
+          "url": "https://litrpgcritic.pages.dev/blog/2026-04-04-dungeon-crawler-carl-book-8-a-parade-of-horribles-everything-we-know/"
+        },
+        {
+          "label": "Popverse",
+          "url": "https://www.thepopverse.com/literary-dungeon-crawler-carl-book-8-a-parade-of-horribles-early-release-date-patreon-matt-dinniman"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Peter Grant",
+      "author": "Ben Aaronovitch",
+      "title": "Stone and Sky",
+      "no": 10,
+      "date": "2025",
+      "note": "Band 10: Peter Grant im Urlaub in Aberdeen. Taschenbuch seit 26. 3. 2026. Band 11 ist angekündigt, noch ohne Termin.",
+      "sources": [
+        {
+          "label": "Hachette UK",
+          "url": "https://www.hachette.co.uk/titles/ben-aaronovitch/stone-and-sky/9781473226739/"
+        },
+        {
+          "label": "Band 11",
+          "url": "https://www.risingshadow.net/book/79049-rivers-of-london-book-11"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Die Sturmlicht-Chroniken",
+      "author": "Brandon Sanderson",
+      "title": "Winde und Wahrheit",
+      "titleDe": "Winde und Wahrheit",
+      "no": 11,
+      "date": "2025-05-14",
+      "note": "Deutscher Teil 1 von „Wind and Truth“ (Heyne). Teil 2 heißt „Der Kampf der Meister“ (Band 12); dessen Termin stand nicht auf der Verlagsseite.",
+      "sources": [
+        {
+          "label": "Penguin/Heyne",
+          "url": "https://www.penguin.de/buecher/brandon-sanderson-winde-und-wahrheit/buch/9783453272743"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Riyria",
+      "author": "Michael J. Sullivan",
+      "title": "Drumindor",
+      "date": "2025",
+      "note": "Neuer Band der Riyria Chronicles (Prequel um Royce und Hadrian). Der nächste, „Blythin Castle“, ist für 2027 angekündigt.",
+      "sources": [
+        {
+          "label": "Sullivans Blog",
+          "url": "https://riyria.blogspot.com/2025"
+        },
+        {
+          "label": "Goodreads-Blog",
+          "url": "https://www.goodreads.com/author/show/2063919.Michael_J_Sullivan/blog"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Die Sax-Chroniken",
+      "author": "Richard Schwartz",
+      "title": "Die Rovan-Intrige",
+      "no": 2,
+      "date": "2024-03",
+      "uncertain": true,
+      "note": "Band 2 der Sax-Chroniken (Piper, ISBN 978-3-492-70367-3). Band 1 steht auf deiner Wunschliste.",
+      "sources": [
+        {
+          "label": "Piper",
+          "url": "https://www.piper.de/richard-schwartz-reihenfolge"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "autor",
+      "series": "Der stählerne Bund",
+      "seriesLabel": "Age of Wrath",
+      "author": "Anthony Ryan",
+      "title": "Upon the Forge of Battle",
+      "date": "2026-08-25",
+      "note": "Abschluss der Trilogie „Age of Wrath“ (nach „A Tide of Black Steel“, „Born of an Iron Storm“). Außerdem erschien am 3. 11. 2026 der Endzeit-Thriller „Reapers“.",
+      "sources": [
+        {
+          "label": "anthonyryan.net",
+          "url": "https://anthonyryan.net/upon-the-forge-of-battle-age-of-wrath-book-three/"
+        },
+        {
+          "label": "Reapers",
+          "url": "https://www.risingshadow.net/book/98652-reapers?view=details"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Die Chronik des Siegelmagiers",
+      "author": "Kevin Hearne",
+      "title": "Candle & Crow",
+      "no": 3,
+      "date": "2024-10-01",
+      "note": "Abschlussband der Siegelmagier-Trilogie (Ink & Sigil), Hörbuch mit Luke Daniels. Eine deutsche Ausgabe habe ich nicht geprüft.",
+      "sources": [
+        {
+          "label": "Penguin Random House",
+          "url": "https://www.penguinrandomhouse.com/books/606198/candle-and-crow-by-kevin-hearne/"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "spinoff",
+      "series": "Monster Hunter International",
+      "author": "Larry Correia",
+      "title": "Monster Hunter Alien Files: First Contact",
+      "date": "2026-12",
+      "uncertain": true,
+      "note": "Ableger mit Les Johnson, für Dezember 2026 angekündigt. Die Hauptbände „Trespass“ und „Omega“ haben noch keinen Termin.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Larry_Correia_bibliography"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "autor",
+      "series": "Sturmfels-Akademie",
+      "seriesLabel": "Der Prinz von Staub und Schatten",
+      "author": "Torsten Weitze",
+      "title": "Heimkehr – Der Prinz von Staub und Schatten 1",
+      "shopTitle": "Der Prinz von Staub und Schatten Heimkehr",
+      "date": "2026-01",
+      "uncertain": true,
+      "note": "Neue Reihe von Torsten Weitze (Welt der „Streitenden Götter“), auf seiner Seite sind auch „Widerstand“ und „Hoffnung“ als Hörbücher gelistet. Termin nur aus einer Quelle.",
+      "sources": [
+        {
+          "label": "BücherTreff",
+          "url": "https://www.buechertreff.de/details/1886224-torsten-weitze-heimkehr-der-prinz-von-staub-und-schatten-band-i-die-streitenden/"
+        },
+        {
+          "label": "torstenweitze.de",
+          "url": "https://www.torstenweitze.de/"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "autor",
+      "series": "Die Feldscher Chroniken",
+      "seriesLabel": "Die Bannbrecher-Chroniken",
+      "author": "Greg Walters",
+      "title": "Der letzte Bannbrecher",
+      "date": "2026-06-30",
+      "note": "Auftakt einer neuen Reihe von Greg Walters (BoD, ISBN 978-3-695-70035-6).",
+      "sources": [
+        {
+          "label": "BoD",
+          "url": "https://buchshop.bod.de/der-letzte-bannbrecher-greg-walters-9783695700356"
+        },
+        {
+          "label": "gregwalters.de",
+          "url": "https://gregwalters.de/buecher-hoerbuecher/"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "autor",
+      "series": "Temeraire",
+      "seriesLabel": "von der Temeraire-Autorin",
+      "author": "Naomi Novik",
+      "title": "The Summer War",
+      "date": "2025-09-16",
+      "note": "Kurzroman (Hugo-Finalist), Hörbuch knapp 4 Stunden. Deutsche Ausgabe nicht gefunden.",
+      "sources": [
+        {
+          "label": "Penguin Random House",
+          "url": "https://penguinrandomhouse.com/books/788200/the-summer-war-by-naomi-novik"
+        }
+      ]
+    }
+  ]
+}
