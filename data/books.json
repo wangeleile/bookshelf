@@ -8150,6 +8150,20 @@
       "avgRating": 4.54
     },
     {
+      "id": "philip-k-dick-blade-runner",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Blade Runner",
+      "author": "Philip K. Dick",
+      "finished": "1986-09-01",
+      "published": "1968",
+      "description": "Nach dem Atomkrieg ist die Erde verseucht, wer kann, emigriert zum Mars. Rick Deckard ist Kopfgeldjäger in San Francisco und jagt entflohene Androiden, die von Menschen kaum zu unterscheiden sind. Doch mit jedem „Abschalten“ wächst sein Zweifel, was Menschlichkeit eigentlich ausmacht. (Original: „Do Androids Dream of Electric Sheep?“)",
+      "added": "1986-09-01"
+    },
+    {
       "type": "book",
       "title": "La Belle Sauvage",
       "author": "Philip Pullman",
@@ -10226,6 +10240,26 @@
       "color": "#d4c2c2"
     },
     {
+      "id": "stephen-king-nachtschicht",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Nachtschicht",
+      "author": "Stephen King",
+      "finished": "1992-07-01",
+      "published": "1978",
+      "description": "Stephen Kings erste Sammlung von Kurzgeschichten, darunter „Der Rasenmähermann“, „Kinder des Mais“, „Quitters, Inc.“ und „Die Leiste“.",
+      "log": [
+        {
+          "date": "1992-07-01",
+          "note": "Gelesen wegen „Der Rasenmähermann“, im Jahr des Films."
+        }
+      ],
+      "added": "1992-07-01"
+    },
+    {
       "type": "book",
       "title": "Buddhism Plain and Simple: The Practice of Being Aware, Right Now, Every Day",
       "author": "Steve Hagen",
@@ -10349,6 +10383,33 @@
       "dateEstimated": true
     },
     {
+      "id": "tad-williams-berg-aus-schwarzem-glas",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Berg aus schwarzem Glas",
+      "author": "Tad Williams",
+      "series": "Otherland #3",
+      "finished": "2000-12-01",
+      "published": "1999",
+      "added": "2000-12-01"
+    },
+    {
+      "id": "tad-williams-der-abschiedsstein",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Der Abschiedsstein",
+      "author": "Tad Williams",
+      "series": "Osten Ard #2",
+      "finished": "2000-07-01",
+      "added": "2000-07-01"
+    },
+    {
       "id": "tad-williams-der-drachenbeinthron",
       "type": "book",
       "status": "read",
@@ -10357,11 +10418,79 @@
       "source": "manuell",
       "title": "Der Drachenbeinthron",
       "author": "Tad Williams",
-      "series": "Das Geheimnis der Großen Schwerter #1",
-      "finished": "2000-07-01",
+      "series": "Osten Ard #1",
+      "finished": "2000-03-01",
       "published": "1988",
       "description": "Simon, ein Küchenjunge auf der Burg Hochhorst, wird Lehrling des Doktors Morgenes und gerät in ein Netz aus Intrigen, als nach dem Tod des alten Königs Johan dessen Sohn Elias unter den Einfluss dunkler Mächte gerät. Der Auftakt zu Tad Williams’ Osten-Ard-Saga.",
       "added": "2000-07-01"
+    },
+    {
+      "id": "tad-williams-der-engelsturm",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Der Engelsturm",
+      "author": "Tad Williams",
+      "series": "Osten Ard #4",
+      "finished": "2001-02-01",
+      "added": "2001-02-01"
+    },
+    {
+      "id": "tad-williams-die-nornenkoenigin",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Die Nornenkönigin",
+      "author": "Tad Williams",
+      "series": "Osten Ard #3",
+      "finished": "2000-10-01",
+      "added": "2000-10-01"
+    },
+    {
+      "id": "tad-williams-fluss-aus-blauem-feuer",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Fluss aus blauem Feuer",
+      "author": "Tad Williams",
+      "series": "Otherland #2",
+      "finished": "1999-07-01",
+      "published": "1998",
+      "added": "1999-07-01"
+    },
+    {
+      "id": "tad-williams-meer-des-silbernen-lichts",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Meer des silbernen Lichts",
+      "author": "Tad Williams",
+      "series": "Otherland #4",
+      "finished": "2002-07-01",
+      "published": "2001",
+      "added": "2002-07-01"
+    },
+    {
+      "id": "tad-williams-stadt-der-goldenen-schatten",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Stadt der goldenen Schatten",
+      "author": "Tad Williams",
+      "series": "Otherland #1",
+      "finished": "1998-07-01",
+      "published": "1996",
+      "added": "1998-07-01"
     },
     {
       "type": "book",
