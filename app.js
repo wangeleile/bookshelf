@@ -388,6 +388,29 @@ function renderSeries(name) {
     <p class="muted" style="margin:0">${list.length} Titel · ${done} fertig · nach Band sortiert · <a href="#/">Filter aufheben, ganzes Regal</a></p>
     ${list.length ? shelfHtml(list) : '<div class="empty">Keine Titel in dieser Serie.</div>'}<div class="cards">${list.map(cardHtml).join('')}</div>
     ${missingSeriesHtml(name, list)}`;
+  if (canEdit()) bindAddMissing(name, list);
+}
+// Fehlenden Band per Knopf ins Regal aufnehmen (Status: Wunschliste, später unter „Bearbeiten“ änderbar)
+let missingShown = [];
+function bindAddMissing(name, list) {
+  app.querySelectorAll('[data-add-missing]').forEach((btn) => btn.addEventListener('click', async () => {
+    const v = missingShown[+btn.dataset.addMissing];
+    if (!v) return;
+    const type = btn.dataset.kind;
+    const info = seriesInfo[name] || {};
+    const langs = list.map((b) => b.language).filter(Boolean);
+    const language = langs.filter((l) => l === 'Englisch').length > langs.length / 2 ? 'Englisch' : 'Deutsch';
+    const author = info.author || list[0]?.author || '';
+    const id = uniqueId(`${author} ${v.title}`);
+    const entry = { id, type, status: 'want', source: 'manuell', language, title: v.title, author,
+      series: v.no != null && v.no > 0 ? `${name} #${v.no}` : name, added: today(), ...(v.year ? { published: String(v.year) } : {}) };
+    app.querySelectorAll('[data-add-missing]').forEach((x) => (x.disabled = true));
+    try {
+      await save((all) => (all.some((b) => b.id === id) ? all : [...all, entry]), `Aufgenommen: ${v.title}`);
+      toast(`„${v.title}“ steht jetzt auf der Wunschliste. Status unter „Bearbeiten“ ändern.`, 4000);
+      route();
+    } catch (e) { toast(e.message, 5000); app.querySelectorAll('[data-add-missing]').forEach((x) => (x.disabled = false)); }
+  }));
 }
 // Bände der Serie, die (noch) nicht im Regal stehen, aus data/series.json
 function missingSeriesHtml(name, list) {
@@ -398,14 +421,16 @@ function missingSeriesHtml(name, list) {
   const more = info.more.filter((v) => !own.some((t) => names(v).some((n) => t === n || t.startsWith(n + ':') || t.split(' / ').includes(n))))
     .sort((a, b) => (a.no ?? 999) - (b.no ?? 999));
   if (!more.length) return '';
+  missingShown = more;
   const author = info.author || list[0]?.author || '';
   const q = (v) => encodeURIComponent(`${v.title} ${author}`.trim());
   return `<h2 id="fehlend">Weitere Bücher dieser Serie</h2>
     <p class="muted" style="margin:0 0 8px">${more.length} ${more.length === 1 ? 'Band steht' : 'Bände stehen'} nicht in deinem Regal.</p>
-    <ul class="more-list">${more.map((v) => `<li>
+    <ul class="more-list">${more.map((v, i) => `<li>
       <span class="more-no">${v.no != null && v.no > 0 ? esc(String(v.no).replace('.', ',')) : '·'}</span>
       <span class="more-title">${esc(v.title)}${v.year ? ` <span class="muted">(${esc(v.year)})</span>` : ''}</span>
-      <span class="more-links"><a class="shop" href="https://www.audible.de/search?keywords=${q(v)}" target="_blank" rel="noopener">Audible</a>
+      <span class="more-links">${canEdit() ? `<button type="button" class="more-add" data-add-missing="${i}" data-kind="book" title="Als Buch ins Regal aufnehmen">+ Buch</button>
+      <button type="button" class="more-add" data-add-missing="${i}" data-kind="audiobook" title="Als Hörbuch ins Regal aufnehmen">+ Hörbuch</button>` : ''}<a class="shop" href="https://www.audible.de/search?keywords=${q(v)}" target="_blank" rel="noopener">Audible</a>
       <a class="shop" href="https://www.amazon.de/s?k=${q(v)}&i=stripbooks" target="_blank" rel="noopener">Amazon</a></span></li>`).join('')}</ul>`;
 }
 

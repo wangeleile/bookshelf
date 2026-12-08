@@ -316,7 +316,10 @@ a.btn.shop { font-weight: 400; }
 .more-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,.12); }
 .more-no { min-width: 2ch; color: var(--teal); font-weight: 600; }
 .more-title { flex: 1 1 14rem; }
-.more-links { display: flex; gap: 8px; }
+.more-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.more-add { font: inherit; font-size: .9rem; padding: 1px 8px; border: 1px solid var(--teal); border-radius: 3px; background: none; color: var(--teal); cursor: pointer; }
+.more-add:hover { background: var(--teal); color: #fff; }
+.more-add:disabled { opacity: .5; cursor: wait; }
 
 /* News */
 .news-intro { margin: 0 0 8px; }
