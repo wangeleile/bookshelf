@@ -264,15 +264,6 @@
       }
     ]
   },
-  "Lockwood & Co.": {
-    "author": "Jonathan Stroud",
-    "more": [
-      {
-        "no": 2,
-        "title": "Der wispernde Schädel"
-      }
-    ]
-  },
   "Metro": {
     "author": "Dmitry Glukhovsky",
     "more": [
@@ -761,39 +752,6 @@
       {
         "no": 5,
         "title": "Mostly Harmless"
-      }
-    ]
-  },
-  "Artemis Fowl": {
-    "author": "Eoin Colfer",
-    "more": [
-      {
-        "no": 1,
-        "title": "Artemis Fowl"
-      },
-      {
-        "no": 3,
-        "title": "The Eternity Code"
-      },
-      {
-        "no": 4,
-        "title": "The Opal Deception"
-      },
-      {
-        "no": 5,
-        "title": "The Lost Colony"
-      },
-      {
-        "no": 6,
-        "title": "The Time Paradox"
-      },
-      {
-        "no": 7,
-        "title": "The Atlantis Complex"
-      },
-      {
-        "no": 8,
-        "title": "The Last Guardian"
       }
     ]
   },
