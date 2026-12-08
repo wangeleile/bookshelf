@@ -392,21 +392,21 @@ function renderSeries(name) {
 }
 // Cover, ISBN, Verlag, Seiten und deutschen Klappentext nachschlagen (Google Books, Ersatz: Open Library).
 // Nur deutschsprachige Treffer; was nicht gefunden wird, bleibt leer.
-async function lookupDetails(title, author, type) {
+async function lookupDetails(title, author, type, lang = 'de') {
   const out = {};
   const withTimeout = (url) => Promise.race([fetch(url).then((r) => (r.ok ? r.json() : null)), new Promise((r) => setTimeout(() => r(null), 6000))]).catch(() => null);
   const ft = fold(title);
   try {
-    const q = `intitle:${title} inauthor:${author.split(' ').pop()}`;
-    const g = await withTimeout(`https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(q)}&langRestrict=de&maxResults=10&printType=books`);
-    const items = (g?.items || []).map((i) => i.volumeInfo).filter((vi) => vi.language === 'de' && fold(vi.title).startsWith(ft.slice(0, 12)));
+    const q = `intitle:${title.replace(/\s+[–-]\s+/g, ' ').replace(/[:.]/g, ' ')} inauthor:${author.split(' ').pop()}`;
+    const g = await withTimeout(`https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(q)}&langRestrict=${lang}&maxResults=10&printType=books`);
+    const items = (g?.items || []).map((i) => i.volumeInfo).filter((vi) => vi.language === lang && fold(`${vi.title} ${vi.subtitle || ''}`).startsWith(ft.slice(0, 12)));
     const best = items.find((vi) => vi.description && vi.imageLinks) || items.find((vi) => vi.description) || items[0];
     if (best) {
       const ids = best.industryIdentifiers || [];
       const isbn = (ids.find((i) => i.type === 'ISBN_13') || ids.find((i) => i.type === 'ISBN_10'))?.identifier;
       if (isbn) out.isbn = isbn;
       const desc = items.map((vi) => vi.description).find(Boolean);
-      if (desc) out.description = desc.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+      if (desc && lang === 'de') out.description = desc.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
       const img = (items.find((vi) => vi.imageLinks) || {}).imageLinks;
       if (img?.thumbnail) out.cover = img.thumbnail.replace(/^http:/, 'https:').replace('&edge=curl', '');
       if (best.publisher) out.publisher = best.publisher;
@@ -415,7 +415,7 @@ async function lookupDetails(title, author, type) {
   } catch (e) { console.warn(e); }
   if (!out.cover || !out.isbn) {
     try {
-      const o = await withTimeout(`https://openlibrary.org/search.json?title=${encodeURIComponent(title)}&author=${encodeURIComponent(author)}&language=ger&limit=3&fields=cover_i,isbn,publisher`);
+      const o = await withTimeout(`https://openlibrary.org/search.json?title=${encodeURIComponent(title)}&author=${encodeURIComponent(author)}&language=${lang === 'de' ? 'ger' : 'eng'}&limit=3&fields=cover_i,isbn,publisher`);
       const d = o?.docs?.[0];
       if (d) {
         if (!out.cover && d.cover_i) out.cover = `https://covers.openlibrary.org/b/id/${d.cover_i}-L.jpg`;
@@ -848,11 +848,58 @@ function renderYearStats(year) {
     ${shelfHtml(list)}`;
 }
 
+// Pflege: fehlende oder kaputte Cover im Browser nachschlagen und in einem Commit speichern
+function coverLoads(url) {
+  return new Promise((res) => { const i = new Image(); const t = setTimeout(() => res(false), 8000);
+    i.onload = () => { clearTimeout(t); res(i.naturalWidth > 1); }; i.onerror = () => { clearTimeout(t); res(false); }; i.src = url; });
+}
+function bindCoverRepair() {
+  const btn = document.getElementById('cover-repair'), out = document.getElementById('cover-log');
+  btn?.addEventListener('click', async () => {
+    btn.disabled = true;
+    const log = (t) => (out.textContent = t);
+    const cand = allBooks.filter((b) => !b.cover);
+    const withCover = allBooks.filter((b) => b.cover);
+    for (let i = 0; i < withCover.length; i += 12) {
+      log(`Prüfe vorhandene Cover … ${i}/${withCover.length}`);
+      const ok = await Promise.all(withCover.slice(i, i + 12).map((b) => coverLoads(b.cover)));
+      withCover.slice(i, i + 12).forEach((b, k) => { if (!ok[k]) cand.push(b); });
+    }
+    const found = {}, missed = [];
+    for (const [n, b] of cand.entries()) {
+      log(`Suche ${n + 1}/${cand.length}: ${b.title}`);
+      const lang = b.language === 'Englisch' ? 'en' : 'de';
+      const r = await lookupDetails(b.title, b.author || '', b.type, lang);
+      if (r.cover && !(await coverLoads(r.cover))) delete r.cover;
+      if (r.cover) found[b.id] = r; else missed.push(b.title);
+      await new Promise((x) => setTimeout(x, 300));
+    }
+    const ids = Object.keys(found);
+    if (!ids.length) { log(`Keine neuen Cover gefunden (${cand.length} Titel geprüft).`); btn.disabled = false; return; }
+    log(`Speichere ${ids.length} Cover …`);
+    try {
+      await save((list) => list.map((b) => {
+        const r = found[b.id]; if (!r) return b;
+        const x = { ...b, cover: r.cover }; delete x.color;
+        if (r.isbn && !b.isbn) x.isbn = r.isbn;
+        if (r.publisher && !b.publisher) x.publisher = r.publisher;
+        if (r.description && !b.description) x.description = r.description;
+        return x;
+      }), `Cover nachgetragen (${ids.length})`);
+      log(`${ids.length} von ${cand.length} Covern nachgetragen.${missed.length ? `\nNicht gefunden (${missed.length}): ${missed.join(', ')}` : ''}`);
+    } catch (e) { log(e.message); }
+    btn.disabled = false;
+  });
+}
+
 // ---------- Anmelden ----------
 function renderLogin() {
   app.innerHTML = `
     <h1>Bearbeiten freischalten</h1>
-    ${canEdit() ? `<p>Dieses Gerät ist freigeschaltet.</p><button class="btn" id="logout">Abmelden</button>` : `
+    ${canEdit() ? `<p>Dieses Gerät ist freigeschaltet.</p><button class="btn" id="logout">Abmelden</button>
+    <h2>Pflege</h2>
+    <div class="panel"><p style="margin-top:0">Sucht für alle Titel ohne Cover oder mit nicht ladendem Cover die passende Ausgabe (deutsch bzw. englisch je nach Eintrag) bei Google Books und Open Library und trägt Cover, ISBN und Verlag nach. Fehlende Klappentexte werden mit ergänzt. Dauert ein paar Minuten.</p>
+    <button class="btn" id="cover-repair">Fehlende Cover suchen</button><div id="cover-log" class="muted" style="margin-top:8px;white-space:pre-line"></div></div>` : `
     <form class="form panel" id="login">
       <p style="margin:0">Zum Bearbeiten braucht dieses Gerät einmalig einen GitHub-Token. Er bleibt nur in diesem Browser gespeichert.</p>
       <ol style="margin:0;padding-left:22px">
@@ -864,6 +911,7 @@ function renderLogin() {
       <label class="field"><span>Token</span><input name="token" type="password" autocomplete="off" required placeholder="github_pat_…"></label>
       <div><button class="btn primary" type="submit">Freischalten</button></div>
     </form>`}`;
+  if (canEdit()) bindCoverRepair();
   document.getElementById('logout')?.addEventListener('click', () => { try { localStorage.removeItem('gh_token'); } catch {} updateChrome(); toast('Abgemeldet'); location.hash = '#/'; });
   document.getElementById('login')?.addEventListener('submit', async (e) => {
     e.preventDefault();
