@@ -8417,8 +8417,9 @@
       "description": "»Das Erbe des Kuriers« knüpft an die Ereignisse aus »Das Lied der Dunkelheit« an Angst beherrscht die Welt, denn immer nachts machen Dämonen Jagd auf alles, was lebt. Nur die Kuriere wagen sich noch auf die lebensgefährlichen mehrtägigen Reisen von Dorf zu Dorf und Stadt zu Stadt. Als der alte Ragen, der seine Kurierrouten an den jungen Arlen Bales abgetreten hat, jedoch erfährt, dass der Sohn seines Jugendfreundes verschwunden ist, macht er sich auf seine letzte, beschwerliche Reise. Hinaus in die Wildnis, wo die Dämonen warten ...",
       "id": "peter-v-brett-das-erbe-des-kuriers",
       "color": "#a3b3bd",
-      "finished": "2019-05-20",
-      "avgRating": 4.04
+      "finished": "2017-09-01",
+      "avgRating": 4.04,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -8438,7 +8439,7 @@
       "color": "#eae4df",
       "description": "Dämonen sind der Schrecken der Nacht. Doch immer wieder gibt es Menschen, die es wagen, sich diesen Kreaturen in den Weg zu stellen. Einer von ihnen ist der junge Kurier Arlen, der auf seinen Missionen lernt, dass es neben Mut auch neue Ideen braucht, um in dieser gefährlichen Welt zu überleben – und der schon bald als der »Tätowierte Mann« den Menschen neue Hoffnung im Kampf gegen die Dämonen gibt. Denn Arlen ist nicht allein. Manchmal an seiner Seite, manchmal aber auch an entlegenen Orten, stehen Menschen auf und fangen an, sich gegen die Bestien der Nacht zu wehren. Menschen, die füreinander und für mehr Gerechtigkeit eintreten, wie die junge Brianne, wie der Waisenjunge Dorn oder wie Selia, die Dorfsprecherin. Menschen mit einzigartigen Schicksalen …In »Das Feuer der Dämonen« sind erstmals alle vier Erzählungen des Bestsellerautors Peter V. Brett aus der Welt von »Das Lied der …",
       "avgRating": 4.2,
-      "finished": "2019-10-23",
+      "finished": "2019-05-01",
       "dateEstimated": true
     },
     {
@@ -8451,7 +8452,7 @@
       "series": "Demon Zyklus #5",
       "total": 1231,
       "rating": 3,
-      "finished": "2019-10-20",
+      "finished": "2018-10-01",
       "added": "2019-10-20",
       "published": "2017",
       "isbn": "9783453315747",
@@ -8466,7 +8467,8 @@
       "publisher": "Audible Studios",
       "tags": [
         "fantasy & scifi"
-      ]
+      ],
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -8486,7 +8488,7 @@
       "color": "#efe2cf",
       "description": "„Weit ist die Welt – und dunkel …“… und in der Dunkelheit lauert die Gefahr. Das muss der junge Arlen auf bittere Weise selbst erfahren. Schon seit Jahrhunderten haben Dämonen, die sich des Nachts aus den Schatten erheben, die Menschheit zurückgedrängt. Das einzige Mittel, mit dem die Menschen ihre Angriffe abwehren können, sind die magischen Runenzeichen. Als Arlens Mutter bei solch einem Dämonenangriff umkommt, flieht er aus seinem Heimatdorf. Er will nach Menschen suchen, die den Mut noch nicht aufgegeben und das Geheimnis um die alten Kriegsrunen noch nicht vergessen haben. „Das Lied der Dunkelheit“ ist ein eindringliches, fantastisches Epos voller Magie und Abenteuer. Es erzählt die Geschichte eines Jungen, der einen hohen Preis bezahlt, um ein Held zu werden. Und es erzählt die Geschichte des größten Kampfes der Menschheit – der Kampf gegen die Furcht und die Dämonen der Nacht.",
       "avgRating": 4.25,
-      "finished": "2015-06-15",
+      "finished": "2016-02-01",
       "dateEstimated": true
     },
     {
@@ -8522,14 +8524,15 @@
       "series": "Demon Zyklus #4",
       "total": 1025,
       "rating": 3,
-      "finished": "2019-05-21",
+      "finished": "2018-03-01",
       "added": "2018-09-01",
       "published": "2015",
       "id": "peter-v-brett-der-thron-der-finsternis",
       "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1441277695i/26218219.jpg",
       "color": "#e6e8c3",
       "description": "Der lange erwartete vierte Band von Peter V. Bretts Dämonensaga.Die Welt der Menschen ist in Aufruhr. Nacht für Nacht steigen die Dämonen aus der Tiefe auf, um die Bewohner der Städte und Dörfer in Angst und Schrecken zu versetzen. Seit nicht nur ein, sondern zwei Männer aufgestanden sind, um gegen die finsteren Wesen zu kämpfen und die Völker der Menschen endlich zu befreien, herrscht allerdings Krieg – denn Arlen und Jardir könnten verschiedener nicht sein. Nicht einmal ein Zweikampf der beiden konnte den Zwist beenden, doch nun müssen sie sich ihrer größten Herausforderung stellen: dem Kampf gegen die Dämonenkönigin. Gemeinsam oder allein...",
-      "avgRating": 4.13
+      "avgRating": 4.13,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -8538,10 +8541,10 @@
       "status": "read",
       "goodreads": "18945810",
       "source": "goodreads",
-      "series": "Demon Zyklus",
+      "series": "Demon Zyklus #3",
       "total": 1057,
       "rating": 3,
-      "finished": "2019-10-20",
+      "finished": "2017-03-01",
       "added": "2019-10-20",
       "published": "2013",
       "isbn": "9783641076795",
@@ -8550,7 +8553,8 @@
       "description": "Der Krieg um das Schicksal der Menschheit hat begonnen Die Menschheit ist gefangen in einem Albtraum: Jede Nacht steigen Dämonen aus dem Boden empor und machen Jagd auf alle Lebewesen. Nur wenige wagen es, diesen Kreaturen zu widerstehen, unter ihnen Arlen, der tätowierte Mann, und Jardir, der Anführer der Wüstenkrieger. Doch die Welt duldet nur einen Erlöser der Menschheit, und ein Krieg scheint unvermeidlich – während sich in den Tiefen der Finsternis das Heer der Dämonen zum Marsch rüstet und eine blutige Zukunft heraufdämmert. Der letzte Kampf um die Rettung der Menschheit vor den Dämonen der Nacht beginnt.",
       "id": "peter-v-brett-die-flammen-der-daemmerung",
       "color": "#cbb2a3",
-      "avgRating": 4.21
+      "avgRating": 4.21,
+      "dateEstimated": true
     },
     {
       "type": "book",
@@ -8589,7 +8593,7 @@
       "color": "#151615",
       "description": "Die Sonne geht über der Menschheit unter. Die Nacht gehört gefräßigen Dämonen, die eine schrumpfende Bevölkerung jagen, die sich hinter halb vergessenen Schutzsymbolen verkriecht. Legenden erzählen von einem Erlöser, einem Feldherrn, der einst die ganze Menschheit vereinte und die Dämonen besiegte. Ist seine Rückkehr nur ein weiterer Mythos? Vielleicht nicht. Aus der Wüste reitet Ahmann Jardir, der die Wüstenstämme zu einem Heer von Dämonentötern geschmiedet hat. Er nennt sich Shar’Dama Ka, der Erlöser, und trägt uralte Waffen, einen Speer und eine Krone, die seinen Anspruch stützen. Doch der Norden hat seinen eigenen Erlöser: den Tätowierten Mann, eine düstere, abweisende Gestalt. Einst waren die beiden Freunde, nun sind sie erbitterte Gegner …",
       "avgRating": 4.21,
-      "finished": "2018-09-13",
+      "finished": "2016-09-01",
       "dateEstimated": true
     },
     {
@@ -9493,6 +9497,36 @@
       "avgRating": 4.33,
       "finished": "2019-11-03",
       "dateEstimated": true
+    },
+    {
+      "id": "robin-hobb-der-bruder-des-wolfs",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Der Bruder des Wolfs",
+      "author": "Robin Hobb",
+      "series": "Die Chronik der Weitseher #2",
+      "finished": "2001-03-01",
+      "published": "1996",
+      "description": "Fitz ist als Assassine im Dienst von König Listenreich zurück in Bocksburg. Während die Roten Schiffe die Küsten verheeren und Prinz Edel nach der Krone greift, gerät Fitz zwischen alle Fronten – und seine verbotene Alte Macht, die ihn mit dem Wolf Nachtauge verbindet, wird zur Gefahr. (Original: „Royal Assassin“)",
+      "added": "2001-03-01"
+    },
+    {
+      "id": "robin-hobb-der-erbe-der-schatten",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Der Erbe der Schatten",
+      "author": "Robin Hobb",
+      "series": "Die Chronik der Weitseher #3",
+      "finished": "2001-10-01",
+      "published": "1997",
+      "description": "Totgeglaubt und verraten macht sich Fitz mit Nachtauge auf die Suche nach dem verschollenen Prinzen Veritas, der als einziger die Sechs Provinzen noch vor den Roten Schiffen retten kann. (Original: „Assassin's Quest“)",
+      "added": "2001-10-01"
     },
     {
       "type": "book",
@@ -10853,25 +10887,54 @@
     },
     {
       "type": "book",
-      "title": "The Girl with the Dragon Tattoo",
+      "title": "Verblendung",
       "author": "Stieg Larsson",
       "status": "read",
       "goodreads": "2429135",
       "source": "goodreads",
       "series": "Millennium #1",
-      "total": 480,
       "rating": 4,
       "added": "2019-10-20",
       "published": "2005",
-      "isbn": "9780670069019",
-      "cover": "https://books.google.com/books/content?id=RECTEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-      "publisher": "Vintage Crime/Black Lizard",
-      "description": "Der erste Band der Millennium-Reihe mit Lisbeth Salander. Harriet Vanger, Spross einer der reichsten Familien Schwedens, verschwand vor über vierzig Jahren. Ihr betagter Onkel sucht noch immer nach der Wahrheit und beauftragt Mikael Blomkvist, einen kämpferischen Journalisten, der gerade wegen Verleumdung verurteilt wurde. Unterstützt wird er von der gepiercten und tätowierten Punk-Hackerin Lisbeth Salander. Gemeinsam stoßen sie auf unfassbare Abgründe und erschreckende Korruption.",
+      "publisher": "Heyne",
+      "description": "Der erste Band der Millennium-Reihe mit Lisbeth Salander. Harriet Vanger, Spross einer der reichsten Familien Schwedens, verschwand vor über vierzig Jahren. Ihr betagter Onkel sucht noch immer nach der Wahrheit und beauftragt Mikael Blomkvist, einen kämpferischen Journalisten, der gerade wegen Verleumdung verurteilt wurde. Unterstützt wird er von der gepiercten und tätowierten Punk-Hackerin Lisbeth Salander. Gemeinsam stoßen sie auf unfassbare Abgründe und erschreckende Korruption. (Original: „Män som hatar kvinnor“)",
       "id": "stieg-larsson-the-girl-with-the-dragon-tattoo",
-      "color": "#c8b44d",
       "avgRating": 4.16,
-      "finished": "2019-11-03",
-      "dateEstimated": true
+      "finished": "2006-10-01",
+      "dateEstimated": true,
+      "language": "Deutsch"
+    },
+    {
+      "id": "stieg-larsson-verdammnis",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Verdammnis",
+      "author": "Stieg Larsson",
+      "series": "Millennium #2",
+      "finished": "2007-10-01",
+      "published": "2007",
+      "publisher": "Heyne",
+      "description": "Lisbeth Salander wird des dreifachen Mordes verdächtigt und landesweit gejagt. Mikael Blomkvist glaubt an ihre Unschuld und stößt bei seinen Recherchen auf ein Netz aus Menschenhandel und auf Lisbeths eigene dunkle Vergangenheit. (Original: „Flickan som lekte med elden“)",
+      "added": "2007-10-01"
+    },
+    {
+      "id": "stieg-larsson-vergebung",
+      "type": "book",
+      "status": "read",
+      "dateEstimated": true,
+      "language": "Deutsch",
+      "source": "manuell",
+      "title": "Vergebung",
+      "author": "Stieg Larsson",
+      "series": "Millennium #3",
+      "finished": "2008-10-01",
+      "published": "2008",
+      "publisher": "Heyne",
+      "description": "Schwer verletzt liegt Lisbeth Salander im Krankenhaus, angeklagt und bedroht von einer geheimen Gruppe innerhalb der Sicherheitspolizei. Blomkvist kämpft um ihre Rehabilitierung, während der Prozess gegen sie beginnt. (Original: „Luftslottet som sprängdes“)",
+      "added": "2008-10-01"
     },
     {
       "type": "book",
