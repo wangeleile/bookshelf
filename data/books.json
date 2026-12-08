@@ -10374,13 +10374,13 @@
       "id": "shirtaloon-he-who-fights-with-monsters-5",
       "title": "He Who Fights with Monsters 5",
       "author": "Shirtaloon",
-      "status": "reading",
+      "status": "read",
       "source": "audible",
       "type": "audiobook",
       "asin": "B09PSL6YL4",
       "total": 1205,
       "narrator": "Heath Miller",
-      "progress": 844,
+      "progress": 1205,
       "series": "He Who Fights with Monsters #5",
       "cover": "https://m.media-amazon.com/images/I/512t2gSc6-L._SL500_.jpg",
       "audibleRating": 4.8,
@@ -10392,7 +10392,14 @@
       "tags": [
         "englisch"
       ],
-      "started": "2026-11-29"
+      "started": "2026-11-29",
+      "finished": "2026-12-08",
+      "log": [
+        {
+          "date": "2026-12-08",
+          "note": "Fertig"
+        }
+      ]
     },
     {
       "id": "shirtaloon-he-who-fights-with-monsters-6",
