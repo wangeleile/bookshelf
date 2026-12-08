@@ -390,6 +390,41 @@ function renderSeries(name) {
     ${missingSeriesHtml(name, list)}`;
   if (canEdit()) bindAddMissing(name, list);
 }
+// Cover, ISBN, Verlag, Seiten und deutschen Klappentext nachschlagen (Google Books, Ersatz: Open Library).
+// Nur deutschsprachige Treffer; was nicht gefunden wird, bleibt leer.
+async function lookupDetails(title, author, type) {
+  const out = {};
+  const withTimeout = (url) => Promise.race([fetch(url).then((r) => (r.ok ? r.json() : null)), new Promise((r) => setTimeout(() => r(null), 6000))]).catch(() => null);
+  const ft = fold(title);
+  try {
+    const q = `intitle:${title} inauthor:${author.split(' ').pop()}`;
+    const g = await withTimeout(`https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(q)}&langRestrict=de&maxResults=10&printType=books`);
+    const items = (g?.items || []).map((i) => i.volumeInfo).filter((vi) => vi.language === 'de' && fold(vi.title).startsWith(ft.slice(0, 12)));
+    const best = items.find((vi) => vi.description && vi.imageLinks) || items.find((vi) => vi.description) || items[0];
+    if (best) {
+      const ids = best.industryIdentifiers || [];
+      const isbn = (ids.find((i) => i.type === 'ISBN_13') || ids.find((i) => i.type === 'ISBN_10'))?.identifier;
+      if (isbn) out.isbn = isbn;
+      const desc = items.map((vi) => vi.description).find(Boolean);
+      if (desc) out.description = desc.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+      const img = (items.find((vi) => vi.imageLinks) || {}).imageLinks;
+      if (img?.thumbnail) out.cover = img.thumbnail.replace(/^http:/, 'https:').replace('&edge=curl', '');
+      if (best.publisher) out.publisher = best.publisher;
+      if (best.pageCount && type === 'book') out.total = best.pageCount;
+    }
+  } catch (e) { console.warn(e); }
+  if (!out.cover || !out.isbn) {
+    try {
+      const o = await withTimeout(`https://openlibrary.org/search.json?title=${encodeURIComponent(title)}&author=${encodeURIComponent(author)}&language=ger&limit=3&fields=cover_i,isbn,publisher`);
+      const d = o?.docs?.[0];
+      if (d) {
+        if (!out.cover && d.cover_i) out.cover = `https://covers.openlibrary.org/b/id/${d.cover_i}-L.jpg`;
+        if (!out.isbn && d.isbn?.length) out.isbn = d.isbn.find((i) => i.startsWith('978')) || d.isbn[0];
+      }
+    } catch (e) { console.warn(e); }
+  }
+  return out;
+}
 // Fehlenden Band per Knopf ins Regal aufnehmen (Status: Wunschliste, später unter „Bearbeiten“ änderbar)
 let missingShown = [];
 function bindAddMissing(name, list) {
@@ -405,9 +440,12 @@ function bindAddMissing(name, list) {
     const entry = { id, type, status: 'want', source: 'manuell', language, title: v.title, author,
       series: v.no != null && v.no > 0 ? `${name} #${v.no}` : name, added: today(), ...(v.year ? { published: String(v.year) } : {}) };
     app.querySelectorAll('[data-add-missing]').forEach((x) => (x.disabled = true));
+    toast('Suche Cover, ISBN und Klappentext …', 6000);
+    Object.assign(entry, await lookupDetails(v.title, author, type));
     try {
       await save((all) => (all.some((b) => b.id === id) ? all : [...all, entry]), `Aufgenommen: ${v.title}`);
-      toast(`„${v.title}“ steht jetzt auf der Wunschliste. Status unter „Bearbeiten“ ändern.`, 4000);
+      const got = [entry.cover && 'Cover', entry.isbn && 'ISBN', entry.description && 'Klappentext'].filter(Boolean);
+      toast(`„${v.title}“ steht jetzt auf der Wunschliste${got.length ? ` (mit ${got.join(', ')})` : ' (keine Details gefunden)'}. Status unter „Bearbeiten“ ändern.`, 5000);
       route();
     } catch (e) { toast(e.message, 5000); app.querySelectorAll('[data-add-missing]').forEach((x) => (x.disabled = false)); }
   }));
