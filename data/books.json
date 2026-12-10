@@ -2806,6 +2806,20 @@
       "dateEstimated": true
     },
     {
+      "id": "evan-winter-the-rage-of-dragons",
+      "added": "2026-12-10",
+      "type": "book",
+      "title": "The Rage Of Dragons",
+      "author": "Evan Winter",
+      "total": 438,
+      "status": "reading",
+      "started": "2026-12-10",
+      "published": "2017",
+      "isbn": "9780356512969",
+      "cover": "https://covers.openlibrary.org/b/id/8753945-L.jpg",
+      "color": "#898179"
+    },
+    {
       "type": "book",
       "title": "The Great Gatsby",
       "author": "F. Scott Fitzgerald",
