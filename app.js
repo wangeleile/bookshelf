@@ -529,11 +529,51 @@ function renderNews() {
 
 // Suche über Titel, Autor:in, Sprecher:in, Serie, Tags, Verlag, ISBN
 const fold = (x) => String(x || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
+const origTitle = (b) => b.originalTitle || ((b.description || '').match(/Original: „([^“]+)“/) || [])[1] || '';
+// Andere Sprachausgaben (Deutsch/Englisch) über Open Library: Werk suchen, Ausgaben nach Sprache gruppieren
+const editionCache = new Map();
+async function findEditions(q) {
+  if (editionCache.has(q)) return editionCache.get(q);
+  const get = (u) => Promise.race([fetch(u).then((r) => (r.ok ? r.json() : null)), new Promise((r) => setTimeout(() => r(null), 8000))]).catch(() => null);
+  const res = await get(`https://openlibrary.org/search.json?q=${encodeURIComponent(q)}&limit=4&fields=key,title,author_name,first_publish_year,language`);
+  const works = (res?.docs || []).filter((d) => (d.language || []).includes('ger') && (d.language || []).includes('eng')).slice(0, 3);
+  const out = [];
+  for (const w of works) {
+    const ed = await get(`https://openlibrary.org${w.key}/editions.json?limit=200`);
+    const by = { de: new Map(), en: new Map() };
+    for (const e of ed?.entries || []) {
+      const langs = (e.languages || []).map((l) => l.key);
+      const k = langs.includes('/languages/ger') ? 'de' : langs.includes('/languages/eng') ? 'en' : null;
+      if (!k || !e.title) continue;
+      const t = e.title.trim(), key = fold(t);
+      const year = (String(e.publish_date || '').match(/\d{4}/) || [])[0];
+      const prev = by[k].get(key);
+      if (!prev || (year && (!prev.year || year < prev.year))) by[k].set(key, { title: t, year, publisher: (e.publishers || [])[0] || prev?.publisher || '' });
+    }
+    if (by.de.size && by.en.size) out.push({ author: (w.author_name || [])[0] || '', year: w.first_publish_year, de: [...by.de.values()].slice(0, 3), en: [...by.en.values()].slice(0, 3) });
+  }
+  editionCache.set(q, out);
+  return out;
+}
+function editionsHtml(list) {
+  if (!list.length) return '';
+  const own = (t) => { const f = fold(t); return books.find((b) => [b.title, origTitle(b)].some((x) => { const g = fold(x); return g && (g === f || (f.length >= 6 && (g.startsWith(f + ' ') || g.startsWith(f + ':') || g.includes('(' + f + ')')))); })); };
+  const item = (e, author) => {
+    const mine = own(e.title);
+    const q = encodeURIComponent(`${e.title} ${author}`.trim());
+    return `<li><span class="more-title">${mine ? `<a href="${link(mine)}">${esc(e.title)}</a> <span class="muted">(im Regal)</span>` : esc(e.title)}${e.year ? ` <span class="muted">(${esc(e.year)}${e.publisher ? `, ${esc(e.publisher)}` : ''})</span>` : ''}</span>
+      ${mine ? '' : `<span class="more-links"><a class="shop" href="https://www.audible.de/search?keywords=${q}" target="_blank" rel="noopener">Audible</a> <a class="shop" href="https://www.amazon.de/s?k=${q}&i=stripbooks" target="_blank" rel="noopener">Amazon</a></span>`}</li>`;
+  };
+  return `<h2>Ausgaben auf Deutsch und Englisch</h2><p class="muted" style="margin:0 0 8px">Gefunden über Open Library.</p>` + list.map((w) => `
+    <div class="editions"><div class="ed-head">${esc(w.author)}${w.year ? ` · Original ${esc(w.year)}` : ''}</div>
+    <div class="ed-lang">Deutsch</div><ul class="more-list">${w.de.map((e) => item(e, w.author)).join('')}</ul>
+    <div class="ed-lang">Englisch</div><ul class="more-list">${w.en.map((e) => item(e, w.author)).join('')}</ul></div>`).join('');
+}
 function searchBooks(q) {
   const words = fold(q).split(/\s+/).filter(Boolean);
   if (!words.length) return [];
   return books.filter((b) => {
-    const hay = fold([b.title, b.author, b.narrator, b.series, (b.tags || []).join(' '), b.publisher, b.isbn, b.asin].join(' '));
+    const hay = fold([b.title, origTitle(b), b.author, b.narrator, b.series, (b.tags || []).join(' '), b.publisher, b.isbn, b.asin].join(' '));
     return words.every((w) => hay.includes(w));
   }).sort((a, b) => {
     const ta = fold(a.title).startsWith(fold(q)) ? 0 : 1, tb = fold(b.title).startsWith(fold(q)) ? 0 : 1;
@@ -545,16 +585,24 @@ function renderSearch(q = '') {
     <form class="search-form" role="search" onsubmit="return false">
       <input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Titel, Autor:in, Serie, Sprecher:in …" value="${esc(q)}" aria-label="Suche">
     </form>
-    <div id="search-results"></div>`;
+    <div id="search-results"></div><div id="search-editions"></div>`;
   const input = document.getElementById('q');
   const out = document.getElementById('search-results');
+  const edOut = document.getElementById('search-editions');
+  let te;
   const show = () => {
     const v = input.value.trim();
     const hit = searchBooks(v);
     history.replaceState(null, '', v ? `#/suche/${encodeURIComponent(v)}` : '#/suche');
     route._last = location.hash.slice(1);
-    if (!v) { out.innerHTML = '<p class="muted">Mindestens ein Suchwort eingeben. Mehrere Wörter müssen alle vorkommen.</p>'; return; }
-    if (!hit.length) { out.innerHTML = `<p class="muted">Nichts gefunden für „${esc(v)}“.</p>`; return; }
+    clearTimeout(te); edOut.innerHTML = '';
+    if (v.length >= 3) te = setTimeout(async () => {
+      edOut.innerHTML = '<p class="muted">Suche Ausgaben auf Deutsch und Englisch …</p>';
+      const list = await findEditions(v);
+      if (input.value.trim() === v) edOut.innerHTML = editionsHtml(list);
+    }, 700);
+    if (!v) { out.innerHTML = '<p class="muted">Mindestens ein Suchwort eingeben. Mehrere Wörter müssen alle vorkommen. Gesucht wird auch im Originaltitel, und darunter erscheinen die deutschen und englischen Ausgaben.</p>'; return; }
+    if (!hit.length) { out.innerHTML = `<p class="muted">Nichts in deinem Regal gefunden für „${esc(v)}“.</p>`; return; }
     const shown = hit.slice(0, 60);
     out.innerHTML = `<p class="muted" style="margin:0">${hit.length} Treffer${hit.length > shown.length ? `, die ersten ${shown.length} angezeigt` : ''}</p>
       ${shelfHtml(shown)}<div class="cards">${shown.map(cardHtml).join('')}</div>`;

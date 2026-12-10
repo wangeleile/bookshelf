@@ -351,3 +351,7 @@ a.btn.shop { font-weight: 400; }
 .fab-add:hover, .fab-add:focus-visible { filter: brightness(1.1); }
 .fab-add[hidden] { display: none; }
 .foot { padding-bottom: calc(90px + env(safe-area-inset-bottom)); }
+
+.editions { margin: 0 0 18px; }
+.ed-head { font-weight: 600; margin: 8px 0 2px; }
+.ed-lang { font-variant-caps: all-small-caps; letter-spacing: .06em; color: var(--muted); margin-top: 6px; }
