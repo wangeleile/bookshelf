@@ -6895,6 +6895,19 @@
       "dateEstimated": true
     },
     {
+      "id": "marlon-james-the-disappearers",
+      "added": "2026-12-10",
+      "type": "book",
+      "title": "The Disappearers",
+      "author": "Marlon James",
+      "total": 640,
+      "status": "want",
+      "published": "2026",
+      "isbn": "9780593717202",
+      "cover": "https://covers.openlibrary.org/b/id/15273668-L.jpg",
+      "color": "#60652b"
+    },
+    {
       "type": "book",
       "title": "Home: Habitat, Range, Niche, Territory",
       "author": "Martha Wells",
