@@ -417,14 +417,22 @@
       "title": "Der Astronaut — Project Hail Mary",
       "author": "Andy Weir",
       "total": 560,
-      "status": "reading",
+      "status": "read",
       "started": "2026-12-10",
       "published": "2026",
       "isbn": "9783453324329",
       "cover": "https://covers.openlibrary.org/b/id/15415513-L.jpg",
       "publisher": "Heyne",
       "language": "Deutsch",
-      "color": "#3d4040"
+      "color": "#3d4040",
+      "finished": "2026-12-10",
+      "progress": 560,
+      "log": [
+        {
+          "date": "2026-12-10",
+          "note": "Fertig"
+        }
+      ]
     },
     {
       "type": "audiobook",
