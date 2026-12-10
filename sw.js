@@ -1,5 +1,5 @@
 // Netzwerk zuerst, Cache als Offline-Fallback.
-const CACHE = 'bookshelf-v6';
+const CACHE = 'bookshelf-v7';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (e) => {

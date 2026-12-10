@@ -340,3 +340,14 @@ a.btn.shop { font-weight: 400; }
 .news-foot { font-size: .95rem; margin-top: 24px; }
 .news-kind.hinweis { background: #777; }
 @media (max-width: 480px) { .nav-search-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .nav { gap: 4px 16px; } }
+
+/* Schwebender Plus-Knopf zum Eintragen, immer sichtbar (ohne Token führt er zur Freischaltung) */
+.fab-add {
+  position: fixed; z-index: 60; right: calc(18px + env(safe-area-inset-right)); bottom: calc(18px + env(safe-area-inset-bottom));
+  width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: var(--teal); color: #fff !important; text-decoration: none; font-size: 36px; line-height: 1; font-weight: 400;
+  box-shadow: 0 4px 14px rgba(0,0,0,.35); padding-bottom: 4px;
+}
+.fab-add:hover, .fab-add:focus-visible { filter: brightness(1.1); }
+.fab-add[hidden] { display: none; }
+.foot { padding-bottom: calc(90px + env(safe-area-inset-bottom)); }

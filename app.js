@@ -628,7 +628,7 @@ function bindQuickTrack(b) {
 
 // Formular für Neu & Bearbeiten
 function renderForm(id) {
-  if (!canEdit()) { location.hash = '#/login'; return; }
+  if (!canEdit()) { try { sessionStorage.setItem('after_login', location.hash); } catch {} location.hash = '#/login'; return; }
   const existing = id ? books.find((b) => b.id === id) : null;
   if (id && !existing) { app.innerHTML = '<div class="empty">Eintrag nicht gefunden.</div>'; return; }
   const b = existing || { type: 'book', status: 'reading', rating: 0, tags: [], quotes: [] };
@@ -902,6 +902,7 @@ function renderLogin() {
     <button class="btn" id="cover-repair">Fehlende Cover suchen</button><div id="cover-log" class="muted" style="margin-top:8px;white-space:pre-line"></div></div>` : `
     <form class="form panel" id="login">
       <p style="margin:0">Zum Bearbeiten braucht dieses Gerät einmalig einen GitHub-Token. Er bleibt nur in diesem Browser gespeichert.</p>
+      <p style="margin:0" class="muted">iPhone: Die App auf dem Home-Bildschirm hat einen eigenen Speicher, getrennt von Safari. Der Token muss deshalb einmal direkt in der App eingefügt werden, auch wenn Safari schon freigeschaltet ist.</p>
       <ol style="margin:0;padding-left:22px">
         <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Fine-grained Token erstellen</a></li>
         <li>Repository access: <b>Only select repositories</b> → <b>${esc(CONFIG.repo)}</b></li>
@@ -920,7 +921,7 @@ function renderLogin() {
     const perm = r.ok ? (await r.json()).permissions : null;
     if (!perm?.push) { toast('Token funktioniert nicht oder hat keine Schreibrechte.', 5000); return; }
     try { localStorage.setItem('gh_token', t); } catch { toast('Browser erlaubt kein Speichern.'); return; }
-    await load(); updateChrome(); toast('Freigeschaltet'); location.hash = '#/';
+    await load(); updateChrome(); toast('Freigeschaltet'); let next = '#/'; try { next = sessionStorage.getItem('after_login') || '#/'; sessionStorage.removeItem('after_login'); } catch {} location.hash = next;
   });
 }
 
@@ -1009,6 +1010,7 @@ function updateChrome() {
 }
 function route() {
   const h = location.hash.slice(1) || '/';
+  { const fab = document.getElementById('fab-add'); if (fab) fab.hidden = /^\/(add|edit|login)/.test(h); }
   const parts = h.split('/').filter(Boolean).map(decodeURIComponent);
   document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('active', a.dataset.nav === parts[0]));
   updateChrome();
