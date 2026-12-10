@@ -692,6 +692,7 @@ function renderForm(id) {
       <div class="results" id="results"></div>
     </div>`}
     <form class="form" id="edit">
+      <div id="lang-switch"></div>
       <div class="seg">${radio('type', 'book', 'Buch', b.type)}${radio('type', 'audiobook', 'Hörbuch', b.type)}</div>
       <label class="field"><span>Titel *</span><input name="title" required value="${esc(b.title)}"></label>
       <label class="field"><span>Autor:in</span><input name="author" value="${esc(b.author)}"></label>
@@ -712,6 +713,10 @@ function renderForm(id) {
       <div class="row">
         <label class="field"><span>Erschienen</span><input name="published" value="${esc(b.published)}" inputmode="numeric"></label>
         <label class="field"><span>ISBN</span><input name="isbn" value="${esc(b.isbn)}" inputmode="numeric"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Verlag</span><input name="publisher" value="${esc(b.publisher)}"></label>
+        <label class="field"><span>Sprache</span><select name="language">${['', 'Deutsch', 'Englisch'].map((l) => `<option value="${l}" ${(b.language || '') === l ? 'selected' : ''}>${l || '–'}</option>`).join('')}</select></label>
       </div>
       <label class="field"><span>Cover-URL</span><input name="cover" type="url" value="${esc(b.cover)}"></label>
       <label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" name="hidden" ${b.hidden ? 'checked' : ''} style="width:auto;min-height:0"> Ausblenden (z. B. Kinderhörbuch, erscheint nirgends auf der Seite)</label>
@@ -754,6 +759,7 @@ function renderForm(id) {
       quotes: fd.get('quotes').split(/\n\s*\n/).map((q) => q.trim()).filter(Boolean),
       tags: fd.get('tags').split(',').map((t) => t.trim().toLowerCase()).filter(Boolean),
       published: fd.get('published').trim(), isbn: fd.get('isbn').trim(), cover: fd.get('cover').trim(),
+      publisher: fd.get('publisher').trim(), language: fd.get('language'),
       color: fd.get('autocolor') ? '' : fd.get('color'),
       favorite: !!fd.get('favorite'),
       hidden: !!fd.get('hidden'),
@@ -769,7 +775,7 @@ function renderForm(id) {
         const i = list.findIndex((x) => x.id === newId);
         if (i >= 0) {
           // Felder, die das Formular nicht kennt (Goodreads-ID, Klappentext, Verlauf …), bleiben erhalten
-          const FORM = ['type', 'title', 'author', 'narrator', 'total', 'series', 'status', 'started', 'finished', 'rating', 'review', 'quotes', 'tags', 'published', 'isbn', 'cover', 'color', 'favorite', 'hidden'];
+          const FORM = ['type', 'title', 'author', 'narrator', 'total', 'series', 'status', 'started', 'finished', 'rating', 'review', 'quotes', 'tags', 'published', 'isbn', 'cover', 'color', 'favorite', 'hidden', 'publisher', 'language'];
           const keep = Object.fromEntries(Object.entries(list[i]).filter(([k]) => !FORM.includes(k)));
           list[i] = { ...keep, ...data };
         } else list.push({ id: newId, added: today(), ...data });
@@ -801,7 +807,7 @@ function renderForm(id) {
         results.innerHTML = '<div class="muted">Suche …</div>';
         try {
           const isIsbn = /^[\d-]{10,17}x?$/i.test(q);
-          const url = `https://openlibrary.org/search.json?${isIsbn ? 'isbn' : 'q'}=${encodeURIComponent(isIsbn ? q.replace(/-/g, '') : q)}&limit=8&fields=title,author_name,first_publish_year,cover_i,isbn,number_of_pages_median`;
+          const url = `https://openlibrary.org/search.json?${isIsbn ? 'isbn' : 'q'}=${encodeURIComponent(isIsbn ? q.replace(/-/g, '') : q)}&limit=8&fields=key,title,author_name,first_publish_year,cover_i,isbn,number_of_pages_median,language`;
           const docs = (await (await fetch(url)).json()).docs || [];
           if (!docs.length) { results.innerHTML = '<div class="muted">Nichts gefunden. Du kannst die Felder auch von Hand ausfüllen.</div>'; return; }
           results.innerHTML = docs.map((d, i) => `<button type="button" class="result" data-i="${i}">
@@ -819,11 +825,54 @@ function renderForm(id) {
             results.innerHTML = '';
             lookup.value = '';
             toast('Übernommen, bitte prüfen');
+            if (d.key) showLangSwitch(form, d.key);
           }));
         } catch { results.innerHTML = '<div class="muted">Suche gerade nicht erreichbar.</div>'; }
       }, 450);
     });
   }
+}
+
+// Nach Auswahl eines Suchtreffers: deutsche und englische Ausgabe anbieten, Klick füllt das Formular
+async function workEditions(key) {
+  const r = await fetch(`https://openlibrary.org${key}/editions.json?limit=300`).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+  const pick = { de: [], en: [] };
+  for (const e of r?.entries || []) {
+    const langs = (e.languages || []).map((l) => l.key);
+    const k = langs.includes('/languages/ger') ? 'de' : langs.includes('/languages/eng') ? 'en' : null;
+    if (k && e.title) pick[k].push(e);
+  }
+  const score = (e) => (e.isbn_13 || e.isbn_10 ? 4 : 0) + (e.covers?.length ? 2 : 0) + (e.publishers?.length ? 1 : 0) + (e.number_of_pages ? 1 : 0);
+  const best = (list) => {
+    if (!list.length) return null;
+    const e = [...list].sort((a, b) => score(b) - score(a))[0];
+    return { title: e.subtitle && !/^\d/.test(e.subtitle) ? `${e.title}: ${e.subtitle}` : e.title, isbn: (e.isbn_13 || [])[0] || (e.isbn_10 || [])[0] || '',
+      publisher: (e.publishers || [])[0] || '', year: (String(e.publish_date || '').match(/\d{4}/) || [])[0] || '',
+      cover: e.covers?.find((c) => c > 0) ? `https://covers.openlibrary.org/b/id/${e.covers.find((c) => c > 0)}-L.jpg` : '', pages: e.number_of_pages || '' };
+  };
+  return { de: best(pick.de), en: best(pick.en) };
+}
+async function showLangSwitch(form, key) {
+  const box = document.getElementById('lang-switch');
+  if (!box) return;
+  box.innerHTML = '<div class="lang-switch muted">Suche deutsche und englische Ausgabe …</div>';
+  const ed = await workEditions(key);
+  if (!ed.de && !ed.en) { box.innerHTML = ''; return; }
+  const LBL = { de: ['DE', 'Deutsche Ausgabe', 'Deutsch'], en: ['EN', 'Englische Ausgabe', 'Englisch'] };
+  const opt = (k) => { const e = ed[k]; if (!e) return `<div class="lang-opt ${k} off"><span class="lang-badge ${k}">${LBL[k][0]}</span> Keine ${LBL[k][1].toLowerCase()} gefunden</div>`;
+    return `<button type="button" class="lang-opt ${k}" data-lang="${k}"><span class="lang-badge ${k}">${LBL[k][0]}</span><span><b>${esc(e.title)}</b><br><span class="muted">${[e.publisher, e.year, e.isbn && `ISBN ${e.isbn}`].filter(Boolean).map(esc).join(' · ')}</span></span></button>`; };
+  box.innerHTML = `<div class="lang-switch"><div class="lang-switch-head">Diesen Titel gibt es ${ed.de && ed.en ? 'auf Deutsch und auf Englisch' : ed.de ? 'auf Deutsch' : 'auf Englisch'}. Tippen übernimmt die Daten der Ausgabe:</div>${opt('de')}${opt('en')}</div>`;
+  box.querySelectorAll('[data-lang]').forEach((btn) => btn.addEventListener('click', () => {
+    const e = ed[btn.dataset.lang];
+    form.title.value = e.title; form.isbn.value = e.isbn; form.publisher.value = e.publisher; form.published.value = e.year;
+    if (e.cover) form.cover.value = e.cover;
+    if (e.pages && form.type.value === 'book') form.total.value = e.pages;
+    form.language.value = LBL[btn.dataset.lang][2];
+    box.querySelectorAll('.lang-opt').forEach((x) => x.classList.toggle('active', x === btn));
+    toast(`${LBL[btn.dataset.lang][1]} übernommen`);
+  }));
+  // Vorauswahl: deutsche Ausgabe, falls vorhanden (Präferenz), sonst englische
+  box.querySelector(`[data-lang="${ed.de ? 'de' : 'en'}"]`)?.click();
 }
 
 // ---------- Statistik ----------
