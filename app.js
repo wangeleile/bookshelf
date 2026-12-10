@@ -566,8 +566,10 @@ function editionsHtml(list) {
   };
   return `<h2>Ausgaben auf Deutsch und Englisch</h2><p class="muted" style="margin:0 0 8px">Gefunden über Open Library.</p>` + list.map((w) => `
     <div class="editions"><div class="ed-head">${esc(w.author)}${w.year ? ` · Original ${esc(w.year)}` : ''}</div>
-    <div class="ed-lang">Deutsch</div><ul class="more-list">${w.de.map((e) => item(e, w.author)).join('')}</ul>
-    <div class="ed-lang">Englisch</div><ul class="more-list">${w.en.map((e) => item(e, w.author)).join('')}</ul></div>`).join('');
+    <div class="ed-cols">
+      <div class="ed-col de"><div class="ed-lang"><span class="lang-badge de">DE</span> Deutsche Ausgabe</div><ul class="more-list">${w.de.map((e) => item(e, w.author)).join('')}</ul></div>
+      <div class="ed-col en"><div class="ed-lang"><span class="lang-badge en">EN</span> Englische Ausgabe</div><ul class="more-list">${w.en.map((e) => item(e, w.author)).join('')}</ul></div>
+    </div></div>`).join('');
 }
 function searchBooks(q) {
   const words = fold(q).split(/\s+/).filter(Boolean);
