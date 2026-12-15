@@ -1,6 +1,6 @@
 {
-  "_hinweis": "Recherchiert am 4. 12. 2026 aus Verlags-, Autoren- und Datenbankseiten (jeweils verlinkt). Termine in der Zukunft können sich verschieben; „unsicher“ heißt: nur eine Quelle oder widersprüchliche Angaben. Deutsche Ausgaben sind angegeben, wo es eine gibt; sonst führen die Kauf-Links zur Suche.",
-  "stand": "2026-12-04",
+  "_hinweis": "Recherchiert am 4. 12. 2026, aktualisiert am 15. 12. 2026 aus Verlags-, Autoren- und Datenbankseiten (jeweils verlinkt). Termine in der Zukunft können sich verschieben; „unsicher“ heißt: nur eine Quelle oder widersprüchliche Angaben. Deutsche Ausgaben sind angegeben, wo es eine gibt; sonst führen die Kauf-Links zur Suche.",
+  "stand": "2026-12-15",
   "items": [
     {
       "prio": 1,
@@ -75,13 +75,17 @@
       "title": "The Infinite Extent",
       "no": 6,
       "date": "2026-09-10",
-      "dateText": "10. 9. 2026 oder 5. 1. 2027",
-      "uncertain": true,
-      "note": "Band 6 nach „Wir sind verschollen“. Die Quellen widersprechen sich beim Termin (Hörbuch/E-Book vs. Hardcover). Ein Band 7 ist für 2027 angekündigt, noch ohne Titel. Deutsche Ausgabe noch nicht angekündigt.",
+      "dateText": "Hörbuch 10. 9. 2026, Druckausgabe 5. 1. 2027",
+      "uncertain": false,
+      "note": "Band 6 nach „Wir sind verschollen“. Als Hörbuch (Sprecher Ray Porter) seit September 2026 erschienen; die gedruckte Ausgabe folgt laut Händlerangaben im Januar 2027. Ein Band 7 ist für 2027 angekündigt, noch ohne Titel. Deutsche Ausgabe noch nicht angekündigt.",
       "sources": [
         {
           "label": "Rising Shadow",
           "url": "https://www.risingshadow.net/book/73538-the-infinite-extent"
+        },
+        {
+          "label": "FanFiAddict (Rezension, Hörbuch erschienen)",
+          "url": "https://fanfiaddict.com/review-the-infinite-extent-bobiverse-6-by-dennis-e-taylor/"
         },
         {
           "label": "Barnes & Noble",
@@ -156,13 +160,41 @@
     },
     {
       "prio": 1,
+      "kind": "autor",
+      "series": "Hierarchy Reihe",
+      "seriesLabel": "vom Hierarchy-Autor",
+      "author": "James Islington",
+      "title": "Scion",
+      "date": "2026-09-01",
+      "note": "Islingtons erster Science-Fiction-Roman (Cyberpunk): Die genetisch optimierte Attentäterin Azure jagt Reiche, die sich mit Lebensverlängerung unsterblich machen. Laut Books of Brilliance Auftakt einer neuen Reihe. Englisch bei Saga Press/Gollancz erschienen; eine deutsche Ausgabe ist nicht angekündigt.",
+      "sources": [
+        {
+          "label": "Simon & Schuster",
+          "url": "https://www.simonandschuster.ca/books/Scion/James-Islington/9781668239247"
+        },
+        {
+          "label": "Books of Brilliance",
+          "url": "https://booksofbrilliance.com/2026/09/11/scion-james-islington-bestseller-sci-fi-novel/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
       "kind": "spinoff",
       "series": "Scythe",
       "author": "Neal Shusterman",
       "title": "Rising Thunder",
       "date": "2026-12-01",
-      "note": "Auftakt der Prequel-Trilogie „First Blades“: die Zeit, bevor der Thunderhead entsteht. Am 1. 12. 2026 erschienen (laut Termin, Bestätigung nach Erscheinen nicht geprüft). Deutsche Ausgabe noch nicht angekündigt.",
+      "note": "Auftakt der Prequel-Trilogie „First Blades“: die Zeit, bevor der Thunderhead entsteht. Im Original am 1. 12. 2026 erschienen. Die deutsche Ausgabe „Rising Thunder – Das Erwachen der Scythe“ ist bei Fischer Sauerländer für den 10. 3. 2027 angekündigt (gebunden, 24 €).",
       "sources": [
+        {
+          "label": "Simon & Schuster",
+          "url": "https://www.simonandschuster.com/books/Rising-Thunder/Neal-Shusterman/First-Blades/9781665972086"
+        },
+        {
+          "label": "Fischer Sauerländer (deutsche Ausgabe)",
+          "url": "https://www.fischer-sauerlaender.de/autor/neal-shusterman-1006851"
+        },
         {
           "label": "Kirkus",
           "url": "https://www.kirkusreviews.com/book-reviews/neal-shusterman/rising-thunder/"
@@ -171,7 +203,8 @@
           "label": "Reactor",
           "url": "https://reactormag.com/cover-reveal-and-excerpt-rising-thunder-by-neal-shusterman/"
         }
-      ]
+      ],
+      "titleDe": "Rising Thunder – Das Erwachen der Scythe"
     },
     {
       "prio": 1,
@@ -328,6 +361,28 @@
     },
     {
       "prio": 2,
+      "kind": "angekuendigt",
+      "series": "Dungeon Crawler Carl",
+      "author": "Matt Dinniman",
+      "title": "The Beautiful Place",
+      "no": 9,
+      "date": "2027",
+      "dateText": "erwartet 2027, ohne Termin",
+      "uncertain": true,
+      "note": "Arbeitstitel von Band 9. Dinniman schreibt Band 9 und 10 als ein Buch und veröffentlicht sie getrennt; Titel und Termin sind noch nicht fest.",
+      "sources": [
+        {
+          "label": "Rising Shadow",
+          "url": "https://www.risingshadow.net/book/81798-the-beautiful-place"
+        },
+        {
+          "label": "CinemaBlend",
+          "url": "https://www.cinemablend.com/streaming-news/dungeon-crawler-carl-book-9-10-blame-matt-dinniman"
+        }
+      ]
+    },
+    {
+      "prio": 2,
       "kind": "neu",
       "series": "Peter Grant",
       "author": "Ben Aaronovitch",
@@ -441,10 +496,14 @@
       "series": "Monster Hunter International",
       "author": "Larry Correia",
       "title": "Monster Hunter Alien Files: First Contact",
-      "date": "2026-12",
-      "uncertain": true,
-      "note": "Ableger mit Les Johnson, für Dezember 2026 angekündigt. Die Hauptbände „Trespass“ und „Omega“ haben noch keinen Termin.",
+      "date": "2026-12-08",
+      "uncertain": false,
+      "note": "Ableger mit Les Johnson, am 8. 12. 2026 bei Baen erschienen. Die Hauptbände „Trespass“ und „Omega“ haben noch keinen Termin.",
       "sources": [
+        {
+          "label": "Simon & Schuster",
+          "url": "https://www.simonandschuster.ca/books/Monster-Hunter-Alien-Files-First-Contact/Larry-Correia/Monster-Hunter/9781668073575"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Larry_Correia_bibliography"
