@@ -368,16 +368,24 @@ function renderDetail(id) {
 }
 
 // Teilen: auf dem Handy über das System-Teilen-Menü (WhatsApp, Signal, Mail …), sonst Link kopieren
-const PUBLIC_URL = 'https://wangeleile.github.io/bookshelf/';
-function shareText(b) {
-  const r = Number(b.rating) || 0;
-  return [`„${b.title}“${b.author ? ` von ${b.author}` : ''}`, isAudio(b) ? '(Hörbuch)' : '', r ? `– meine Bewertung: ${'★'.repeat(r)}${'☆'.repeat(5 - r)}` : ''].filter(Boolean).join(' ');
+function amazonUrl(b) {
+  const i10 = isbn10(b.isbn);
+  return i10 ? `https://www.amazon.de/dp/${i10}` : `https://www.amazon.de/s?k=${encodeURIComponent(`${b.title} ${b.author || ''}`.trim())}&i=stripbooks`;
 }
-const shareUrl = (b) => `${PUBLIC_URL}#/b/${encodeURIComponent(b.id)}`;
-const waLink = (b) => `https://wa.me/?text=${encodeURIComponent(`${shareText(b)}\n${shareUrl(b)}`)}`;
+function summary2(b) {
+  const t = String(b.description || '').replace(/\s*\(Original:[^)]*\)\s*$/, '').replace(/\s+/g, ' ').trim();
+  if (!t) return '';
+  const parts = t.match(/[^.!?…]+[.!?…]+["“”»«]?/g) || [t];
+  return parts.slice(0, 2).map((x) => x.trim()).join(' ');
+}
+// Reiner Text ohne Link aufs Regal: Empfehlung, Titel, zwei Sätze, Amazon-Link
+function shareText(b) {
+  return [`Hi, dieses ${isAudio(b) ? 'Hörbuch' : 'Buch'} kann ich dir empfehlen:`, `„${b.title}“${b.author ? ` von ${b.author}` : ''}`, summary2(b), amazonUrl(b)].filter(Boolean).join('\n\n');
+}
+const waLink = (b) => `https://wa.me/?text=${encodeURIComponent(shareText(b))}`;
 async function shareBook(b) {
-  if (navigator.share) { try { await navigator.share({ title: b.title, text: shareText(b), url: shareUrl(b) }); } catch {} return; }
-  try { await navigator.clipboard.writeText(`${shareText(b)}\n${shareUrl(b)}`); toast('Link kopiert'); } catch { location.href = waLink(b); }
+  if (navigator.share) { try { await navigator.share({ text: shareText(b) }); } catch {} return; }
+  try { await navigator.clipboard.writeText(shareText(b)); toast('Text kopiert'); } catch { location.href = waLink(b); }
 }
 
 // Ranking: eigene Bewertung zuerst, Goodreads-Schnitt als Vergleich (bei Hörbüchern ohne Goodreads: Audible)
