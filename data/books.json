@@ -5763,29 +5763,30 @@
       "dateEstimated": true
     },
     {
+      "goodreads": "17855293",
+      "source": "goodreads",
+      "added": "2015-05-09",
+      "description": "Die große Serienverfilmung der Erfolgsreihe nun auf Netflix LONDON, ENGLAND: In den Straßen geht des Nachts das Grauen um. Unerklärliche Todesfälle ereignen sich, Menschen verschwinden und um die Ecken wabern Schatten, die sich nur zu oft in tödliche von Geisterwesen ausgesandte Plasmanebel verwandeln. Denn seit Jahrzehnten wird Großbritannien von einer wahren Epidemie an Geistererscheinungen heimgesucht. Überall im Land haben sich Agenturen gebildet, die in den heimgesuchten Häusern Austreibungen vornehmen. So auch die drei Agenten von »Lockwood & Co.« Dem jungen Team um den charismatischen Anthony Lockwood steht in ihrem ersten Abenteuer ein hochgefährlicher und zutiefst dubioser Auftrag bevor. Dieser führt sie in eines der verrufensten Herrenhäuser des Landes und stellt sie auf eine Probe, bei der es um nichts weniger als Leben oder Tod geht ... Die faszinierende Fantasy-Reihe des …",
+      "id": "jonathan-stroud-die-seufzende-wendeltreppe",
+      "avgRating": 4.24,
+      "dateEstimated": true,
       "type": "book",
       "title": "Die seufzende Wendeltreppe",
       "author": "Jonathan Stroud",
-      "status": "read",
-      "goodreads": "17855293",
-      "source": "goodreads",
-      "series": "Lockwood & Co. #1",
       "total": 412,
-      "rating": 3,
+      "series": "Lockwood & Co. #1",
+      "status": "read",
       "finished": "2013-10-01",
-      "added": "2015-05-09",
+      "rating": 5,
+      "tags": [
+        "young adult"
+      ],
       "published": "2013",
       "isbn": "9783570156179",
       "cover": "https://books.google.com/books/content?id=XRxBAAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "publisher": "cbj Verlag",
-      "description": "Die große Serienverfilmung der Erfolgsreihe nun auf Netflix LONDON, ENGLAND: In den Straßen geht des Nachts das Grauen um. Unerklärliche Todesfälle ereignen sich, Menschen verschwinden und um die Ecken wabern Schatten, die sich nur zu oft in tödliche von Geisterwesen ausgesandte Plasmanebel verwandeln. Denn seit Jahrzehnten wird Großbritannien von einer wahren Epidemie an Geistererscheinungen heimgesucht. Überall im Land haben sich Agenturen gebildet, die in den heimgesuchten Häusern Austreibungen vornehmen. So auch die drei Agenten von »Lockwood & Co.« Dem jungen Team um den charismatischen Anthony Lockwood steht in ihrem ersten Abenteuer ein hochgefährlicher und zutiefst dubioser Auftrag bevor. Dieser führt sie in eines der verrufensten Herrenhäuser des Landes und stellt sie auf eine Probe, bei der es um nichts weniger als Leben oder Tod geht ... Die faszinierende Fantasy-Reihe des …",
-      "tags": [
-        "young adult"
-      ],
-      "id": "jonathan-stroud-die-seufzende-wendeltreppe",
       "color": "#2a4643",
-      "avgRating": 4.24,
-      "dateEstimated": true
+      "favorite": true
     },
     {
       "type": "audiobook",
