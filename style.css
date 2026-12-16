@@ -375,3 +375,22 @@ a.btn.shop { font-weight: 400; }
 .lang-opt.active.en { border-color: #2f5f7a; }
 .lang-opt.off { opacity: .6; cursor: default; }
 .lang-opt .lang-badge { margin-top: 2px; flex: none; }
+
+/* Ranking */
+.rank-wrap { overflow-x: auto; }
+table.rank { width: 100%; border-collapse: collapse; font-size: 1rem; }
+.rank th { text-align: left; font-weight: 600; border-bottom: 2px solid rgba(0,0,0,.2); padding: 6px 6px; font-variant-caps: all-small-caps; letter-spacing: .04em; }
+.rank td { border-bottom: 1px solid rgba(0,0,0,.1); padding: 7px 6px; vertical-align: top; }
+.rank .rk { color: var(--muted); width: 2.2em; text-align: right; }
+.rank .mine, .rank .gr, .rank .diff { white-space: nowrap; }
+.rank .gr, .rank .diff { text-align: right; }
+.rank .diff.up { color: #2e7d32; } .rank .diff.down { color: #b23b2e; }
+.rank .small, .small { font-size: .85rem; }
+.rank .stars { font-size: .9rem; }
+.btn.wa { background: #25d366; border-color: #25d366; color: #fff; }
+@media (max-width: 640px) {
+  table.rank { font-size: .95rem; }
+  .rank th:nth-child(5), .rank td.diff { display: none; }
+  .rank .stars { font-size: .72rem; letter-spacing: -.5px; }
+  .rank td { padding: 7px 3px; }
+}

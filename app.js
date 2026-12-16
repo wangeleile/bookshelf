@@ -247,7 +247,7 @@ function yearsNav(cur) {
   const ys = [...new Set(books.filter((b) => b.status === 'read').map(yearOf).filter(Boolean))].sort().reverse();
   const items = ys.map((y) => (y === cur ? `<span class="cur">${y}</span>` : `<a href="#/log/${y}">${y}</a>`));
   items.push(cur === 'alle' ? '<span class="cur">alle</span>' : '<a href="#/log/alle">alle</a>');
-  items.push('<a href="#/stats">Statistik</a>');
+  items.push('<a href="#/stats">Statistik</a>', '<a href="#/ranking">Ranking</a>');
   return `<nav class="years-nav">${items.join('<span class="dot">·</span>')}</nav>`;
 }
 function readingAlert() {
@@ -360,10 +360,54 @@ function renderDetail(id) {
     ${paragraphs.length ? `<h2 id="kommentar">Kommentar</h2><article class="review">${paragraphs.map((x) => `<p>${esc(x)}</p>`).join('')}</article>` : ''}
     ${b.quotes?.length ? `<h2 id="zitate">Zitate</h2>${b.quotes.map((q) => `<blockquote class="quote">${esc(q)}</blockquote>`).join('')}` : ''}
     ${log.length ? `<h2 id="verlauf">Verlauf</h2><ul class="log-list">${log.map((l) => `<li><time>${fmtDate(l.date)}</time><span>${l.progress != null ? `<b>${esc(fmtAmount(b, l.progress))}</b> ` : ''}${esc(l.note || '')}</span></li>`).join('')}</ul>` : ''}
-    ${canEdit() ? `<div class="actions"><a class="btn" href="#/edit/${encodeURIComponent(b.id)}">Bearbeiten</a></div>` : ''}
+    <div class="actions"><button type="button" class="btn" id="share">Teilen</button><a class="btn wa" href="${esc(waLink(b))}" target="_blank" rel="noopener">WhatsApp</a>${canEdit() ? `<a class="btn" href="#/edit/${encodeURIComponent(b.id)}">Bearbeiten</a>` : ''}</div>
     </div>`;
+  document.getElementById('share')?.addEventListener('click', () => shareBook(b));
   app.querySelectorAll('[data-jump]').forEach((a) => a.addEventListener('click', () => document.getElementById(a.dataset.jump)?.scrollIntoView({ behavior: 'smooth' })));
   if (canEdit()) bindQuickTrack(b);
+}
+
+// Teilen: auf dem Handy über das System-Teilen-Menü (WhatsApp, Signal, Mail …), sonst Link kopieren
+const PUBLIC_URL = 'https://wangeleile.github.io/bookshelf/';
+function shareText(b) {
+  const r = Number(b.rating) || 0;
+  return [`„${b.title}“${b.author ? ` von ${b.author}` : ''}`, isAudio(b) ? '(Hörbuch)' : '', r ? `– meine Bewertung: ${'★'.repeat(r)}${'☆'.repeat(5 - r)}` : ''].filter(Boolean).join(' ');
+}
+const shareUrl = (b) => `${PUBLIC_URL}#/b/${encodeURIComponent(b.id)}`;
+const waLink = (b) => `https://wa.me/?text=${encodeURIComponent(`${shareText(b)}\n${shareUrl(b)}`)}`;
+async function shareBook(b) {
+  if (navigator.share) { try { await navigator.share({ title: b.title, text: shareText(b), url: shareUrl(b) }); } catch {} return; }
+  try { await navigator.clipboard.writeText(`${shareText(b)}\n${shareUrl(b)}`); toast('Link kopiert'); } catch { location.href = waLink(b); }
+}
+
+// Ranking: eigene Bewertung zuerst, Goodreads-Schnitt als Vergleich (bei Hörbüchern ohne Goodreads: Audible)
+let rankSort = 'mine', rankType = 'all';
+function renderRanking() {
+  const community = (b) => b.avgRating || b.audibleRating || null;
+  const src = (b) => (b.avgRating ? 'Goodreads' : b.audibleRating ? 'Audible' : '');
+  let list = books.filter((b) => (b.status === 'read' || b.status === 'abandoned') && (rankType === 'all' || b.type === rankType));
+  list = rankSort === 'mine'
+    ? list.filter((b) => b.rating).sort((a, b) => b.rating - a.rating || (community(b) || 0) - (community(a) || 0) || a.title.localeCompare(b.title, 'de'))
+    : list.filter(community).sort((a, b) => community(b) - community(a) || (b.rating || 0) - (a.rating || 0));
+  const btn = (k, v, cur, l) => `<button type="button" data-${k}="${v}" aria-pressed="${cur === v}">${l}</button>`;
+  let rank = 0, prev = null;
+  const rows = list.map((b, i) => {
+    const key = rankSort === 'mine' ? b.rating : community(b);
+    if (key !== prev) { rank = i + 1; prev = key; }
+    const c = community(b), diff = b.rating && c ? b.rating - c : null;
+    return `<tr><td class="rk">${rank}</td>
+      <td><a href="${link(b)}">${esc(b.title)}</a><div class="muted small">${esc(b.author || '')}${isAudio(b) ? ' · Hörbuch' : ''}</div></td>
+      <td class="mine">${b.rating ? stars(b.rating) : '<span class="muted">–</span>'}</td>
+      <td class="gr">${c ? `${c.toFixed(2).replace('.', ',')}<div class="muted small">${src(b)}</div>` : '<span class="muted">–</span>'}</td>
+      <td class="diff ${diff == null ? '' : diff >= 0.5 ? 'up' : diff <= -0.5 ? 'down' : ''}">${diff == null ? '' : (diff > 0 ? '+' : '') + diff.toFixed(1).replace('.', ',')}</td></tr>`;
+  }).join('');
+  app.innerHTML = `<h1>Ranking</h1>
+    <div class="filters">${btn('sort', 'mine', rankSort, 'nach meiner Bewertung')}${btn('sort', 'gr', rankSort, 'nach Goodreads')}</div>
+    <div class="filters">${btn('rt', 'all', rankType, 'alles')}${btn('rt', 'book', rankType, 'Bücher')}${btn('rt', 'audiobook', rankType, 'Hörbücher')}</div>
+    <p class="muted" style="margin:4px 0 10px">${list.length} Titel. „Differenz“ = meine Sterne minus Durchschnitt der Community (grün: mir besser gefallen, rot: schlechter). Wo Goodreads fehlt, steht der Audible-Schnitt.</p>
+    <div class="rank-wrap"><table class="rank"><thead><tr><th>#</th><th>Titel</th><th>Ich</th><th>Ø</th><th>Diff.</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  app.querySelectorAll('[data-sort]').forEach((el) => el.addEventListener('click', () => { rankSort = el.dataset.sort; renderRanking(); }));
+  app.querySelectorAll('[data-rt]').forEach((el) => el.addEventListener('click', () => { rankType = el.dataset.rt; renderRanking(); }));
 }
 
 // Serien: "Name #3" → Name + Bandnummer; Ausgabe-Zusätze ignorieren
@@ -1125,6 +1169,7 @@ function route() {
   else if (p0 === 'add') renderForm(null);
   else if (p0 === 'edit') renderForm(parts.slice(1).join('/'));
   else if (p0 === 'stats') renderStats();
+  else if (p0 === 'ranking') renderRanking();
   else if (p0 === 'news') renderNews();
   else if (p0 === 'login') renderLogin();
   else renderHome();
