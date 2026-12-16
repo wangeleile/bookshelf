@@ -394,3 +394,6 @@ table.rank { width: 100%; border-collapse: collapse; font-size: 1rem; }
   .rank .stars { font-size: .72rem; letter-spacing: -.5px; }
   .rank td { padding: 7px 3px; }
 }
+
+.rank tr.rank-sep td { background: #4a2c17; color: #f1d48a; font-weight: 600; padding: 6px 10px; border-bottom: 0; letter-spacing: .03em; }
+.rank tr.rank-sep .muted { color: #d8c79a; font-weight: 400; }

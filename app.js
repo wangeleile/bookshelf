@@ -388,14 +388,22 @@ function renderRanking() {
   let list = books.filter((b) => (b.status === 'read' || b.status === 'abandoned') && (rankType === 'all' || b.type === rankType));
   list = rankSort === 'mine'
     ? list.filter((b) => b.rating).sort((a, b) => b.rating - a.rating || (community(b) || 0) - (community(a) || 0) || a.title.localeCompare(b.title, 'de'))
-    : list.filter(community).sort((a, b) => community(b) - community(a) || (b.rating || 0) - (a.rating || 0));
+    : list.filter((b) => b.avgRating).sort((a, b) => b.avgRating - a.avgRating || (b.rating || 0) - (a.rating || 0));
+  // Trenner: eigene Sterne je Stufe, Goodreads in 0,5er-Stufen
+  const bucket = (b) => (rankSort === 'mine' ? b.rating : Math.floor(b.avgRating * 2) / 2);
+  const bucketLabel = (v) => (rankSort === 'mine' ? `${'★'.repeat(v)}${'☆'.repeat(5 - v)} · ${v} ${v === 1 ? 'Stern' : 'Sterne'}` : `Goodreads ${v.toFixed(1).replace('.', ',')} bis ${(v + 0.49).toFixed(2).replace('.', ',')}`);
+  const counts = {}; list.forEach((b) => { counts[bucket(b)] = (counts[bucket(b)] || 0) + 1; });
+  let lastBucket = null;
   const btn = (k, v, cur, l) => `<button type="button" data-${k}="${v}" aria-pressed="${cur === v}">${l}</button>`;
   let rank = 0, prev = null;
   const rows = list.map((b, i) => {
-    const key = rankSort === 'mine' ? b.rating : community(b);
+    const key = rankSort === 'mine' ? b.rating : b.avgRating;
     if (key !== prev) { rank = i + 1; prev = key; }
+    const bk = bucket(b);
+    const sep = bk !== lastBucket ? `<tr class="rank-sep"><td colspan="5">${bucketLabel(bk)} <span class="muted">(${counts[bk]} Titel)</span></td></tr>` : '';
+    lastBucket = bk;
     const c = community(b), diff = b.rating && c ? b.rating - c : null;
-    return `<tr><td class="rk">${rank}</td>
+    return `${sep}<tr><td class="rk">${rank}</td>
       <td><a href="${link(b)}">${esc(b.title)}</a><div class="muted small">${esc(b.author || '')}${isAudio(b) ? ' · Hörbuch' : ''}</div></td>
       <td class="mine">${b.rating ? stars(b.rating) : '<span class="muted">–</span>'}</td>
       <td class="gr">${c ? `${c.toFixed(2).replace('.', ',')}<div class="muted small">${src(b)}</div>` : '<span class="muted">–</span>'}</td>
@@ -404,7 +412,7 @@ function renderRanking() {
   app.innerHTML = `<h1>Ranking</h1>
     <div class="filters">${btn('sort', 'mine', rankSort, 'nach meiner Bewertung')}${btn('sort', 'gr', rankSort, 'nach Goodreads')}</div>
     <div class="filters">${btn('rt', 'all', rankType, 'alles')}${btn('rt', 'book', rankType, 'Bücher')}${btn('rt', 'audiobook', rankType, 'Hörbücher')}</div>
-    <p class="muted" style="margin:4px 0 10px">${list.length} Titel. „Differenz“ = meine Sterne minus Durchschnitt der Community (grün: mir besser gefallen, rot: schlechter). Wo Goodreads fehlt, steht der Audible-Schnitt.</p>
+    <p class="muted" style="margin:4px 0 10px">${list.length} Titel. ${rankSort === 'mine' ? 'Gruppiert nach meinen Sternen, innerhalb einer Stufe nach Goodreads-Schnitt. Wo Goodreads fehlt, steht der Audible-Schnitt.' : 'Nur Titel mit Goodreads-Wert, gruppiert in 0,5er-Stufen.'} „Diff.“ = meine Sterne minus Community-Schnitt.</p>
     <div class="rank-wrap"><table class="rank"><thead><tr><th>#</th><th>Titel</th><th>Ich</th><th>Ø</th><th>Diff.</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   app.querySelectorAll('[data-sort]').forEach((el) => el.addEventListener('click', () => { rankSort = el.dataset.sort; renderRanking(); }));
   app.querySelectorAll('[data-rt]').forEach((el) => el.addEventListener('click', () => { rankType = el.dataset.rt; renderRanking(); }));
