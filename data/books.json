@@ -11947,6 +11947,18 @@
       "published": "2026"
     },
     {
+      "id": "torsten-weitze-widerstand",
+      "type": "audiobook",
+      "status": "want",
+      "source": "manuell",
+      "language": "Deutsch",
+      "title": "Widerstand",
+      "author": "Torsten Weitze",
+      "series": "Sturmfels-Akademie #7",
+      "added": "2026-12-17",
+      "published": "2026"
+    },
+    {
       "type": "book",
       "title": "Die Heilerin",
       "author": "Trudi Canavan",
