@@ -11935,6 +11935,18 @@
       "dateEstimated": true
     },
     {
+      "id": "torsten-weitze-heimkehr",
+      "type": "audiobook",
+      "status": "want",
+      "source": "manuell",
+      "language": "Deutsch",
+      "title": "Heimkehr",
+      "author": "Torsten Weitze",
+      "series": "Sturmfels-Akademie #6",
+      "added": "2026-12-17",
+      "published": "2026"
+    },
+    {
       "type": "book",
       "title": "Die Heilerin",
       "author": "Trudi Canavan",
