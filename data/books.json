@@ -2957,6 +2957,22 @@
       "dateEstimated": true
     },
     {
+      "id": "gabrielle-zevin-tomorrow-and-tomorrow-and-tomorrow-a-novel",
+      "added": "2026-12-18",
+      "type": "book",
+      "title": "Tomorrow, and Tomorrow, and Tomorrow: A novel",
+      "author": "Gabrielle Zevin",
+      "total": 399,
+      "status": "reading",
+      "started": "2026-12-18",
+      "published": "2022",
+      "isbn": "9780735243347",
+      "cover": "https://covers.openlibrary.org/b/id/14393020-L.jpg",
+      "publisher": "Knopf",
+      "language": "Englisch",
+      "color": "#868777"
+    },
+    {
       "id": "george-orwell-1984",
       "type": "book",
       "status": "read",
