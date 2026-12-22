@@ -10638,15 +10638,17 @@
     },
     {
       "id": "shirtaloon-he-who-fights-with-monsters-8",
-      "type": "audiobook",
-      "status": "want",
       "source": "manuell",
-      "language": "Englisch",
+      "added": "2026-12-22",
+      "type": "audiobook",
       "title": "He Who Fights with Monsters 8",
       "author": "Shirtaloon",
       "series": "He Who Fights with Monsters #8",
-      "added": "2026-12-22",
-      "cover": "https://covers.openlibrary.org/b/id/14817891-L.jpg"
+      "status": "reading",
+      "started": "2026-12-20",
+      "cover": "https://covers.openlibrary.org/b/id/14817891-L.jpg",
+      "language": "Englisch",
+      "color": "#607583"
     },
     {
       "id": "shirtaloon-he-who-fights-with-monsters-a-litrpg-adventure",
