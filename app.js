@@ -448,7 +448,7 @@ function renderSeries(name) {
     <p class="muted" style="margin:0">${list.length} Titel · ${done} fertig · nach Band sortiert · <a href="#/">Filter aufheben, ganzes Regal</a></p>
     ${list.length ? shelfHtml(list) : '<div class="empty">Keine Titel in dieser Serie.</div>'}<div class="cards">${list.map(cardHtml).join('')}</div>
     ${missingSeriesHtml(name, list)}`;
-  if (canEdit()) bindAddMissing(name, list);
+  bindAddMissing(name, list);
 }
 // Cover, ISBN, Verlag, Seiten und deutschen Klappentext nachschlagen (Google Books, Ersatz: Open Library).
 // Nur deutschsprachige Treffer; was nicht gefunden wird, bleibt leer.
@@ -491,6 +491,7 @@ function bindAddMissing(name, list) {
   app.querySelectorAll('[data-add-missing]').forEach((btn) => btn.addEventListener('click', async () => {
     const v = missingShown[+btn.dataset.addMissing];
     if (!v) return;
+    if (!canEdit()) { try { sessionStorage.setItem('after_login', location.hash); } catch {} toast('Zum Hinzufügen bitte zuerst freischalten.', 4000); location.hash = '#/login'; return; }
     const type = btn.dataset.kind;
     const info = seriesInfo[name] || {};
     const langs = list.map((b) => b.language).filter(Boolean);
@@ -501,12 +502,12 @@ function bindAddMissing(name, list) {
       series: v.no != null && v.no > 0 ? `${name} #${v.no}` : name, added: today(), ...(v.year ? { published: String(v.year) } : {}) };
     app.querySelectorAll('[data-add-missing]').forEach((x) => (x.disabled = true));
     toast('Suche Cover, ISBN und Klappentext …', 6000);
-    Object.assign(entry, await lookupDetails(v.title, author, type));
+    Object.assign(entry, await lookupDetails(v.title, author, type, language === 'Englisch' ? 'en' : 'de'));
     try {
       await save((all) => (all.some((b) => b.id === id) ? all : [...all, entry]), `Aufgenommen: ${v.title}`);
       const got = [entry.cover && 'Cover', entry.isbn && 'ISBN', entry.description && 'Klappentext'].filter(Boolean);
-      toast(`„${v.title}“ steht jetzt auf der Wunschliste${got.length ? ` (mit ${got.join(', ')})` : ' (keine Details gefunden)'}. Status unter „Bearbeiten“ ändern.`, 5000);
-      route();
+      toast(`„${v.title}“ angelegt${got.length ? ` (mit ${got.join(', ')})` : ''}. Jetzt Status und Daten anpassen.`, 5000);
+      location.hash = `#/edit/${encodeURIComponent(id)}`;
     } catch (e) { toast(e.message, 5000); app.querySelectorAll('[data-add-missing]').forEach((x) => (x.disabled = false)); }
   }));
 }
@@ -523,11 +524,11 @@ function missingSeriesHtml(name, list) {
   const author = info.author || list[0]?.author || '';
   const q = (v) => encodeURIComponent(`${v.title} ${author}`.trim());
   return `<h2 id="fehlend">Weitere Bücher dieser Serie</h2>
-    <p class="muted" style="margin:0 0 8px">${more.length} ${more.length === 1 ? 'Band steht' : 'Bände stehen'} nicht in deinem Regal.</p>
+    <p class="muted" style="margin:0 0 8px">${more.length} ${more.length === 1 ? 'Band steht' : 'Bände stehen'} nicht in deinem Regal. Mit <b>+ Buch</b> oder <b>+ Hörbuch</b> legst du einen Band an und kannst ihn danach bearbeiten.</p>
     <ul class="more-list">${more.map((v, i) => `<li>
       <span class="more-no">${v.no != null && v.no > 0 ? esc(String(v.no).replace('.', ',')) : '·'}</span>
       <span class="more-title">${esc(v.title)}${v.year ? ` <span class="muted">(${esc(v.year)})</span>` : ''}</span>
-      <span class="more-links">${canEdit() ? `<button type="button" class="more-add" data-add-missing="${i}" data-kind="book" title="Als Buch ins Regal aufnehmen">+ Buch</button>
+      <span class="more-links">${true ? `<button type="button" class="more-add" data-add-missing="${i}" data-kind="book" title="Als Buch ins Regal aufnehmen">+ Buch</button>
       <button type="button" class="more-add" data-add-missing="${i}" data-kind="audiobook" title="Als Hörbuch ins Regal aufnehmen">+ Hörbuch</button>` : ''}<a class="shop" href="https://www.audible.de/search?keywords=${q(v)}" target="_blank" rel="noopener">Audible</a>
       <a class="shop" href="https://www.amazon.de/s?k=${q(v)}&i=stripbooks" target="_blank" rel="noopener">Amazon</a></span></li>`).join('')}</ul>`;
 }
