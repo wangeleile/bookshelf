@@ -1,6 +1,6 @@
 {
-  "_hinweis": "Recherchiert am 4. 12. 2026, aktualisiert am 15. 12. 2026 aus Verlags-, Autoren- und Datenbankseiten (jeweils verlinkt). Termine in der Zukunft können sich verschieben; „unsicher“ heißt: nur eine Quelle oder widersprüchliche Angaben. Deutsche Ausgaben sind angegeben, wo es eine gibt; sonst führen die Kauf-Links zur Suche.",
-  "stand": "2026-12-15",
+  "_hinweis": "Recherchiert am 4. 12. 2026, zuletzt aktualisiert am 1. 1. 2027 aus Verlags-, Autoren- und Datenbankseiten (jeweils verlinkt). Termine in der Zukunft können sich verschieben; „unsicher“ heißt: nur eine Quelle oder widersprüchliche Angaben. Deutsche Ausgaben sind angegeben, wo es eine gibt; sonst führen die Kauf-Links zur Suche.",
+  "stand": "2027-01-01",
   "items": [
     {
       "prio": 1,
@@ -39,11 +39,15 @@
       "author": "Tad Williams",
       "title": "The Splintered Sun",
       "date": "2026-10-06",
-      "note": "Neuer Einzelroman aus Osten Ard, 300 Jahre vor „Der Drachenbeinthron“: der Bandit Flann begleitet den Thronerben von Hernystir. Deutsche Ausgabe noch nicht angekündigt.",
+      "note": "Neuer Roman aus Osten Ard, 300 Jahre vor „Der Drachenbeinthron“: der Bandit Flann begleitet den Thronerben von Hernystir. Inzwischen als Auftakt einer Trilogie geplant: Williams schreibt an Band 2 „The Crooked Tower“, danach folgt „The Holly Ring“ (beide ohne Termin). Deutsche Ausgabe noch nicht angekündigt.",
       "sources": [
         {
           "label": "Penguin Random House",
           "url": "https://www.penguinrandomhouse.com/books/742672/the-splintered-sun-by-tad-williams/9780756419066"
+        },
+        {
+          "label": "tadwilliams.com (Folgebände)",
+          "url": "https://www.tadwilliams.com/2026/07/whats-next/"
         }
       ]
     },
@@ -64,6 +68,26 @@
         {
           "label": "petervbrett.com",
           "url": "https://www.petervbrett.com/creations/the-hidden-queen/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "neu",
+      "series": "Nightfall Saga",
+      "author": "Peter V. Brett",
+      "title": "The Demon King",
+      "no": 3,
+      "date": "2026-04-07",
+      "note": "Dritter und letzter Band der Nightfall Saga: Olive und Darin verfolgen den Dämonenkönig übers Meer in ein Land, in dem Dämonen den Menschen dienen. In den USA am 7. 4. 2026 erschienen; das britische Taschenbuch folgt am 11. 3. 2027. Eine deutsche Ausgabe habe ich nicht gefunden.",
+      "sources": [
+        {
+          "label": "Penguin Random House",
+          "url": "https://www.penguinrandomhouse.com/books/592629/the-demon-king-by-peter-v-brett/hardcover"
+        },
+        {
+          "label": "Harper Voyager",
+          "url": "https://harpervoyagerbooks.co.uk/products/the-demon-king-the-nightfall-saga-book-3-peter-v-brett-9780008309930/"
         }
       ]
     },
@@ -105,14 +129,17 @@
       "title": "Titel noch offen",
       "no": 6,
       "shopTitle": "Stranger Times McDonnell",
-      "date": "2026",
-      "dateText": "erwartet 2026, noch ohne Termin",
+      "dateText": "ohne Termin",
       "uncertain": true,
-      "note": "Du hast alle fünf Bände gehört. Band 6 ist angekündigt, Titel und Termin stehen noch nicht fest.",
+      "note": "Du hast alle fünf Bände gehört. Ein sechster Band ist in der Datenbank Rising Shadow nur als mögliche Fortsetzung ohne Titel und Termin geführt; 2026 ist er nicht erschienen.",
       "sources": [
         {
           "label": "Rising Shadow",
           "url": "https://www.risingshadow.net/book/79063-stranger-times-book-6"
+        },
+        {
+          "label": "Wikipedia (bisherige Bände)",
+          "url": "https://en.wikipedia.org/wiki/Caimh_McDonnell"
         }
       ]
     },
@@ -123,9 +150,13 @@
       "author": "Joe Abercrombie",
       "title": "The Heretics",
       "no": 2,
-      "date": "2027-05-04",
-      "note": "Fortsetzung von „The Devils“. UK 4. 5. 2027, USA 11. 5. 2027 (US-Termin nur aus einer Quelle). Vorbestellbar.",
+      "date": "2027-05-12",
+      "note": "Fortsetzung von „The Devils“: Die Teufel sollen ausgerechnet auf diplomatische Mission gehen, während Zeitz belagert wird. Die deutsche Ausgabe behält den Titel und kommt bei Heyne am 12. 5. 2027 (gebunden, 848 Seiten, 24 €, übersetzt von Kirsten Borchardt); auch als Hörbuch-Download angekündigt. Original: UK 4. 5. 2027, USA 11. 5. 2027.",
       "sources": [
+        {
+          "label": "Penguin/Heyne (deutsche Ausgabe)",
+          "url": "https://www.penguin.de/buecher/joe-abercrombie-the-heretics/buch/9783453274990"
+        },
         {
           "label": "Hachette Australia",
           "url": "https://www.hachette.com.au/book/the-heretics-the-devils-book-two"
@@ -134,7 +165,9 @@
           "label": "Books of Brilliance",
           "url": "https://booksofbrilliance.com/2026/10/24/the-devils-book-2-joe-abercrombie-sequel/"
         }
-      ]
+      ],
+      "titleDe": "The Heretics",
+      "dateText": "deutsche Ausgabe 12. 5. 2027, Original 4. 5. 2027"
     },
     {
       "prio": 1,
@@ -146,7 +179,7 @@
       "date": "2028",
       "dateText": "ohne Termin, frühestens Ende 2027",
       "uncertain": true,
-      "note": "Abschluss der Hierarchy-Trilogie. Islington gibt das Manuskript laut eigener Seite nicht vor 2027 ab; der Termin ist eine Schätzung.",
+      "note": "Abschluss der Hierarchy-Trilogie. Stand Dezember 2026 laut Islington: zweite Fassung bei rund 150.000 Wörtern, etwa 90.000 fehlen noch, danach folgt eine kürzere dritte Fassung. Er will das Buch 2027 fertigstellen; einen Erscheinungstermin gibt es nicht. Nächstes Update im März.",
       "sources": [
         {
           "label": "jamesislington.com",
@@ -215,11 +248,15 @@
       "no": 4,
       "dateText": "ohne Termin",
       "uncertain": true,
-      "note": "Lynch schrieb im Juli 2026, es fehlten noch 20.000 bis 25.000 Wörter. Ein Händlertermin 31. 12. 2026 ist unbestätigt; realistisch eher 2027 oder später.",
+      "note": "Lynch schrieb im Juli 2026, es fehlten noch 20.000 bis 25.000 Wörter. Der Händlertermin 31. 12. 2026 war ein Platzhalter; Ende Dezember 2026 wird der Band weiterhin nur als erhofft für 2027 geführt.",
       "sources": [
         {
           "label": "Books of Brilliance",
           "url": "https://booksofbrilliance.com/2026/08/24/the-thorn-of-emberlain-release-date-gentleman-bastard-book-4/"
+        },
+        {
+          "label": "Critiquing Chemist (31. 12. 2026)",
+          "url": "https://critiquingchemist.com/2026/12/31/my-most-anticipated-books-of-2027"
         }
       ]
     },
@@ -230,9 +267,9 @@
       "author": "Richard Schwartz",
       "title": "Invasion",
       "no": 3,
-      "date": "2024",
-      "uncertain": true,
-      "note": "Band 3 der Eisraben-Chroniken (Piper, ISBN 978-3-492-70544-8). Jahr laut Wikipedia, genaues Datum nicht gefunden.",
+      "date": "2024-08-01",
+      "uncertain": false,
+      "note": "Band 3 der Eisraben-Chroniken (Piper, ISBN 978-3-492-70544-8). Datum laut Piper für das E-Book.",
       "sources": [
         {
           "label": "Piper",
@@ -241,6 +278,10 @@
         {
           "label": "Wikipedia",
           "url": "https://de.wikipedia.org/wiki/Richard_Schwartz_(Schriftsteller)"
+        },
+        {
+          "label": "Piper (E-Book)",
+          "url": "https://www.piper.de/buecher/invasion-isbn-978-3-492-99596-2-ebook"
         }
       ]
     },
@@ -279,6 +320,47 @@
     },
     {
       "prio": 1,
+      "kind": "angekuendigt",
+      "series": "Zamonien",
+      "author": "Walter Moers",
+      "title": "Der 700. Geburtstag oder Das Geheimnis des Lindwurmfeste-Diamanten",
+      "date": "2027-05",
+      "uncertain": true,
+      "shopTitle": "Der 700. Geburtstag Moers",
+      "note": "Neue Zamonien-Erzählung bei Penguin (ISBN 978-3-328-60580-5). Der Monat stammt aus einer einzelnen Quelle, der Verlag führt den Titel bisher ohne Datum.",
+      "sources": [
+        {
+          "label": "Penguin (weitere Titel)",
+          "url": "https://www.penguin.de/buecher/walter-moers-qwert/buch/9783328604273"
+        },
+        {
+          "label": "Buchreihenfolge",
+          "url": "https://buchreihenfolge.bockerordning.com/walter-moers/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
+      "kind": "neu",
+      "series": "Zamonien",
+      "author": "Walter Moers",
+      "title": "Qwert",
+      "date": "2025-11-05",
+      "shopTitle": "Qwert Moers",
+      "note": "Zamonien-Roman nach „Die Insel der Tausend Leuchttürme“: Der Gallertprinz Qwert landet in der Parallelwelt Orméa im Körper des Ritters Prinz Kaltbluth und soll die Janusmeduse besiegen. Gebunden 592 Seiten, Hörbuch beim Hörverlag (19 Std. 8 Min.).",
+      "sources": [
+        {
+          "label": "Penguin",
+          "url": "https://www.penguin.de/buecher/walter-moers-qwert/buch/9783328604273"
+        },
+        {
+          "label": "zamonien.de",
+          "url": "https://www.zamonien.de/buecher/qwert/"
+        }
+      ]
+    },
+    {
+      "prio": 1,
       "kind": "hinweis",
       "series": "Das Reich der blauen Flamme",
       "author": "Alexey Pehov",
@@ -301,9 +383,9 @@
       "title": "Mirror Mirror",
       "no": 19,
       "date": "2027",
-      "dateText": "erwartet 2027, ohne Termin",
+      "dateText": "ohne Termin, frühestens 2027",
       "uncertain": true,
-      "note": "Band 19. Davor ist „Twelve Months“ (Band 18) am 20. 1. 2026 erschienen.",
+      "note": "Band 19. Rising Shadow führt ihn inzwischen ohne Jahresangabe. Davor ist „Twelve Months“ (Band 18) am 20. 1. 2026 erschienen.",
       "sources": [
         {
           "label": "Rising Shadow",
@@ -325,13 +407,13 @@
       "series": "Codex Alera",
       "seriesLabel": "Cinder Spires (vom Codex-Alera-Autor)",
       "author": "Jim Butcher",
-      "title": "The Cinder Spires, Band 3",
+      "title": "The Auroran Dilemma",
       "no": 3,
-      "shopTitle": "Cinder Spires Butcher",
+      "shopTitle": "The Auroran Dilemma Butcher",
       "date": "2027",
       "dateText": "erwartet 2027",
       "uncertain": true,
-      "note": "Dritter Band der Steampunk-Reihe nach „The Aeronaut’s Windlass“ und „The Olympian Affair“; Titel noch Platzhalter.",
+      "note": "Dritter Band der Steampunk-Reihe nach „The Aeronaut’s Windlass“ und „The Olympian Affair“. Titel und Jahr stammen nur aus einer Datenbank.",
       "sources": [
         {
           "label": "Rising Shadow",
@@ -347,7 +429,7 @@
       "title": "A Parade of Horribles",
       "no": 8,
       "date": "2026-05-12",
-      "note": "Band 8; Hörbuch wieder mit Jeff Hays. Termin aus Vorab-Quellen, Erscheinen nicht separat bestätigt. Dir fehlen noch Band 6 und 7.",
+      "note": "Band 8, am 12. 5. 2026 erschienen; Hörbuch wieder mit Jeff Hays. Dir fehlen noch Band 6 und 7.",
       "sources": [
         {
           "label": "LitRPG Critic",
@@ -356,6 +438,10 @@
         {
           "label": "Popverse",
           "url": "https://www.thepopverse.com/literary-dungeon-crawler-carl-book-8-a-parade-of-horribles-early-release-date-patreon-matt-dinniman"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dungeon_Crawler_Carl"
         }
       ]
     },
@@ -367,9 +453,9 @@
       "title": "The Beautiful Place",
       "no": 9,
       "date": "2027",
-      "dateText": "erwartet 2027, ohne Termin",
+      "dateText": "ohne Termin, frühestens 2027",
       "uncertain": true,
-      "note": "Arbeitstitel von Band 9. Dinniman schreibt Band 9 und 10 als ein Buch und veröffentlicht sie getrennt; Titel und Termin sind noch nicht fest.",
+      "note": "Arbeitstitel von Band 9. Dinniman schreibt Band 9 und 10 als ein Buch, das in zwei Teilen erscheint und die Reihe abschließt. Im Juli 2026 rechnete er noch mit etwa einem Jahr Arbeit; einen Termin gibt es nicht.",
       "sources": [
         {
           "label": "Rising Shadow",
@@ -378,6 +464,65 @@
         {
           "label": "CinemaBlend",
           "url": "https://www.cinemablend.com/streaming-news/dungeon-crawler-carl-book-9-10-blame-matt-dinniman"
+        },
+        {
+          "label": "Crawler’s Cookbook (Stand 31. 12. 2026)",
+          "url": "https://crawlerscookbook.com/books/the-beautiful-place/"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "He Who Fights with Monsters",
+      "author": "Shirtaloon",
+      "title": "He Who Fights with Monsters 13",
+      "no": 13,
+      "date": "2026-10-06",
+      "note": "Aktuell neuester Band, Hörbuch gut 22 Stunden. Band 14 soll laut Autor wahrscheinlich der letzte sein und wird für 2027 erwartet, ohne Termin. Du hörst gerade Band 8.",
+      "sources": [
+        {
+          "label": "LitRPG Audiobook",
+          "url": "https://litrpgaudiobook.com/series/he-who-fights-with-monsters"
+        },
+        {
+          "label": "Calendiac (Band 14)",
+          "url": "https://calendiac.com/he-who-fights-with-monsters-book-13-book-14/"
+        },
+        {
+          "label": "Rising Shadow (Band 14)",
+          "url": "https://www.risingshadow.net/book/93051-he-who-fights-with-monsters-14"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "angekuendigt",
+      "series": "Peter Grant",
+      "author": "Ben Aaronovitch",
+      "title": "In High Places",
+      "titleDe": "Die magische Verschwörung von Brixton Hill",
+      "no": 11,
+      "date": "2027-07-15",
+      "dateText": "deutsch 15. 7. 2027, Original Juli 2027",
+      "uncertain": true,
+      "note": "Band 11: Peter Grant ist zurück in London und ermittelt zu einem rätselhaften Gefängnisausbruch in Brixton und einem Eindringling im British Museum. Bei dtv als „Demnächst“ geführt (18 €). Der deutsche Termin stammt nur von BücherTreff; die Zuordnung zum Original habe ich aus Bandnummer und Handlung geschlossen.",
+      "sources": [
+        {
+          "label": "dtv",
+          "url": "https://www.dtv.de/autor/ben-aaronovitch-13444"
+        },
+        {
+          "label": "BücherTreff (deutscher Termin)",
+          "url": "https://www.buechertreff.de/buchreihe/32266-peter-grant-rivers-of-london-ben-aaronovitch-reihenfolge/"
+        },
+        {
+          "label": "Rising Shadow (Original)",
+          "url": "https://www.risingshadow.net/book/79049-in-high-places"
+        },
+        {
+          "label": "Rivers After Dark",
+          "url": "https://riversafterdark.com/latest/"
         }
       ]
     },
@@ -388,18 +533,19 @@
       "author": "Ben Aaronovitch",
       "title": "Stone and Sky",
       "no": 10,
-      "date": "2025",
-      "note": "Band 10: Peter Grant im Urlaub in Aberdeen. Taschenbuch seit 26. 3. 2026. Band 11 ist angekündigt, noch ohne Termin.",
+      "date": "2025-07-10",
+      "note": "Band 10: Peter Grant im Urlaub in Aberdeen. Deutsche Ausgabe bei dtv (übersetzt von Christine Blum), Hörbuch bei Hörbuch Hamburg.",
       "sources": [
         {
           "label": "Hachette UK",
           "url": "https://www.hachette.co.uk/titles/ben-aaronovitch/stone-and-sky/9781473226739/"
         },
         {
-          "label": "Band 11",
-          "url": "https://www.risingshadow.net/book/79049-rivers-of-london-book-11"
+          "label": "Zeno Agency (deutsche Ausgabe)",
+          "url": "https://zenoagency.com/news/ben-aaronovitchs-die-meerjungfrauen-von-aberdeen-is-out-now"
         }
-      ]
+      ],
+      "titleDe": "Die Meerjungfrauen von Aberdeen"
     },
     {
       "prio": 2,
@@ -410,7 +556,7 @@
       "titleDe": "Winde und Wahrheit",
       "no": 11,
       "date": "2025-05-14",
-      "note": "Deutscher Teil 1 von „Wind and Truth“ (Heyne). Teil 2 heißt „Der Kampf der Meister“ (Band 12); dessen Termin stand nicht auf der Verlagsseite.",
+      "note": "Deutscher Teil 1 von „Wind and Truth“ (Heyne). Teil 2 ist „Der Kampf der Meister“.",
       "sources": [
         {
           "label": "Penguin/Heyne",
@@ -421,11 +567,48 @@
     {
       "prio": 2,
       "kind": "neu",
+      "series": "Die Sturmlicht-Chroniken",
+      "author": "Brandon Sanderson",
+      "title": "Der Kampf der Meister",
+      "titleDe": "Der Kampf der Meister",
+      "no": 12,
+      "date": "2025-09-10",
+      "note": "Deutscher Teil 2 von „Wind and Truth“ (Heyne, übersetzt von Michael Siefener).",
+      "sources": [
+        {
+          "label": "bücher.de",
+          "url": "https://www.buecher.de/artikel/buch/der-kampf-der-meister-die-sturmlicht-chroniken-bd-12/72020929/"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "angekuendigt",
+      "series": "Riyria",
+      "author": "Michael J. Sullivan",
+      "title": "Blythin Castle",
+      "date": "2027-04-10",
+      "uncertain": true,
+      "note": "Band 6 der Riyria Chronicles: Royce und Hadrian sollen in der Nebelstadt Rochelle einen Mann vor einem Mordanschlag bewahren. Termin aus Buchdatenbanken, nicht vom Autor bestätigt gefunden. Keine deutsche Ausgabe gefunden.",
+      "sources": [
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/en/book/show/230999173-blythin-castle"
+        },
+        {
+          "label": "Book Release Calendar",
+          "url": "https://bookreleasecalendar.com/author/michael-j-sullivan"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
       "series": "Riyria",
       "author": "Michael J. Sullivan",
       "title": "Drumindor",
       "date": "2025",
-      "note": "Neuer Band der Riyria Chronicles (Prequel um Royce und Hadrian). Der nächste, „Blythin Castle“, ist für 2027 angekündigt.",
+      "note": "Neuer Band der Riyria Chronicles (Prequel um Royce und Hadrian).",
       "sources": [
         {
           "label": "Sullivans Blog",
@@ -462,7 +645,7 @@
       "author": "Anthony Ryan",
       "title": "Upon the Forge of Battle",
       "date": "2026-08-25",
-      "note": "Abschluss der Trilogie „Age of Wrath“ (nach „A Tide of Black Steel“, „Born of an Iron Storm“). Außerdem erschien am 3. 11. 2026 der Endzeit-Thriller „Reapers“.",
+      "note": "Abschluss der Trilogie „Age of Wrath“ (nach „A Tide of Black Steel“, „Born of an Iron Storm“). Außerdem erschien am 3. 11. 2026 der Endzeit-Thriller „Reapers“. Auf Deutsch gibt es bisher Band 1: „Flut aus schwarzem Stahl“ (Klett-Cotta, 14. 2. 2026); für Band 2 und 3 habe ich keinen deutschen Termin gefunden.",
       "sources": [
         {
           "label": "anthonyryan.net",
@@ -471,6 +654,10 @@
         {
           "label": "Reapers",
           "url": "https://www.risingshadow.net/book/98652-reapers?view=details"
+        },
+        {
+          "label": "Klett-Cotta (Band 1 deutsch)",
+          "url": "https://www.klett-cotta.de/produkt/anthony-ryan-flut-aus-schwarzem-stahl-9783608966411-t-9324"
         }
       ]
     },
@@ -518,9 +705,9 @@
       "author": "Torsten Weitze",
       "title": "Heimkehr – Der Prinz von Staub und Schatten 1",
       "shopTitle": "Der Prinz von Staub und Schatten Heimkehr",
-      "date": "2026-01",
-      "uncertain": true,
-      "note": "Neue Reihe von Torsten Weitze (Welt der „Streitenden Götter“), auf seiner Seite sind auch „Widerstand“ und „Hoffnung“ als Hörbücher gelistet. Termin nur aus einer Quelle.",
+      "date": "2026",
+      "uncertain": false,
+      "note": "Zweiter Zyklus der „Streitenden Götter“ nach der Sturmfels-Akademie. Alle drei Bände „Heimkehr“, „Widerstand“ und „Hoffnung“ sind 2026 erschienen; die ersten beiden stehen auf deiner Wunschliste. Ein weiterer Band ist nicht angekündigt.",
       "sources": [
         {
           "label": "BücherTreff",
@@ -529,6 +716,10 @@
         {
           "label": "torstenweitze.de",
           "url": "https://www.torstenweitze.de/"
+        },
+        {
+          "label": "BücherTreff (Reihenfolge)",
+          "url": "https://www.buechertreff.de/buchreihe/185476-sturmfels-akademie-torsten-weitze-reihenfolge/"
         }
       ]
     },
@@ -565,6 +756,79 @@
         {
           "label": "Penguin Random House",
           "url": "https://penguinrandomhouse.com/books/788200/the-summer-war-by-naomi-novik"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "angekuendigt",
+      "series": "Der Spurenfinder",
+      "author": "Johanna Kling, Marc-Uwe Kling",
+      "title": "Die Spurenfinder und das Nachtkind",
+      "no": 3,
+      "date": "2027-03-11",
+      "note": "Band 3: Ada sucht ihre verschwundene Mitschülerin Maran, die Spur führt auf ein altes Dschunkenschiff mit einem blinden Passagier im Sarg und einem Toten. Termin laut Hörbuch Hamburg, gelesen von Marc-Uwe Kling; Buch bei Ullstein. Davor fehlt dir noch Band 2 „Die Spurenfinder und das Drachenzepter“.",
+      "sources": [
+        {
+          "label": "Hörbuch Hamburg",
+          "url": "https://www.hoerbuch-hamburg.de/hoerbuch/die-spurenfinder-und-das-nachtkind-9783844947649/"
+        },
+        {
+          "label": "Ullstein",
+          "url": "https://www.ullstein.de/serien/spurenfinder"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "autor",
+      "series": "Die Alchemisten-Saga",
+      "author": "Sam Feuerbach, Bernhard Hennen",
+      "title": "Das steinerne Himmelreich",
+      "seriesLabel": "Der Ritter und der Knappe",
+      "date": "2026-09-01",
+      "shopTitle": "Der Ritter und der Knappe",
+      "note": "Band 3 der historischen Trilogie „Der Ritter und der Knappe“ (Kreuzzug Barbarossas, ab 1189). Als Audible-Hörbücher sind alle drei Bände da: „Die elftausend Jungfrauen“ (27. 11. 2025), „Der letzte Herzschlag“ (15. 4. 2026) und dieser. Band 1 gebunden seit 8. 12. 2026.",
+      "sources": [
+        {
+          "label": "Audible",
+          "url": "https://www.audible.de/search?searchAuthor=Sam-Feuerbach"
+        },
+        {
+          "label": "Hugendubel (Band 1)",
+          "url": "https://www.hugendubel.de/de/buch_gebunden/bernhard_hennen_sam_feuerbach-der_ritter_und_der_knappe_die_elftausend_jungfrauen_band_1_von_3_-52681277-produkt-details.html"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Die Krosann-Saga - Königsweg",
+      "author": "Sam Feuerbach",
+      "title": "Der Untergang",
+      "date": "2025-04-10",
+      "shopTitle": "Der Untergang Krosann Feuerbach",
+      "note": "Band 7 der Krosann-Saga nach Gesamtzählung (Hörbuch). Du hast die „Lehrjahre“ 1 bis 3 und „Die Myrnengöttin“ gehört.",
+      "sources": [
+        {
+          "label": "Audible",
+          "url": "https://www.audible.de/search?searchAuthor=Sam-Feuerbach"
+        }
+      ]
+    },
+    {
+      "prio": 2,
+      "kind": "neu",
+      "series": "Krieg der Klone",
+      "author": "John Scalzi",
+      "title": "The Shattering Peace",
+      "no": 7,
+      "date": "2025-09-16",
+      "note": "Band 7 rund zehn Jahre später: Gretchen Trujillo sucht eine verschwundene Kolonie, während ein Bürgerkrieg der Consu den Frieden bedroht. Eine deutsche Ausgabe habe ich nicht gefunden.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Shattering_Peace"
         }
       ]
     }
